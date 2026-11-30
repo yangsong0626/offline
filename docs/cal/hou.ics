@@ -8,69 +8,68 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:post-movie-night-1127-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261128T010000Z
-DTEND:20261128T030000Z
-SUMMARY:POST Houston 露天电影《圣诞夜惊魂》(免费)
-LOCATION:POST Houston\, 401 Franklin St\, Houston\, TX 77201
-DESCRIPTION:🎬 免费露天电影\,需要 RSVP\,带毯子\,不能带外
- 食和折叠椅。\n费用:免费\nhttps://www.houstononthecheap.com/top-e
- vents-in-houston-november-27-november-29-2026/
-URL:https://www.houstononthecheap.com/top-events-in-houston-november-27-nov
- ember-29-2026/
+UID:blueprint-market-1201-2026-12-01@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261201T160000Z
+DTEND:20261201T180000Z
+SUMMARY:Harris Center Blueprint 节日市集(免费)
+LOCATION:Harris Center Southwest Community Service Center\, Houston\, TX 77
+ 074
+DESCRIPTION:🛍️ 免费节日市集。\n费用:免费\nhttps://www.houst
+ ononthecheap.com/houston-picks-november-30-december-3-2026/
+URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
+ 2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:winter-vibe-art-fair-2026-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261128T170000Z
-DTEND:20261128T230000Z
-SUMMARY:Houston Winter Vibe 手作艺术市集(免费)
-LOCATION:Silver Street Studios\, 2000 Edwards St\, Houston\, TX 77007
-DESCRIPTION:🎨 120 多位手作艺术家\,周六周日 11–5 点\,免费
- 。\n费用:免费\nhttps://www.houstononthecheap.com/top-events-in-housto
- n-november-27-november-29-2026/
-URL:https://www.houstononthecheap.com/top-events-in-houston-november-27-nov
- ember-29-2026/
+UID:river-oaks-lights-2026-2026-12-01@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:River Oaks 圣诞灯(免费开车/散步看)
+LOCATION:River Oaks\, River Oaks Blvd\, Houston\, TX 77019
+DESCRIPTION:🏡 豪宅区的圣诞灯\,12/1–31 免费开车或散步看
+ 。\n费用:免费\nhttps://www.houstononthecheap.com/houston-picks-novemb
+ er-30-december-3-2026/
+URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
+ 2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:woodlands-waterway-2026-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:The Woodlands 水道百万灯光(免费)
-LOCATION:The Woodlands Waterway\, The Woodlands Waterway\, The Woodlands\, 
- TX 77380
-DESCRIPTION:✨ 沿水道走过一百多万盏灯\,还能免费坐小电车
- 。\n费用:免费\nhttps://www.houstononthecheap.com/top-events-in-housto
- n-november-27-november-29-2026/
-URL:https://www.houstononthecheap.com/top-events-in-houston-november-27-nov
- ember-29-2026/
+UID:bayou-wellness-walk-1202-2026-12-02@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261203T003000Z
+DTEND:20261203T020000Z
+SUMMARY:Buffalo Bayou 夜间健康步行(免费)
+LOCATION:Buffalo Bayou Park\, Buffalo Bayou Park\, Houston\, TX 77007
+DESCRIPTION:🚶 免费导览步行。\n费用:免费\nhttps://www.houstono
+ nthecheap.com/houston-picks-november-30-december-3-2026/
+URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
+ 2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:pearland-tree-lighting-2026-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Pearland Town Center 圣诞点灯(免费)
-LOCATION:Pearland Town Center\, 11200 Broadway St\, Pearland\, TX 77584
-DESCRIPTION:🎄 免费点灯\,节日活动到 12/20。\n费用:免费\nhtt
- ps://www.houstononthecheap.com/top-events-in-houston-november-27-november-
- 29-2026/
-URL:https://www.houstononthecheap.com/top-events-in-houston-november-27-nov
- ember-29-2026/
+UID:energy-corridor-lighting-2026-2026-12-03@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261204T000000Z
+DTEND:20261204T030000Z
+SUMMARY:Energy Corridor 点灯 + 无人机表演(免费)
+LOCATION:Hyatt Regency Houston West\, 13210 Katy Fwy\, Houston\, TX 77079
+DESCRIPTION:🚁 节日无人机表演\,圣诞老人到场。\n费用:免
+ 费\nhttps://www.houstononthecheap.com/houston-picks-november-30-december-
+ 3-2026/
+URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
+ 2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:post-holiday-hula-1129-2026-11-29@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261129T203000Z
-DTEND:20261129T213000Z
-SUMMARY:POST Houston 节日草裙舞课(免费)
-LOCATION:POST Houston\, 401 Franklin St\, Houston\, TX 77201
-DESCRIPTION:🌺 免费草裙舞课\,全年龄。\n费用:免费\nhttps://w
- ww.houstononthecheap.com/top-events-in-houston-november-27-november-29-202
- 6/
-URL:https://www.houstononthecheap.com/top-events-in-houston-november-27-nov
- ember-29-2026/
+UID:holly-jolly-jingle-2026-2026-12-03@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261204T010000Z
+DTEND:20261204T030000Z
+SUMMARY:Woodlands Holly Jolly Jingle 学生音乐会(免费)
+LOCATION:Cynthia Woods Mitchell Pavilion\, 2005 Lake Robbins Dr\, The Woodl
+ ands\, TX 77380
+DESCRIPTION:🎺 500 多名学生乐手的节日音乐会\,免费。\n费
+ 用:免费\nhttps://www.houstononthecheap.com/houston-picks-november-30-de
+ cember-3-2026/
+URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
+ 2026/
 END:VEVENT
 END:VCALENDAR

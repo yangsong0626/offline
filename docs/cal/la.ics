@@ -8,95 +8,54 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:swiss-winter-village-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T190000Z
-DTEND:20261128T060000Z
-SUMMARY:圣塔莫尼卡码头瑞士冬日村庄
-LOCATION:Santa Monica Pier\, 200 Santa Monica Pier\, Santa Monica\, CA 9040
- 1
-DESCRIPTION:🏔️ 码头上的冬日村庄\,11/27 开幕\,开到 2027/1/3
- 。\n费用:以官网为准\nhttps://www.discoverlosangeles.com/things-to-
- do/the-best-things-to-do-in-la-this-weekend
-URL:https://www.discoverlosangeles.com/things-to-do/the-best-things-to-do-i
- n-la-this-weekend
-END:VEVENT
-BEGIN:VEVENT
-UID:hammer-art-lab-1128-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261128T210000Z
-DTEND:20261129T000000Z
-SUMMARY:Hammer 美术馆亲子 Art Lab(免费)
-LOCATION:Hammer Museum\, 10899 Wilshire Blvd\, Los Angeles\, CA 90024
-DESCRIPTION:🎨 免费随到随做的艺术工作室。\n费用:免费\nht
- tps://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026
+UID:burton-chace-game-night-1201-2026-12-01@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261202T013000Z
+DTEND:20261202T033000Z
+SUMMARY:Burton Chace 公园邻里游戏夜(免费)
+LOCATION:Burton Chace Park\, 13650 Mindanao Way\, Marina del Rey\, CA 90292
+DESCRIPTION:🎲 免费社区游戏夜\,认识邻居。\n费用:免费\nhtt
+ ps://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026
 URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
 END:VEVENT
 BEGIN:VEVENT
-UID:home-alone-dodger-2026-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261129T000000Z
-DTEND:20261129T040000Z
-SUMMARY:道奇体育场露天看《小鬼当家》
-LOCATION:Dodger Stadium\, 1000 Vin Scully Ave\, Los Angeles\, CA 90012
-DESCRIPTION:🎬 在道奇体育场露天看圣诞经典《小鬼当家》
- 。\n费用:以官网为准\nhttps://www.funwithkidsinla.com/post/free-chr
- istmas-events-los-angeles-2026
+UID:lennox-lacma-art-1202-2026-12-02@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Lennox 图书馆 LACMA 免费艺术课
+LOCATION:Lennox Library\, 4359 Lennox Blvd\, Lennox\, CA 90304
+DESCRIPTION:🎨 「纸和陶土塑形」免费随到随做。\n费用:免
+ 费\nhttps://www.funwithkidsinla.com/post/free-christmas-events-los-angele
+ s-2026
 URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
 END:VEVENT
 BEGIN:VEVENT
-UID:terranea-tree-lighting-2026-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261129T003000Z
-DTEND:20261129T023000Z
-SUMMARY:Terranea 海边度假村圣诞点灯
-LOCATION:Terranea Resort\, 100 Terranea Way\, Rancho Palos Verdes\, CA 9027
- 5
-DESCRIPTION:🎄 海边度假村的点灯\,4:30 开始。\n费用:免费\nh
- ttps://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026
+UID:sparkle-dtla-2026-2026-12-03@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261204T010000Z
+DTEND:20261204T050000Z
+SUMMARY:Sparkle DTLA 灯光秀(免费)
+LOCATION:The Bloc\, 700 S Flower St\, Los Angeles\, CA 90017
+DESCRIPTION:✨ 每个整点一场灯光秀\,免费\,到 12/31。\n费用:
+ 免费\nhttps://www.funwithkidsinla.com/post/free-christmas-events-los-ang
+ eles-2026
 URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
 END:VEVENT
 BEGIN:VEVENT
-UID:smorgasburg-holiday-2026-2026-11-29@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261129T180000Z
-DTEND:20261130T000000Z
-SUMMARY:Smorgasburg 节日市集开幕(免费入场)
-LOCATION:ROW DTLA\, 777 S Alameda St\, Los Angeles\, CA 90021
-DESCRIPTION:🍜 美食市集的节日季开幕\,免费入场\,到 12/20。
- \n费用:免费\nhttps://www.funwithkidsinla.com/post/free-christmas-event
- s-los-angeles-2026
-URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
- 2026
-END:VEVENT
-BEGIN:VEVENT
-UID:fillmore-tree-lighting-2026-2026-11-29@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261130T010000Z
-DTEND:20261130T040000Z
-SUMMARY:Fillmore 小镇点灯 + 夜市
-LOCATION:Downtown Fillmore\, 250 Central Ave\, Fillmore\, CA 93015
-DESCRIPTION:🌟 小镇点灯和夜市。\n费用:免费\nhttps://www.funwi
- thkidsinla.com/post/free-christmas-events-los-angeles-2026
-URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
- 2026
-END:VEVENT
-BEGIN:VEVENT
-UID:hollywood-christmas-parade-2026-2026-11-29@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261130T013000Z
-DTEND:20261130T033000Z
-SUMMARY:好莱坞圣诞大游行
-LOCATION:Hollywood Boulevard\, Hollywood Blvd & Highland Ave\, Los Angeles\
- , CA 90028
-DESCRIPTION:🎅 感恩节后周日的好莱坞大道圣诞游行。沿街
- 观看免费\,看台票在官方售票页购买\;开始时间一说 5:30 P
- M(Ticketmaster)\,一说待定。\n费用:免费\nhttps://www.timeout.com/l
- os-angeles/things-to-do/thanksgiving-activities-and-events-for-los-angeles
-URL:https://www.timeout.com/los-angeles/things-to-do/thanksgiving-activitie
- s-and-events-for-los-angeles
+UID:mdr-boat-parade-2026-2026-12-12@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261213T020000Z
+DTEND:20261213T040000Z
+SUMMARY:Marina del Rey 圣诞灯船游行(免费)
+LOCATION:Marina del Rey\, Burton Chace Park\, Marina del Rey\, CA 90292
+DESCRIPTION:⛵ 挂满灯的船在码头巡游\,免费观看\;时间以官
+ 网为准。\n费用:免费\nhttps://www.funwithkidsinla.com/post/holiday-
+ boat-parades-around-los-angeles
+URL:https://www.funwithkidsinla.com/post/holiday-boat-parades-around-los-an
+ geles
 END:VEVENT
 END:VCALENDAR

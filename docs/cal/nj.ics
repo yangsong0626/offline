@@ -8,156 +8,155 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:smithville-lights-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T223000Z
-DTEND:20261128T013000Z
-SUMMARY:Smithville 湖上圣诞树灯光秀(免费)
-LOCATION:Historic Smithville\, 1 N New York Rd\, Galloway\, NJ 08205
-DESCRIPTION:🎄 100 多棵圣诞树漂在湖面上\,配合音乐亮灯\,
- 每晚 5:30–8:30\,风雨无阻\,免费。开幕日各来源说法不一(
- 11/26、27 或 28)\,一份指南说只在周四到周日开放\,以官网
- 为准。\n费用:免费\nhttps://www.njfamily.com/events/holiday-light-sh
- ow-in-historic-smithville/
-URL:https://www.njfamily.com/events/holiday-light-show-in-historic-smithvil
- le/
+UID:demott-mahjong-1201-2026-12-01@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261201T230000Z
+DTEND:20261202T010000Z
+SUMMARY:Franklin 图书馆 DeMott Lane 分馆麻将
+LOCATION:Franklin Township Library – DeMott Lane\, 700 DeMott Ln\, Somers
+ et\, NJ 08873
+DESCRIPTION:🀄 随到随玩的麻将晚上。\n费用:免费\nhttps://fra
+ nklintwp.libnet.info/event/15500785
+URL:https://franklintwp.libnet.info/event/15500785
 END:VEVENT
 BEGIN:VEVENT
-UID:clinton-dickens-days-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Clinton 狄更斯节 + 小镇点灯(免费)
-LOCATION:Main Street\, Clinton\, Main St\, Clinton\, NJ 08809
-DESCRIPTION:🎩 小镇变身维多利亚村庄:马车、唱诗、讲故事
- \,还有 Main St 的社区点灯。免费。11/27–29。\n费用:免费\n
- https://newjerseyisntboring.com/njibs-guide-to-70-new-jersey-november-even
- ts-festivals-2026/
-URL:https://newjerseyisntboring.com/njibs-guide-to-70-new-jersey-november-e
- vents-festivals-2026/
+UID:raritan-mahjong-1202-2026-12-02@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261202T150000Z
+DTEND:20261202T170000Z
+SUMMARY:Raritan 图书馆麻将
+LOCATION:Raritan Public Library\, 54 E Somerset St\, Raritan\, NJ 08869
+DESCRIPTION:🀄 图书馆的麻将时间\,来认识牌友。\n费用:免
+ 费\nhttps://sclsnj.libnet.info/event/17675243
+URL:https://sclsnj.libnet.info/event/17675243
 END:VEVENT
 BEGIN:VEVENT
-UID:red-mill-winter-village-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Red Mill 冬日村庄集市(Clinton)
-LOCATION:Red Mill Museum Village\, 56 Main St\, Clinton\, NJ 08809
-DESCRIPTION:🧣 有暖气的户外节日集市\,50 多个本地手作摊
- 、餐车和活动\,和狄更斯节同一个周末。11/27–29。\n费用
- :以官网为准\nhttps://www.njfamily.com/things-to-do-this-weekend-in-ne
- w-jersey-november-27-29/
-URL:https://www.njfamily.com/things-to-do-this-weekend-in-new-jersey-novemb
- er-27-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:norz-hill-hayride-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Norz Hill 农场灯光拖拉机干草车
-LOCATION:Norz Hill Farm\, Hillsborough\, NJ 08844
-DESCRIPTION:🚜 坐拖拉机拉的干草车穿过节日灯光。周五到
- 周日开放\,11/27–12/20。\n费用:以官网为准\nhttps://www.njfami
- ly.com/things-to-do-this-weekend-in-new-jersey-november-27-29/
-URL:https://www.njfamily.com/things-to-do-this-weekend-in-new-jersey-novemb
- er-27-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:fairy-tale-forest-winter-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Fairy Tale Forest 冬季仙境步道
-LOCATION:Fairy Tale Forest\, 140 Oak Ridge Rd\, Oak Ridge\, NJ 07438
-DESCRIPTION:❄️ 童话森林的冬季步道\,可以见到圣诞老人和
- 朋友们。11/27–12/27。\n费用:以官网为准\nhttps://www.njfamily
- .com/things-to-do-this-thanksgiving-weekend-in-nj/
-URL:https://www.njfamily.com/things-to-do-this-thanksgiving-weekend-in-nj/
-END:VEVENT
-BEGIN:VEVENT
-UID:scls-saturday-fun-1128-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261128T160000Z
-DTEND:20261128T180000Z
-SUMMARY:Hillsborough 图书馆周六亲子时光
-LOCATION:Somerset County Library – Hillsborough\, 379 S Branch Rd\, Hills
- borough\, NJ 08844
-DESCRIPTION:🎨 周六上午的免费亲子活动。\n费用:免费\nhttps
- ://sclsnj.libnet.info/event/17503773
-URL:https://sclsnj.libnet.info/event/17503773
-END:VEVENT
-BEGIN:VEVENT
-UID:princeton-math-circle-1128-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261128T190000Z
-DTEND:20261128T210000Z
-SUMMARY:普林斯顿图书馆儿童数学圈
+UID:princeton-lego-1201-2026-12-01@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261201T203000Z
+DTEND:20261201T223000Z
+SUMMARY:普林斯顿图书馆周二乐高
 LOCATION:Princeton Public Library\, 65 Witherspoon St\, Princeton\, NJ 0854
  2
-DESCRIPTION:🧮 图书馆的儿童数学游戏小组\,免费。\n费用:
- 免费\nhttps://princetonlibrary.libnet.info/event/17734165
-URL:https://princetonlibrary.libnet.info/event/17734165
+DESCRIPTION:🧱 放学后的免费乐高时间。\n费用:免费\nhttps://
+ princetonlibrary.libnet.info/event/17212651
+URL:https://princetonlibrary.libnet.info/event/17212651
 END:VEVENT
 BEGIN:VEVENT
-UID:morristown-green-festival-2026-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Morristown Green 圣诞节(免费\,有小火车)
-LOCATION:Morristown Green\, Morristown Green\, Morristown\, NJ 07960
-DESCRIPTION:🚂 免费的小镇圣诞节\,有手工和迷你小火车\;和
- 圣诞老人见面另收费。11/28–12/20。\n费用:免费\nhttps://www
- .njfamily.com/things-to-do-this-thanksgiving-weekend-in-nj/
-URL:https://www.njfamily.com/things-to-do-this-thanksgiving-weekend-in-nj/
-END:VEVENT
-BEGIN:VEVENT
-UID:morris-county-farms-xmas-2026-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Denville 农场圣诞嘉年华(圣诞老人、充气城堡)
-LOCATION:Morris County Farms\, Denville\, NJ 07834
-DESCRIPTION:🎅 11/28–29\,和圣诞老人见面、充气城堡和滑梯
- 、节日小吃。\n费用:以官网为准\nhttps://www.njfamily.com/thing
- s-to-do-this-thanksgiving-weekend-in-nj/
-URL:https://www.njfamily.com/things-to-do-this-thanksgiving-weekend-in-nj/
-END:VEVENT
-BEGIN:VEVENT
-UID:edison-salsa-1129-2026-11-29@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261129T190000Z
-DTEND:20261129T210000Z
-SUMMARY:Edison 图书馆萨尔萨舞课
+UID:edison-hanukkah-craft-1202-2026-12-02@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261202T230000Z
+DTEND:20261203T010000Z
+SUMMARY:Edison 图书馆光明节手工
 LOCATION:Edison Public Library – Main\, 340 Plainfield Ave\, Edison\, NJ 
  08817
-DESCRIPTION:💃 免费萨尔萨舞课\,一个人去也能认识新朋友
- 。\n费用:免费\nhttps://edisonpubliclibrary.libnet.info/event/17666167
-URL:https://edisonpubliclibrary.libnet.info/event/17666167
+DESCRIPTION:🕎 免费光明节手工。\n费用:免费\nhttps://edisonpub
+ liclibrary.libnet.info/event/17897524
+URL:https://edisonpubliclibrary.libnet.info/event/17897524
 END:VEVENT
 BEGIN:VEVENT
-UID:princeton-jazz-1129-2026-11-29@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261129T200000Z
-DTEND:20261129T220000Z
-SUMMARY:普林斯顿图书馆爵士四重奏音乐会
-LOCATION:Princeton Public Library\, 65 Witherspoon St\, Princeton\, NJ 0854
- 2
-DESCRIPTION:🎷 图书馆里的免费音乐会。\n费用:免费\nhttps://
- princetonlibrary.libnet.info/event/17671602
-URL:https://princetonlibrary.libnet.info/event/17671602
+UID:td-winter-festival-2026-2026-12-04@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261204T210000Z
+DTEND:20261204T230000Z
+SUMMARY:Mount Laurel TD 冬季节
+LOCATION:TD University\, 4140 Church Rd\, Mount Laurel\, NJ 08054
+DESCRIPTION:⛸️ 冬季节日活动。\n费用:以官网为准\nhttps://m
+ ommypoppins.com/philadelphia-kids/event/events/td-winter-festival
+URL:https://mommypoppins.com/philadelphia-kids/event/events/td-winter-festi
+ val
 END:VEVENT
 BEGIN:VEVENT
-UID:long-branch-tree-lighting-2026-2026-11-29@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261129T210000Z
-DTEND:20261129T230000Z
-SUMMARY:Long Branch Pier Village 圣诞点灯
-LOCATION:Pier Village\, Pier Village\, Long Branch\, NJ 07740
-DESCRIPTION:✨ 海边小镇的圣诞点灯。日期各来源不一(11/29 
- 或 11/30)\,以官网为准。\n费用:以官网为准\nhttps://www.njfami
- ly.com/things-to-do-this-weekend-in-new-jersey-november-27-29/
-URL:https://www.njfamily.com/things-to-do-this-weekend-in-new-jersey-novemb
- er-27-29/
+UID:gnometown-2026-2026-12-04@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261204T220000Z
+DTEND:20261205T000000Z
+SUMMARY:Washington 小镇「地精镇」节日
+LOCATION:Downtown Washington Borough\, 44 E Washington Ave\, Washington\, N
+ J 07882
+DESCRIPTION:🧙 满街小地精装饰的节日小镇。\n费用:以官网
+ 为准\nhttps://mommypoppins.com/new-jersey-kids/event/events/gnometown-ho
+ liday-in-washington-borough
+URL:https://mommypoppins.com/new-jersey-kids/event/events/gnometown-holiday
+ -in-washington-borough
+END:VEVENT
+BEGIN:VEVENT
+UID:creamy-acres-lights-2026-2026-12-04@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261204T223000Z
+DTEND:20261205T003000Z
+SUMMARY:Creamy Acres 农场灯光夜
+LOCATION:Creamy Acres Farm\, 448 Lincoln Mill Rd\, Mullica Hill\, NJ 08062
+DESCRIPTION:💡 农场里的节日灯光。\n费用:以官网为准\nhttps
+ ://mommypoppins.com/new-jersey-kids/event/events/night-of-lights-at-creamy
+ -acres-farms
+URL:https://mommypoppins.com/new-jersey-kids/event/events/night-of-lights-a
+ t-creamy-acres-farms
+END:VEVENT
+BEGIN:VEVENT
+UID:union-winter-wonderland-2026-2026-12-04@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Union 冬季仙境 + 节日村
+LOCATION:Union Town Hall\, 1976 Morris Ave\, Union\, NJ 07083
+DESCRIPTION:❄️ 市政厅前的冬季仙境和节日村。\n费用:以
+ 官网为准\nhttps://mommypoppins.com/new-jersey-kids/event/events/winter
+ -wonderland-holiday-village-in-unio
+URL:https://mommypoppins.com/new-jersey-kids/event/events/winter-wonderland
+ -holiday-village-in-unio
+END:VEVENT
+BEGIN:VEVENT
+UID:toms-river-winter-2026-2026-12-04@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Toms River 冬季仙境周末
+LOCATION:Toms River Library\, 101 Washington St\, Toms River\, NJ 08753
+DESCRIPTION:⛄ 市中心的冬季仙境周末。\n费用:以官网为准\n
+ https://mommypoppins.com/new-jersey-kids/event/events/toms-river-winter-wo
+ nderland-weekend
+URL:https://mommypoppins.com/new-jersey-kids/event/events/toms-river-winter
+ -wonderland-weekend
+END:VEVENT
+BEGIN:VEVENT
+UID:maplewood-dickens-2026-2026-12-05@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:Maplewood 狄更斯村
+LOCATION:Maplewood Village\, Ricalton Square\, Maplewood\, NJ 07040
+DESCRIPTION:🎩 小镇变成狄更斯笔下的维多利亚村。\n费用:
+ 以官网为准\nhttps://mommypoppins.com/new-jersey-kids/event/events/dic
+ kens-village-in-maplewood
+URL:https://mommypoppins.com/new-jersey-kids/event/events/dickens-village-i
+ n-maplewood
+END:VEVENT
+BEGIN:VEVENT
+UID:scotch-plains-holiday-2026-2026-12-06@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:Scotch Plains 小镇节日庆典
+LOCATION:Alan Augustine Village Green\, 430 Park Ave\, Scotch Plains\, NJ 0
+ 7076
+DESCRIPTION:🎄 小镇绿地上的节日庆典。\n费用:以官网为准\
+ nhttps://mommypoppins.com/new-jersey-kids/event/events/scotch-plains-holid
+ ay-celebration
+URL:https://mommypoppins.com/new-jersey-kids/event/events/scotch-plains-hol
+ iday-celebration
+END:VEVENT
+BEGIN:VEVENT
+UID:katz-jcc-menorah-2026-2026-12-06@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Katz JCC 光明节烛台手作
+LOCATION:Katz JCC\, 1301 Springdale Rd\, Cherry Hill\, NJ 08003
+DESCRIPTION:🕎 亲手做光明节烛台。\n费用:以官网为准\nhttps
+ ://mommypoppins.com/new-jersey-kids/event/events/happy-hanukkah-menorah-ma
+ king-and-more-at
+URL:https://mommypoppins.com/new-jersey-kids/event/events/happy-hanukkah-me
+ norah-making-and-more-at
 END:VEVENT
 END:VCALENDAR
