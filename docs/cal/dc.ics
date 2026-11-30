@@ -8,85 +8,34 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:nmai-heritage-day-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T163000Z
-DTEND:20261127T210000Z
-SUMMARY:美洲印第安人博物馆原住民传统日(免费)
-LOCATION:National Museum of the American Indian\, 4th St SW & Independence 
- Ave SW\, Washington\, DC 20560
-DESCRIPTION:🪶 原住民传统日活动\,免费。\n费用:免费\nhttps:
- //www.kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-26-29/
-URL:https://www.kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-
- 26-29/
+UID:downtowndc-market-2026-2026-12-01@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261201T170000Z
+DTEND:20261202T010000Z
+SUMMARY:DowntownDC 节日市集(免费)
+LOCATION:8th & F Streets NW\, 8th St NW & F St NW\, Washington\, DC 20004
+DESCRIPTION:🛍️ 免费入场\,到 12/23。\n费用:免费\nhttps://wash
+ ingtonian.com/2026/11/26/december-culture-guide-things-to-do-in-the-dc-are
+ a-2026/
+URL:https://washingtonian.com/2026/11/26/december-culture-guide-things-to-d
+ o-in-the-dc-area-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:eastern-market-night-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T220000Z
-DTEND:20261128T020000Z
-SUMMARY:Eastern Market 节日夜市开幕(免费)
-LOCATION:Eastern Market North Hall\, 225 7th St SE\, Washington\, DC 20003
-DESCRIPTION:🏮 节日夜市开幕\,免费入场。\n费用:免费\nhttps:
- //www.kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-26-29/
-URL:https://www.kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-
- 26-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:mosaic-tree-lighting-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261127T230000Z
-DTEND:20261128T010000Z
-SUMMARY:Mosaic District 圣诞点灯(免费)
-LOCATION:Mosaic District\, 2910 District Ave\, Fairfax\, VA 22031
-DESCRIPTION:🎄 6 点点灯\,之后圣诞老人到场。\n费用:免费\nh
- ttps://www.kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-26-2
- 9/
-URL:https://www.kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-
- 26-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:folger-frost-fair-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Folger 莎士比亚图书馆冰霜市集(免费)
-LOCATION:Folger Shakespeare Library\, 201 E Capitol St SE\, Washington\, DC
-  20003
-DESCRIPTION:❄️ 图书馆节日装饰\,免费\,到 1/3\;11/27 还有讲
- 莎剧里的节庆的活动(建议捐 $10)。\n费用:免费\nhttps://www.
- kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-26-29/
-URL:https://www.kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-
- 26-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:shipgarten-costume-2026-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261128T180000Z
-DTEND:20261128T230000Z
-SUMMARY:Tysons Shipgarten 亲子变装节(免费)
-LOCATION:The Shipgarten\, Tysons\, VA 22102
-DESCRIPTION:🎭 免费亲子变装节。\n费用:免费\nhttps://www.kidfr
- iendlydc.com/2026/11/26/the-weekend-round-up-november-26-29/
-URL:https://www.kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-
- 26-29/
-END:VEVENT
-BEGIN:VEVENT
-UID:yeti-parade-2026-2026-11-29@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261129T150000Z
-DTEND:20261129T170000Z
-SUMMARY:Eastern Market 雪怪大游行(免费)
-LOCATION:Eastern Market\, 225 7th St SE\, Washington\, DC 20003
-DESCRIPTION:👹 孩子先做雪怪面具\,再一起变装游行\,免费。
- \n费用:免费\nhttps://www.kidfriendlydc.com/2026/11/26/the-weekend-roun
- d-up-november-26-29/
-URL:https://www.kidfriendlydc.com/2026/11/26/the-weekend-round-up-november-
- 26-29/
+UID:seasons-of-light-2026-2026-12-01@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Discovery Theater《光的季节》
+LOCATION:Discovery Theater\, 1100 Jefferson Dr SW\, Washington\, DC 20560
+DESCRIPTION:🕯️ 讲各种文化冬季光明节日的儿童剧\,12/1–1
+ 8。\n费用:以官网为准\nhttps://washingtonian.com/2026/11/26/decembe
+ r-culture-guide-things-to-do-in-the-dc-area-2026/
+URL:https://washingtonian.com/2026/11/26/december-culture-guide-things-to-d
+ o-in-the-dc-area-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:national-tree-100-2026-12-03@noboringweekends
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:第 100 届国家圣诞树点灯
@@ -97,5 +46,19 @@ DESCRIPTION:🎄 第 100 届!需要抽签拿票。\n费用:免费\,抽签
  e-ultimate-holiday-guide/
 URL:https://www.tripster.com/travelguide/christmas-in-washington-dc-the-ult
  imate-holiday-guide/
+END:VEVENT
+BEGIN:VEVENT
+UID:heurich-markt-2026-2026-12-03@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Heurich House 德式圣诞市集
+LOCATION:Heurich House Museum\, 1307 New Hampshire Ave NW\, Washington\, DC
+  20036
+DESCRIPTION:🍷 城堡花园里的小型手作市集\,12/3–6。\n费用:
+ 以官网为准\nhttps://washingtonian.com/2026/11/26/december-culture-gui
+ de-things-to-do-in-the-dc-area-2026/
+URL:https://washingtonian.com/2026/11/26/december-culture-guide-things-to-d
+ o-in-the-dc-area-2026/
 END:VEVENT
 END:VCALENDAR

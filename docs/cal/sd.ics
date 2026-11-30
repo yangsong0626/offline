@@ -8,87 +8,21 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:liberty-station-lighting-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261128T010000Z
-DTEND:20261128T050000Z
-SUMMARY:Liberty Station 圣诞点灯 + 露天看《格林奇》
-LOCATION:Liberty Station\, 2640 Historic Decatur Rd\, San Diego\, CA 92106
-DESCRIPTION:🎄 点灯和节日活动\,还有露天电影\,带上草地椅
- 。\n费用:免费\nhttps://www.sandiego.org/plan-your-trip/plan-by-season
- /holidays/free-holiday-activities
-URL:https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-ho
- liday-activities
-END:VEVENT
-BEGIN:VEVENT
-UID:chula-vista-light-show-2026-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART:20261128T020000Z
-DTEND:20261128T040000Z
-SUMMARY:Chula Vista 炫彩灯光秀(免费)
-LOCATION:Chula Vista\, Chula Vista\, CA 91910
-DESCRIPTION:❄️ 人造雪、音乐灯光\,孩子领免费魔法眼镜。
- 周五到周日 6 点和 7 点\,到 12/20。\n费用:免费\nhttps://www.s
- andiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activities
-URL:https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-ho
- liday-activities
-END:VEVENT
-BEGIN:VEVENT
-UID:turkey-bash-2026-11-27@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
-SUMMARY:Alpine 动物保护区 Turkey Bash
-LOCATION:Lions\, Tigers & Bears\, 24402 Martin Way\, Alpine\, CA 91901
-DESCRIPTION:🐯 感恩节后的动物保护区特别活动\,11/27–28。\
- n费用:以官网为准\nhttps://timesofsandiego.com/san-diego-events/2026
- /11/11/san-diego-thanksgiving-weekend-guide/
-URL:https://timesofsandiego.com/san-diego-events/2026/11/11/san-diego-thank
- sgiving-weekend-guide/
-END:VEVENT
-BEGIN:VEVENT
-UID:julian-tree-lighting-2026-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Julian 小镇圣诞树点灯
-LOCATION:Pioneer Park\, Pioneer Park\, Julian\, CA 92036
-DESCRIPTION:🌲 点亮小镇的大活树\,圣诞老人免费合影、消
- 防车\,还放《格林奇》。\n费用:免费\nhttps://www.sandiego.org/
- plan-your-trip/plan-by-season/holidays/free-holiday-activities
-URL:https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-ho
- liday-activities
-END:VEVENT
-BEGIN:VEVENT
-UID:balboa-line-dancing-1128-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:巴尔博亚公园免费排舞
-LOCATION:House of Pacific Relations International Cottages\, 2191 Pan Ameri
- can Rd W\, San Diego\, CA 92101
-DESCRIPTION:🤠 不需要基础\,欢迎捐款。\n费用:免费\nhttps://w
- ww.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-activi
- ties
-URL:https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-ho
- liday-activities
-END:VEVENT
-BEGIN:VEVENT
-UID:bates-nut-farm-fair-1128-2026-11-28@noboringweekends
-DTSTAMP:20261127T000000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
-SUMMARY:Bates 坚果农场圣诞手作市集(免费)
-LOCATION:Bates Nut Farm\, 15954 Woods Valley Rd\, Valley Center\, CA 92082
-DESCRIPTION:🌰 免费手作市集\,有现场音乐。\n费用:免费\nhtt
- ps://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-holiday-
- activities
-URL:https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-ho
- liday-activities
+UID:family-tree-farm-2026-2026-12-01@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART:20261201T180000Z
+DTEND:20261202T050000Z
+SUMMARY:El Cajon 家庭圣诞树农场(免费入场)
+LOCATION:Family Christmas Tree Farm\, 300 Pepper Dr\, El Cajon\, CA 92021
+DESCRIPTION:🌲 砍圣诞树、干草车、小动物园\,每天 10–9 点
+ 。\n费用:免费\nhttps://www.sandiegofamily.com/things-to-do/events-cal
+ endar/category/285-free
+URL:https://www.sandiegofamily.com/things-to-do/events-calendar/category/28
+ 5-free
 END:VEVENT
 BEGIN:VEVENT
 UID:december-nights-2026-12-04@noboringweekends
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:巴尔博亚公园 December Nights(12/4–5)
@@ -97,5 +31,18 @@ DESCRIPTION:🌮 圣地亚哥最大的免费节日庆典\,各国小吃+表
  演。\n费用:免费\nhttps://lajollamom.com/san-diego-holiday-events-chr
  istmas/
 URL:https://lajollamom.com/san-diego-holiday-events-christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:coronado-parade-2026-2026-12-04@noboringweekends
+DTSTAMP:20261130T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:科罗纳多节日游行 + 点灯(免费)
+LOCATION:Orange Ave\, Orange Ave\, Coronado\, CA 92118
+DESCRIPTION:🎄 免费游行和点灯。\n费用:免费\nhttps://www.sandi
+ egofamily.com/things-to-do/seasonal-happenings/december-holiday-events-and
+ -winter-camps
+URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/decembe
+ r-holiday-events-and-winter-camps
 END:VEVENT
 END:VCALENDAR
