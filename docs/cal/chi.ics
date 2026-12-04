@@ -8,16 +8,95 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:zoolights-free-1130-2026-11-30@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
+UID:gallagher-tree-lighting-2026-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T000000Z
+DTEND:20261205T010000Z
+SUMMARY:Wrigleyville Winterland 点灯(免费)
+LOCATION:Gallagher Way\, 3637 N Clark St\, Chicago\, IL 60613
+DESCRIPTION:🎄 免费对外开放。\n费用:免费\nhttps://blockclubchi
+ cago.org/2026/12/03/26-things-to-do-in-chicago-this-weekend-tree-lightings
+ -winter-wonderlands-and-more/
+URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
+ -weekend-tree-lightings-winter-wonderlands-and-more/
+END:VEVENT
+BEGIN:VEVENT
+UID:millennium-singalong-1204-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+SUMMARY:千禧公园节日大合唱(免费)
+LOCATION:Millennium Park\, 201 E Randolph St\, Chicago\, IL 60602
+DESCRIPTION:🎶 免费\,12 月持续举行。\n费用:免费\nhttps://bloc
+ kclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this-weekend-tree-l
+ ightings-winter-wonderlands-and-more/
+URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
+ -weekend-tree-lightings-winter-wonderlands-and-more/
+END:VEVENT
+BEGIN:VEVENT
+UID:hyde-park-hollyday-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T160000Z
+DTEND:20261205T200000Z
+SUMMARY:Hyde Park Holly-Day(冰雕、真驯鹿)
+LOCATION:Harper Court\, 5235 S Harper Ct\, Chicago\, IL 60615
+DESCRIPTION:🦌 冰雕、免费和 Soul Santa 合影、真驯鹿和手工
+ 。\n费用:免费\nhttps://blockclubchicago.org/2026/12/03/26-things-to-d
+ o-in-chicago-this-weekend-tree-lightings-winter-wonderlands-and-more/
+URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
+ -weekend-tree-lightings-winter-wonderlands-and-more/
+END:VEVENT
+BEGIN:VEVENT
+UID:oak-park-winterfest-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T160000Z
+DTEND:20261205T180000Z
+SUMMARY:Oak Park 冬季节 + 饼干步行
+LOCATION:Downtown Oak Park\, Marion St & Lake St\, Oak Park\, IL 60301
+DESCRIPTION:🍪 冬季节和饼干步行。\n费用:以官网为准\nhttps
+ ://mommypoppins.com/chicago-kids/event/events/oak-park-winterfest-and-cook
+ ie-walk
+URL:https://mommypoppins.com/chicago-kids/event/events/oak-park-winterfest-
+ and-cookie-walk
+END:VEVENT
+BEGIN:VEVENT
+UID:wicker-park-wonderland-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T180000Z
+DTEND:20261206T000000Z
+SUMMARY:Wicker Park 冬季仙境 + 点灯(免费)
+LOCATION:Metzger Court\, 1260 N Milwaukee Ave\, Chicago\, IL 60622
+DESCRIPTION:⛸️ 免费和圣诞老人拍照、热可可、篝火和免
+ 费溜冰\,5 点点灯。\n费用:免费\nhttps://blockclubchicago.org/202
+ 6/12/03/26-things-to-do-in-chicago-this-weekend-tree-lightings-winter-wond
+ erlands-and-more/
+URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
+ -weekend-tree-lightings-winter-wonderlands-and-more/
+END:VEVENT
+BEGIN:VEVENT
+UID:austin-lighting-parade-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
+SUMMARY:Austin 社区点灯 + 游行(免费小吃)
+LOCATION:Austin\, 5701 W Madison St\, Chicago\, IL 60644
+DESCRIPTION:🌭 免费热狗、汉堡和烤棉花糖。\n费用:免费\nht
+ tps://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this-week
+ end-tree-lightings-winter-wonderlands-and-more/
+URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
+ -weekend-tree-lightings-winter-wonderlands-and-more/
+END:VEVENT
+BEGIN:VEVENT
+UID:zoolights-free-1207-2026-12-07@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:林肯公园 ZooLights 周一免费
 LOCATION:Lincoln Park Zoo\, 2001 N Clark St\, Chicago\, IL 60614
-DESCRIPTION:💡 周一免费\,需预约分时段票。\n费用:免费\nhtt
- ps://www.chicagoparent.com/holiday-guide/thanksgiving-chicago-family-activ
- ities
-URL:https://www.chicagoparent.com/holiday-guide/thanksgiving-chicago-family
- -activities
+DESCRIPTION:💡 12/7、12/14 周一免费\,需提前预约。\n费用:免
+ 费\nhttps://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-th
+ is-weekend-tree-lightings-winter-wonderlands-and-more/
+URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
+ -weekend-tree-lightings-winter-wonderlands-and-more/
 END:VEVENT
 END:VCALENDAR

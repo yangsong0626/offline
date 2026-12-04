@@ -8,57 +8,96 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:downtowndc-market-2026-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T170000Z
-DTEND:20261202T010000Z
-SUMMARY:DowntownDC 节日市集(免费)
-LOCATION:8th & F Streets NW\, 8th St NW & F St NW\, Washington\, DC 20004
-DESCRIPTION:🛍️ 免费入场\,到 12/23。\n费用:免费\nhttps://wash
- ingtonian.com/2026/11/26/december-culture-guide-things-to-do-in-the-dc-are
- a-2026/
-URL:https://washingtonian.com/2026/11/26/december-culture-guide-things-to-d
- o-in-the-dc-area-2026/
+UID:ellipse-holidays-2026-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:白宫椭圆草坪节日(国家圣诞树、50 州小火车\,免费)
+LOCATION:President's Park\, President's Park\, Washington\, DC 20500
+DESCRIPTION:🚂 国家圣诞树、国家烛台和代表 50 州的小火车
+ \,12/4–31。\n费用:免费\nhttps://www.kidfriendlydc.com/2026/12/03/th
+ e-weekend-round-up-december-4-6-3/
+URL:https://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-
+ 4-6-3/
 END:VEVENT
 BEGIN:VEVENT
-UID:seasons-of-light-2026-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:Discovery Theater《光的季节》
-LOCATION:Discovery Theater\, 1100 Jefferson Dr SW\, Washington\, DC 20560
-DESCRIPTION:🕯️ 讲各种文化冬季光明节日的儿童剧\,12/1–1
- 8。\n费用:以官网为准\nhttps://washingtonian.com/2026/11/26/decembe
- r-culture-guide-things-to-do-in-the-dc-area-2026/
-URL:https://washingtonian.com/2026/11/26/december-culture-guide-things-to-d
- o-in-the-dc-area-2026/
+UID:capital-turnaround-village-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T150000Z
+DTEND:20261205T190000Z
+SUMMARY:Capital Turnaround 圣诞村(免费)
+LOCATION:Capital Turnaround\, 700 M St SE\, Washington\, DC 20003
+DESCRIPTION:🚂 坐小火车、点心和圣诞老人合影。\n费用:免
+ 费\nhttps://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-decembe
+ r-4-6-3/
+URL:https://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-
+ 4-6-3/
 END:VEVENT
 BEGIN:VEVENT
-UID:national-tree-100-2026-12-03@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:第 100 届国家圣诞树点灯
-LOCATION:The Ellipse\, President's Park\, The Ellipse\, Washington\, DC 205
- 00
-DESCRIPTION:🎄 第 100 届!需要抽签拿票。\n费用:免费\,抽签
- 取票\nhttps://www.tripster.com/travelguide/christmas-in-washington-dc-th
- e-ultimate-holiday-guide/
-URL:https://www.tripster.com/travelguide/christmas-in-washington-dc-the-ult
- imate-holiday-guide/
+UID:nga-first-saturday-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T150000Z
+DTEND:20261205T200000Z
+SUMMARY:国家美术馆节日第一个周六(免费)
+LOCATION:National Gallery of Art\, 6th St & Constitution Ave NW\, Washingto
+ n\, DC 20565
+DESCRIPTION:🎨 圆厅合唱、做装饰、儿童短片、画脸和儿童
+ 瑜伽。\n费用:免费\nhttps://www.kidfriendlydc.com/2026/12/03/the-wee
+ kend-round-up-december-4-6-3/
+URL:https://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-
+ 4-6-3/
 END:VEVENT
 BEGIN:VEVENT
-UID:heurich-markt-2026-2026-12-03@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Heurich House 德式圣诞市集
-LOCATION:Heurich House Museum\, 1307 New Hampshire Ave NW\, Washington\, DC
-  20036
-DESCRIPTION:🍷 城堡花园里的小型手作市集\,12/3–6。\n费用:
- 以官网为准\nhttps://washingtonian.com/2026/11/26/december-culture-gui
- de-things-to-do-in-the-dc-area-2026/
-URL:https://washingtonian.com/2026/11/26/december-culture-guide-things-to-d
- o-in-the-dc-area-2026/
+UID:nmai-native-market-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T150000Z
+DTEND:20261205T220000Z
+SUMMARY:美洲印第安人博物馆原住民艺术市集(免费)
+LOCATION:National Museum of the American Indian\, 4th St SW & Independence 
+ Ave SW\, Washington\, DC 20560
+DESCRIPTION:🪶 12/5–6\,原住民艺术家亲自出售作品。\n费用:
+ 免费\nhttps://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-dece
+ mber-4-6-3/
+URL:https://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-
+ 4-6-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:wharf-boat-parade-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T220000Z
+DTEND:20261206T020000Z
+SUMMARY:The Wharf 节日灯船游行(免费)
+LOCATION:The Wharf\, 760 Maine Ave SW\, Washington\, DC 20024
+DESCRIPTION:⛵ 60 多艘彩灯船\,岸上有音乐、做装饰和圣诞老
+ 人。\n费用:免费\nhttps://www.kidfriendlydc.com/2026/12/03/the-weeken
+ d-round-up-december-4-6-3/
+URL:https://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-
+ 4-6-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:stead-park-winterfest-2026-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261206T153000Z
+DTEND:20261206T173000Z
+SUMMARY:Stead 公园冬季节(免费圣诞老人合影)
+LOCATION:Stead Park\, 1625 P St NW\, Washington\, DC 20036
+DESCRIPTION:☕ 手工、游戏、热可可和免费圣诞老人合影。\n
+ 费用:免费\nhttps://www.kidfriendlydc.com/2026/12/03/the-weekend-round-
+ up-december-4-6-3/
+URL:https://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-
+ 4-6-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:canal-park-lighting-2026-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261206T220000Z
+DTEND:20261207T020000Z
+SUMMARY:Canal 公园点灯(前 100 人免费溜冰)
+LOCATION:Canal Park\, 200 M St SE\, Washington\, DC 20003
+DESCRIPTION:⛸️ 音乐、点心、赠品\,前 100 位免费溜冰。\n
+ 费用:免费\nhttps://www.kidfriendlydc.com/2026/12/03/the-weekend-round-
+ up-december-4-6-3/
+URL:https://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-
+ 4-6-3/
 END:VEVENT
 END:VCALENDAR

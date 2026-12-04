@@ -8,25 +8,74 @@ X-WR-TIMEZONE:America/Toronto
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:fleurs-de-villes-2026-2026-12-02@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Bloor-Yorkville 花艺展 Fleurs de Villes NOËL(免费)
-LOCATION:Bloor-Yorkville\, Yorkville Ave\, Toronto\, ON M5R 1B9
-DESCRIPTION:💐 街头花艺装置\,12/2–6\,免费。\n费用:免费\nht
- tps://www.todocanada.ca/free-things-toronto/
-URL:https://www.todocanada.ca/free-things-toronto/
+UID:tpl-yangqin-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:多伦多图书馆:扬琴大师演奏(免费)
+LOCATION:Toronto Public Library – Albert Campbell\, 496 Birchmount Rd\, S
+ carborough\, ON M1K 1N8
+DESCRIPTION:🎶 图书馆里的扬琴演奏会\,免费。\n费用:免费\n
+ https://tpl.bibliocommons.com/events/6a8cded1b204780029953ec9
+URL:https://tpl.bibliocommons.com/events/6a8cded1b204780029953ec9
 END:VEVENT
 BEGIN:VEVENT
-UID:spadina-holiday-2026-2026-12-02@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-SUMMARY:Spadina 博物馆 1920 年代圣诞(免费)
+UID:ccctimf-gala-1213-2026-12-13@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261213T183000Z
+DTEND:20261213T203000Z
+SUMMARY:第 17 届 CCCTIMF 音乐节闭幕音乐会
+LOCATION:P. C. Ho Theatre\, CCCGT\, 5183 Sheppard Ave E\, Scarborough\, ON 
+ M1B 5Z5
+DESCRIPTION:🎻 多伦多华人文化中心音乐节的颁奖音乐会。\
+ n费用:以官网为准\nhttps://cccgt.org/events/the-17th-ccctimf-gala-co
+ ncert-and-awards-ceremony/
+URL:https://cccgt.org/events/the-17th-ccctimf-gala-concert-and-awards-cerem
+ ony/
+END:VEVENT
+BEGIN:VEVENT
+UID:spadina-holiday-1204-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Spadina 博物馆 1920 年代圣诞(免费\,到 1/3)
 LOCATION:Spadina Museum\, 285 Spadina Rd\, Toronto\, ON M5R 2V5
-DESCRIPTION:🕰️ 参观布置成 1920 年代圣诞的老宅\,免费。\n
- 费用:免费\nhttps://www.todocanada.ca/free-things-toronto/
-URL:https://www.todocanada.ca/free-things-toronto/
+DESCRIPTION:🕰️ 布置成 1920 年代圣诞的老宅\,免费。\n费用
+ :免费\nhttps://www.todocanada.ca/things-to-do-in-toronto-kids-this-weeke
+ nd/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:cabbagetown-patch-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Cabbagetown Holiday in the Patch(免费)
+LOCATION:Cabbagetown\, Carlton St & Parliament St\, Toronto\, ON M5A 2L1
+DESCRIPTION:🎄 社区节日\,全年龄\,免费。\n费用:免费\nhttps:/
+ /www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:college-park-ice-trail-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:College Park 冰道(免费借冰鞋)
+LOCATION:College Park\, 444 Yonge St\, Toronto\, ON M5B 2H4
+DESCRIPTION:⛸️ 可以免费借冰鞋。\n费用:免费\nhttps://www.tod
+ ocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:vaughan-holiday-market-2026-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:旺市节日市集(免费)
+LOCATION:Bellvue Event Centre\, Concord\, Vaughan\, ON
+DESCRIPTION:🛍️ 免费节日市集。\n费用:免费\nhttps://www.todoc
+ anada.ca/things-to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
 END:VEVENT
 END:VCALENDAR

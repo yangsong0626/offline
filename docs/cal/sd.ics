@@ -8,21 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:family-tree-farm-2026-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T180000Z
-DTEND:20261202T050000Z
-SUMMARY:El Cajon 家庭圣诞树农场(免费入场)
-LOCATION:Family Christmas Tree Farm\, 300 Pepper Dr\, El Cajon\, CA 92021
-DESCRIPTION:🌲 砍圣诞树、干草车、小动物园\,每天 10–9 点
- 。\n费用:免费\nhttps://www.sandiegofamily.com/things-to-do/events-cal
- endar/category/285-free
-URL:https://www.sandiegofamily.com/things-to-do/events-calendar/category/28
- 5-free
-END:VEVENT
-BEGIN:VEVENT
 UID:december-nights-2026-12-04@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:巴尔博亚公园 December Nights(12/4–5)
@@ -34,7 +21,7 @@ URL:https://lajollamom.com/san-diego-holiday-events-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:coronado-parade-2026-2026-12-04@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:科罗纳多节日游行 + 点灯(免费)
@@ -44,5 +31,71 @@ DESCRIPTION:🎄 免费游行和点灯。\n费用:免费\nhttps://www.sandi
  -winter-camps
 URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/decembe
  r-holiday-events-and-winter-camps
+END:VEVENT
+BEGIN:VEVENT
+UID:encinitas-holiday-village-2026-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Encinitas 节日村庄 + 市集(免费)
+LOCATION:Moonlight Beach\, 400 B St\, Encinitas\, CA 92024
+DESCRIPTION:🎄 首届\,4 点点灯。\n费用:免费\nhttps://timesofsand
+ iego.com/san-diego-events/2026/12/03/san-diego-weekend-guide-dec-4-6-the-h
+ olidaze-are-upon-us/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/03/san-diego-weeke
+ nd-guide-dec-4-6-the-holidaze-are-upon-us/
+END:VEVENT
+BEGIN:VEVENT
+UID:starlight-festival-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T230000Z
+DTEND:20261206T010000Z
+SUMMARY:Starlight 节日游行 + 点灯(免费)
+LOCATION:South Bay\, Chula Vista\, CA 91910
+DESCRIPTION:🎆 3 点市集和圣诞老人\,5:30 点灯\,6 点花车游行
+ 。\n费用:免费\nhttps://timesofsandiego.com/san-diego-events/2026/12/0
+ 3/san-diego-weekend-guide-dec-4-6-the-holidaze-are-upon-us/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/03/san-diego-weeke
+ nd-guide-dec-4-6-the-holidaze-are-upon-us/
+END:VEVENT
+BEGIN:VEVENT
+UID:escondido-snow-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Escondido 艺术中心真雪节(免费)
+LOCATION:California Center for the Arts\, Escondido\, 340 N Escondido Blvd\
+ , Escondido\, CA 92025
+DESCRIPTION:❄️ 12/5–6\,真雪、圣诞老人和现场演出。\n费
+ 用:免费\nhttps://timesofsandiego.com/san-diego-events/2026/12/03/san-di
+ ego-weekend-guide-dec-4-6-the-holidaze-are-upon-us/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/03/san-diego-weeke
+ nd-guide-dec-4-6-the-holidaze-are-upon-us/
+END:VEVENT
+BEGIN:VEVENT
+UID:san-marcos-holly-jolly-2026-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261206T180000Z
+DTEND:20261207T000000Z
+SUMMARY:San Marcos Holly Jolly 圣诞市集(免费)
+LOCATION:North City\, North City\, San Marcos\, CA 92078
+DESCRIPTION:🛍️ 免费圣诞市集。\n费用:免费\nhttps://timesofsa
+ ndiego.com/san-diego-events/2026/12/03/san-diego-weekend-guide-dec-4-6-the
+ -holidaze-are-upon-us/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/03/san-diego-weeke
+ nd-guide-dec-4-6-the-holidaze-are-upon-us/
+END:VEVENT
+BEGIN:VEVENT
+UID:la-jolla-parade-2026-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261206T210000Z
+DTEND:20261207T010000Z
+SUMMARY:拉霍亚圣诞游行(第 70 届)
+LOCATION:La Jolla\, 615 Prospect St\, La Jolla\, CA 92037
+DESCRIPTION:🎄 游行和节日集会。\n费用:以官网为准\nhttps://
+ timesofsandiego.com/san-diego-events/2026/12/03/san-diego-weekend-guide-de
+ c-4-6-the-holidaze-are-upon-us/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/03/san-diego-weeke
+ nd-guide-dec-4-6-the-holidaze-are-upon-us/
 END:VEVENT
 END:VCALENDAR

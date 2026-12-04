@@ -8,55 +8,59 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:demott-mahjong-1201-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T230000Z
-DTEND:20261202T010000Z
-SUMMARY:Franklin 图书馆 DeMott Lane 分馆麻将
-LOCATION:Franklin Township Library – DeMott Lane\, 700 DeMott Ln\, Somers
- et\, NJ 08873
-DESCRIPTION:🀄 随到随玩的麻将晚上。\n费用:免费\nhttps://fra
- nklintwp.libnet.info/event/15500785
-URL:https://franklintwp.libnet.info/event/15500785
+UID:montgomery-mandarin-storytime-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T153000Z
+DTEND:20261205T173000Z
+SUMMARY:Montgomery 图书馆中文故事会
+LOCATION:Somerset County Library – Montgomery\, 100 Community Dr\, Skillm
+ an\, NJ 08558
+DESCRIPTION:📖 免费中文故事会。\n费用:免费\nhttps://sclsnj.li
+ bnet.info/event/17870275
+URL:https://sclsnj.libnet.info/event/17870275
 END:VEVENT
 BEGIN:VEVENT
-UID:raritan-mahjong-1202-2026-12-02@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261202T150000Z
-DTEND:20261202T170000Z
-SUMMARY:Raritan 图书馆麻将
-LOCATION:Raritan Public Library\, 54 E Somerset St\, Raritan\, NJ 08869
-DESCRIPTION:🀄 图书馆的麻将时间\,来认识牌友。\n费用:免
- 费\nhttps://sclsnj.libnet.info/event/17675243
-URL:https://sclsnj.libnet.info/event/17675243
-END:VEVENT
-BEGIN:VEVENT
-UID:princeton-lego-1201-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T203000Z
-DTEND:20261201T223000Z
-SUMMARY:普林斯顿图书馆周二乐高
+UID:princeton-mandarin-storytime-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T163000Z
+DTEND:20261205T183000Z
+SUMMARY:普林斯顿图书馆中文故事会
 LOCATION:Princeton Public Library\, 65 Witherspoon St\, Princeton\, NJ 0854
  2
-DESCRIPTION:🧱 放学后的免费乐高时间。\n费用:免费\nhttps://
- princetonlibrary.libnet.info/event/17212651
-URL:https://princetonlibrary.libnet.info/event/17212651
+DESCRIPTION:📖 免费中文绘本故事会。\n费用:免费\nhttps://pri
+ ncetonlibrary.libnet.info/event/17322867
+URL:https://princetonlibrary.libnet.info/event/17322867
 END:VEVENT
 BEGIN:VEVENT
-UID:edison-hanukkah-craft-1202-2026-12-02@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261202T230000Z
-DTEND:20261203T010000Z
-SUMMARY:Edison 图书馆光明节手工
-LOCATION:Edison Public Library – Main\, 340 Plainfield Ave\, Edison\, NJ 
- 08817
-DESCRIPTION:🕎 免费光明节手工。\n费用:免费\nhttps://edisonpub
- liclibrary.libnet.info/event/17897524
-URL:https://edisonpubliclibrary.libnet.info/event/17897524
+UID:nj-botanical-open-house-2026-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261204T150000Z
+DTEND:20261204T210000Z
+SUMMARY:新泽西植物园节日开放日
+LOCATION:New Jersey Botanical Garden\, 2 Morris Rd\, Ringwood\, NJ 07456
+DESCRIPTION:🌿 节日装饰开放日\,12/3–6。\n费用:以官网为准
+ \nhttps://www.njfamily.com/things-to-do-this-weekend-in-nj-december-4-6-20
+ 26/
+URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-4-6-2
+ 026/
+END:VEVENT
+BEGIN:VEVENT
+UID:asbury-bazaar-1204-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261204T200000Z
+DTEND:20261205T000000Z
+SUMMARY:Asbury Park 德式节日集市(免费)
+LOCATION:Asbury Park Convention Hall\, 1300 Ocean Ave\, Asbury Park\, NJ 07
+ 712
+DESCRIPTION:🇩🇪 免费德式圣诞集市\,和圣诞老人拍照、儿
+ 童活动和手作工坊\;周五 3–7、周六日 12–5\,开到 12/20。
+ 12/4 有小朋友自己摆摊的「Kids Create」。\n费用:免费\nhttps
+ ://thelocalgirl.com/jerseyshore/asbury-park-holiday-bazaar-2026/
+URL:https://thelocalgirl.com/jerseyshore/asbury-park-holiday-bazaar-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:td-winter-festival-2026-2026-12-04@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART:20261204T210000Z
 DTEND:20261204T230000Z
 SUMMARY:Mount Laurel TD 冬季节
@@ -68,7 +72,7 @@ URL:https://mommypoppins.com/philadelphia-kids/event/events/td-winter-festi
 END:VEVENT
 BEGIN:VEVENT
 UID:gnometown-2026-2026-12-04@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART:20261204T220000Z
 DTEND:20261205T000000Z
 SUMMARY:Washington 小镇「地精镇」节日
@@ -81,8 +85,21 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/gnometown-holiday
  -in-washington-borough
 END:VEVENT
 BEGIN:VEVENT
+UID:ridgewood-holidays-2026-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261204T220000Z
+DTEND:20261205T020000Z
+SUMMARY:Ridgewood 节日之夜 + 点灯
+LOCATION:Downtown Ridgewood\, Ridgewood\, NJ 07450
+DESCRIPTION:🎄 第 41 届:5–6 点儿童时段\,之后演出、圣诞老
+ 人和点灯。\n费用:以官网为准\nhttps://thelocalgirl.com/bergen/h
+ oliday-events-traditions-bergen-county-2026-nj/
+URL:https://thelocalgirl.com/bergen/holiday-events-traditions-bergen-county
+ -2026-nj/
+END:VEVENT
+BEGIN:VEVENT
 UID:creamy-acres-lights-2026-2026-12-04@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART:20261204T223000Z
 DTEND:20261205T003000Z
 SUMMARY:Creamy Acres 农场灯光夜
@@ -95,7 +112,7 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/night-of-lights-a
 END:VEVENT
 BEGIN:VEVENT
 UID:union-winter-wonderland-2026-2026-12-04@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Union 冬季仙境 + 节日村
@@ -108,7 +125,7 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/winter-wonderland
 END:VEVENT
 BEGIN:VEVENT
 UID:toms-river-winter-2026-2026-12-04@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Toms River 冬季仙境周末
@@ -120,8 +137,20 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/toms-river-winter
  -wonderland-weekend
 END:VEVENT
 BEGIN:VEVENT
+UID:edison-winter-decoration-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T163000Z
+DTEND:20261205T183000Z
+SUMMARY:Edison 图书馆画冬季装饰
+LOCATION:Edison Public Library – Clara Barton\, 141 Hoover Ave\, Edison\,
+  NJ 08837
+DESCRIPTION:🎨 免费手工。\n费用:免费\nhttps://edisonpubliclibrar
+ y.libnet.info/event/17857959
+URL:https://edisonpubliclibrary.libnet.info/event/17857959
+END:VEVENT
+BEGIN:VEVENT
 UID:maplewood-dickens-2026-2026-12-05@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART:20261205T180000Z
 DTEND:20261205T200000Z
 SUMMARY:Maplewood 狄更斯村
@@ -133,8 +162,36 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/dickens-village-i
  n-maplewood
 END:VEVENT
 BEGIN:VEVENT
+UID:highland-park-owl-market-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T210000Z
+DTEND:20261206T010000Z
+SUMMARY:Highland Park 猫头鹰节日手作市集
+LOCATION:Downtown Highland Park\, 212 Raritan Ave\, Highland Park\, NJ 0890
+ 4
+DESCRIPTION:🦉 市中心的手作摊位\,周六周日 4–8 点。\n费
+ 用:免费\nhttps://www.njfamily.com/things-to-do-this-weekend-in-nj-decem
+ ber-4-6-2026/
+URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-4-6-2
+ 026/
+END:VEVENT
+BEGIN:VEVENT
+UID:east-jersey-old-town-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:East Jersey 老城村节日活动
+LOCATION:East Jersey Old Town Village\, 1050 River Rd\, Piscataway\, NJ 088
+ 54
+DESCRIPTION:🏡 老城村节日活动\,每人 $5\,12 岁以下免费。\n
+ 费用:$5\,12 岁以下免费\nhttps://www.njfamily.com/things-to-do-this-
+ weekend-in-nj-december-4-6-2026/
+URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-4-6-2
+ 026/
+END:VEVENT
+BEGIN:VEVENT
 UID:scotch-plains-holiday-2026-2026-12-06@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART:20261206T180000Z
 DTEND:20261206T200000Z
 SUMMARY:Scotch Plains 小镇节日庆典
@@ -147,8 +204,20 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/scotch-plains-hol
  iday-celebration
 END:VEVENT
 BEGIN:VEVENT
+UID:edison-bubble-show-1206-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:Edison 图书馆泡泡喜剧音乐秀
+LOCATION:Edison Public Library – Main\, 340 Plainfield Ave\, Edison\, NJ 
+ 08817
+DESCRIPTION:🫧 节日泡泡秀\,免费。\n费用:免费\nhttps://edisonp
+ ubliclibrary.libnet.info/event/17536677
+URL:https://edisonpubliclibrary.libnet.info/event/17536677
+END:VEVENT
+BEGIN:VEVENT
 UID:katz-jcc-menorah-2026-2026-12-06@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART:20261206T190000Z
 DTEND:20261206T210000Z
 SUMMARY:Katz JCC 光明节烛台手作
@@ -158,5 +227,18 @@ DESCRIPTION:🕎 亲手做光明节烛台。\n费用:以官网为准\nhttps
  king-and-more-at
 URL:https://mommypoppins.com/new-jersey-kids/event/events/happy-hanukkah-me
  norah-making-and-more-at
+END:VEVENT
+BEGIN:VEVENT
+UID:mahwah-winterfest-2026-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:Mahwah 冬季节(冰雕、无人机表演)
+LOCATION:Commodore Perry Field\, Commodore Perry Field\, Mahwah\, NJ 07430
+DESCRIPTION:🚁 餐车、冰雕、和圣诞老人拍照\,还有无人机
+ 表演。\n费用:以官网为准\nhttps://thelocalgirl.com/bergen/holiday
+ -events-traditions-bergen-county-2026-nj/
+URL:https://thelocalgirl.com/bergen/holiday-events-traditions-bergen-county
+ -2026-nj/
 END:VEVENT
 END:VCALENDAR
