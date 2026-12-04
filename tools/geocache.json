@@ -3,6 +3,14 @@
 33.81354,
 -84.14185
 ],
+"atl|1197 Peachtree St NE, Atlanta, GA 30361": [
+33.78761,
+-84.38339
+],
+"atl|130 W Paces Ferry Rd NW, Atlanta, GA 30305": [
+33.84359,
+-84.38755
+],
 "atl|1345 Piedmont Ave NE, Atlanta, GA 30309": [
 33.79032,
 -84.37522
@@ -19,6 +27,10 @@
 33.95494,
 -83.98839
 ],
+"atl|2231 Campbellton Rd SW, Atlanta, GA 30311": [
+33.70519,
+-84.46136
+],
 "atl|248 Oakland Ave SE, Atlanta, GA 30312": [
 33.74623,
 -84.37481
@@ -26,6 +38,18 @@
 "atl|2757 Main St, East Point, GA 30344": [
 33.68001,
 -84.44018
+],
+"atl|285 Andrew Young International Blvd NW, Atlanta, GA 30313": [
+33.75808,
+-84.39684
+],
+"atl|3518 Broad St, Chamblee, GA 30341": [
+33.89544,
+-84.29843
+],
+"atl|3578 W Lawrenceville St, Duluth, GA 30096": [
+34.00261,
+-84.14403
 ],
 "atl|400 Avalon Blvd, Alpharetta, GA 30009": [
 34.07075,
@@ -59,6 +83,10 @@
 33.77248,
 -84.38496
 ],
+"atl|680 Dallas St NE, Atlanta, GA 30308": [
+33.76859,
+-84.36578
+],
 "atl|755 Hank Aaron Dr SE, Atlanta, GA 30315": [
 33.73432,
 -84.38798
@@ -66,6 +94,14 @@
 "atl|800 Battery Ave SE, Atlanta, GA 30339": [
 33.89173,
 -84.46863
+],
+"atl|925 Canton St, Roswell, GA 30075": [
+34.02435,
+-84.36145
+],
+"atl|9560 Spruill Rd, Johns Creek, GA 30022": [
+34.01481,
+-84.22282
 ],
 "atl|Roswell, GA 30075": [
 34.02332,
@@ -78,6 +114,10 @@
 "bos|149 Pond St, Stoneham, MA 02180": [
 42.46351,
 -71.09203
+],
+"bos|25 Harbor Shore Dr, Boston, MA 02210": [
+42.3528,
+-71.04379
 ],
 "bos|338 Newbury St, Boston, MA 02115": [
 42.34856,
@@ -135,6 +175,10 @@
 42.42685,
 -71.06837
 ],
+"bos|Newbury St, Boston, MA 02116": [
+42.35061,
+-71.07882
+],
 "bos|Plymouth, MA 02360": [
 41.95838,
 -70.66739
@@ -150,6 +194,10 @@
 "chi|111 S Michigan Ave, Chicago, IL 60603": [
 41.88065,
 -87.62417
+],
+"chi|1260 N Milwaukee Ave, Chicago, IL 60622": [
+41.90473,
+-87.66874
 ],
 "chi|175 N State St, Chicago, IL 60601": [
 41.88528,
@@ -179,6 +227,10 @@
 41.88764,
 -87.71624
 ],
+"chi|3637 N Clark St, Chicago, IL 60613": [
+41.94813,
+-87.65717
+],
 "chi|4100 Illinois Rte 53, Lisle, IL 60532": [
 41.80116,
 -88.07477
@@ -191,6 +243,14 @@
 41.88327,
 -87.62961
 ],
+"chi|5235 S Harper Ct, Chicago, IL 60615": [
+41.79994,
+-87.58804
+],
+"chi|5701 W Madison St, Chicago, IL 60644": [
+41.88007,
+-87.76819
+],
 "chi|8400 31st St, Brookfield, IL 60513": [
 41.83536,
 -87.83224
@@ -199,6 +259,10 @@
 "chi|Chicago, IL": [
 41.87556,
 -87.62442
+],
+"chi|Marion St & Lake St, Oak Park, IL 60301": [
+41.88856,
+-87.80279
 ],
 "chi|N Michigan Ave, Chicago, IL 60611": [
 41.8947,
@@ -228,6 +292,10 @@
 32.77666,
 -96.79584
 ],
+"dal|15th St, Plano, TX 75074": [
+33.01969,
+-96.69412
+],
 "dal|1650 E Randol Mill Rd, Arlington, TX 76011": [
 32.75019,
 -97.08636
@@ -239,6 +307,14 @@
 "dal|200 E Stacy Rd, Allen, TX 75002": [
 33.12969,
 -96.65901
+],
+"dal|2001 Flora St, Dallas, TX 75201": [
+32.78783,
+-96.80019
+],
+"dal|2012 Woodall Rodgers Fwy, Dallas, TX 75201": [
+32.78897,
+-96.8014
 ],
 "dal|2201 E Road to Six Flags St, Arlington, TX 76011": [
 32.75254,
@@ -264,6 +340,10 @@
 32.75495,
 -97.33151
 ],
+"dal|4970 Addison Cir, Addison, TX 75001": [
+32.96139,
+-96.82647
+],
 "dal|5700 Lake Ridge Pkwy, Grand Prairie, TX 75052": [
 32.63488,
 -97.04446
@@ -283,6 +363,10 @@
 "dal|8687 N Central Expy, Dallas, TX 75225": [
 32.86946,
 -96.77078
+],
+"dal|Commerce St, Dallas, TX 75202": [
+32.77627,
+-96.79686
 ],
 "dal|Dallas, TX": [
 32.77627,
@@ -344,6 +428,10 @@
 38.87458,
 -77.00894
 ],
+"dc|1625 P St NW, Washington, DC 20036": [
+38.9097,
+-77.03704
+],
 "dc|1703 32nd St NW, Washington, DC 20007": [
 38.91372,
 -77.0642
@@ -351,6 +439,10 @@
 "dc|1847 14th St NW, Washington, DC 20009": [
 38.91507,
 -77.03188
+],
+"dc|200 M St SE, Washington, DC 20003": [
+38.87654,
+-77.00345
 ],
 "dc|201 E Capitol St SE, Washington, DC 20003": [
 38.88975,
@@ -396,9 +488,21 @@
 39.0302,
 -77.10137
 ],
+"dc|6th St & Constitution Ave NW, Washington, DC 20565": [
+38.89208,
+-77.01991
+],
 "dc|700 Constitution Ave NW, Washington, DC 20408": [
 38.89202,
 -77.02197
+],
+"dc|700 M St SE, Washington, DC 20003": [
+38.87654,
+-76.99611
+],
+"dc|760 Maine Ave SW, Washington, DC 20024": [
+38.87924,
+-77.02358
 ],
 "dc|801 Mt Vernon Pl NW, Washington, DC 20001": [
 38.903,
@@ -419,6 +523,10 @@
 "dc|F St NW, Washington, DC 20004": [
 38.89736,
 -77.02652
+],
+"dc|President's Park, Washington, DC 20500": [
+38.89387,
+-77.03425
 ],
 "dc|The Ellipse, Washington, DC 20500": [
 38.8951,
@@ -472,6 +580,10 @@
 30.16259,
 -95.46655
 ],
+"hou|3801 Eastside St, Houston, TX 77098": [
+29.7325,
+-95.42438
+],
 "hou|401 Franklin St, Houston, TX 77201": [
 29.76538,
 -95.36623
@@ -483,6 +595,19 @@
 "hou|6200 Hermann Park Dr, Houston, TX 77030": [
 29.71333,
 -95.39159
+],
+"hou|800 Town and Country Blvd, Houston, TX 77024": [
+29.78021,
+-95.56031
+],
+"hou|8500 Bay Area Blvd, Pasadena, TX 77507": null,
+"hou|901 Bagby St, Houston, TX 77002": [
+29.76072,
+-95.36948
+],
+"hou|935 Harvard St, Houston, TX 77008": [
+29.78768,
+-95.39641
 ],
 "hou|Buffalo Bayou Park, Houston, TX 77007": [
 29.76318,
@@ -533,6 +658,10 @@
 34.04191,
 -118.26693
 ],
+"la|12400 Venice Blvd, Los Angeles, CA 90066": [
+34.00349,
+-118.4335
+],
 "la|13650 Mindanao Way, Marina del Rey, CA 90292": [
 33.97819,
 -118.44322
@@ -565,6 +694,10 @@
 34.13558,
 -118.03927
 ],
+"la|2nd St, Long Beach, CA 90803": [
+33.8561,
+-118.19857
+],
 "la|3900 W Manchester Blvd, Inglewood, CA 90305": [
 33.95991,
 -118.34305
@@ -584,6 +717,10 @@
 "la|6233 Hollywood Blvd, Los Angeles, CA 90028": [
 34.10169,
 -118.32559
+],
+"la|6333 W 3rd St, Los Angeles, CA 90036": [
+34.07139,
+-118.36011
 ],
 "la|6801 Hollywood Blvd, Los Angeles, CA 90028": [
 34.1016,
@@ -609,6 +746,11 @@
 33.97592,
 -118.44637
 ],
+"la|Elysian Valley, Los Angeles, CA 90039": [
+34.09591,
+-118.24203
+],
+"la|Frogtown, Los Angeles, CA 90039": null,
 "la|Hollywood Blvd & Highland Ave, Los Angeles, CA 90028": [
 34.05369,
 -118.24277
@@ -617,6 +759,15 @@
 34.18069,
 -118.31431
 ],
+"la|S Lake Ave, Pasadena, CA 91101": [
+34.14371,
+-118.13241
+],
+"la|Santa Rosa Ave, Altadena, CA 91001": [
+34.19385,
+-118.13362
+],
+"la|Venice Blvd & Grand View Blvd, Los Angeles, CA 90066": null,
 "nj|1 American Dream Way, East Rutherford, NJ 07073": [
 40.80886,
 -74.07156
@@ -633,6 +784,10 @@
 39.94337,
 -75.13026
 ],
+"nj|100 Community Dr, Skillman, NJ 08558": [
+40.41782,
+-74.65709
+],
 "nj|100 Pinedge Dr, West Berlin, NJ 08091": [
 39.8133,
 -74.92239
@@ -645,9 +800,17 @@
 38.94003,
 -74.91556
 ],
+"nj|1050 River Rd, Piscataway, NJ 08854": [
+40.51438,
+-74.47645
+],
 "nj|116 Garden State Pkwy, Holmdel, NJ 07733": [
 40.373,
 -74.14598
+],
+"nj|1300 Ocean Ave, Asbury Park, NJ 07712": [
+40.22344,
+-73.99918
 ],
 "nj|1301 Springdale Rd, Cherry Hill, NJ 08003": [
 39.88154,
@@ -661,9 +824,21 @@
 41.05178,
 -74.46676
 ],
+"nj|141 Hoover Ave, Edison, NJ 08837": [
+40.53426,
+-74.33104
+],
 "nj|1976 Morris Ave, Union, NJ 07083": [
 40.69621,
 -74.26856
+],
+"nj|2 Morris Rd, Ringwood, NJ 07456": [
+41.1313,
+-74.25919
+],
+"nj|212 Raritan Ave, Highland Park, NJ 08904": [
+40.4985,
+-74.4297
 ],
 "nj|22 Brookside Dr, Millburn, NJ 07041": [
 40.7265,
@@ -733,6 +908,10 @@
 40.66871,
 -74.11431
 ],
+"nj|Commodore Perry Field, Mahwah, NJ 07430": [
+41.09422,
+-74.14662
+],
 "nj|Concord Ave, Leonardo, NJ 07737": [
 40.41397,
 -74.06274
@@ -765,6 +944,10 @@
 "nj|Ricalton Square, Maplewood, NJ 07040": [
 40.73121,
 -74.27348
+],
+"nj|Ridgewood, NJ 07450": [
+40.97967,
+-74.11944
 ],
 "nj|South Amboy, NJ 08879": [
 40.48211,
@@ -842,6 +1025,18 @@
 40.85972,
 -73.88064
 ],
+"nyc|298 Satterlee St, Staten Island, NY 10307": [
+40.5024,
+-74.25154
+],
+"nyc|336 3rd St, Brooklyn, NY 11215": [
+40.67243,
+-73.98267
+],
+"nyc|39th Ave & 48th St, Sunnyside, NY 11104": [
+40.74914,
+-73.9156
+],
 "nyc|40 Rector St, New York, NY 10006": [
 40.7083,
 -74.01445
@@ -857,6 +1052,10 @@
 "nyc|5-25 46th Ave, Long Island City, NY 11101": [
 40.74735,
 -73.95485
+],
+"nyc|58 Park Ave, New York, NY 10016": [
+40.74932,
+-73.9798
 ],
 "nyc|5816 Clarendon Rd, Brooklyn, NY 11203": [
 40.64492,
@@ -893,6 +1092,10 @@
 "nyc|93-29 Queens Blvd, Rego Park, NY 11374": [
 40.73154,
 -73.86557
+],
+"nyc|Arthur Ave & E 187th St, Bronx, NY 10458": [
+40.85556,
+-73.88757
 ],
 "nyc|Bay Pkwy & W 12th St, Brooklyn, NY 11204": [
 40.60968,
@@ -934,6 +1137,10 @@
 40.71607,
 -74.0106
 ],
+"nyc|Morningside Ave & W 116th St, New York, NY 10026": [
+40.8056,
+-73.95818
+],
 "nyc|Park Ave & E 91st St, New York, NY 10128": [
 40.78336,
 -73.95488
@@ -950,6 +1157,10 @@
 40.66161,
 -73.96225
 ],
+"nyc|Shore Blvd & Ditmars Blvd, Astoria, NY 11105": [
+40.77201,
+-73.93027
+],
 "nyc|South Street Seaport, New York, NY 10038": [
 40.70575,
 -74.00291
@@ -961,6 +1172,10 @@
 "nyc|Union Square, New York, NY 10003": [
 40.73607,
 -73.99019
+],
+"nyc|W 125th St & Marginal St, New York, NY 10027": [
+40.71273,
+-74.00602
 ],
 "nyc|W 249th St & Independence Ave, Bronx, NY 10471": [
 40.89784,
@@ -978,13 +1193,25 @@
 33.79631,
 -117.76088
 ],
+"oc|1 Plaza Square, Orange, CA 92866": [
+33.78792,
+-117.85343
+],
 "oc|1131 Back Bay Dr, Newport Beach, CA 92660": [
 33.61574,
 -117.88986
 ],
+"oc|12732 Main St, Garden Grove, CA 92840": [
+33.77792,
+-117.94094
+],
 "oc|18001 Yorba Linda Blvd, Yorba Linda, CA 92886": [
 33.88862,
 -117.82006
+],
+"oc|2002 N Main St, Santa Ana, CA 92706": [
+33.76263,
+-117.86759
 ],
 "oc|241 S Anaheim Blvd, Anaheim, CA 92805": [
 33.83409,
@@ -993,6 +1220,14 @@
 "oc|24932 Veterans Way, Mission Viejo, CA 92692": [
 33.59838,
 -117.65011
+],
+"oc|25151 Serrano Rd, Lake Forest, CA 92630": [
+33.64623,
+-117.68954
+],
+"oc|301 N Pomona Ave, Fullerton, CA 92832": [
+33.87246,
+-117.92216
 ],
 "oc|5380 3/4 University Dr, Irvine, CA 92612": [
 33.65833,
@@ -1029,6 +1264,10 @@
 "oc|Irvine, CA 92614": [
 33.6857,
 -117.82598
+],
+"oc|Main St, Yorba Linda, CA 92886": [
+33.89127,
+-117.81397
 ],
 "oc|Mission Viejo, CA 92691": [
 33.59657,
@@ -1094,6 +1333,18 @@
 33.05531,
 -117.27895
 ],
+"sd|340 N Escondido Blvd, Escondido, CA 92025": [
+33.12428,
+-117.08695
+],
+"sd|400 B St, Encinitas, CA 92024": [
+33.04849,
+-117.29664
+],
+"sd|615 Prospect St, La Jolla, CA 92037": [
+32.84327,
+-117.27832
+],
 "sd|6461 El Apajo Rd, Rancho Santa Fe, CA 92067": [
 32.99822,
 -117.19692
@@ -1105,6 +1356,10 @@
 "sd|Chula Vista, CA 91910": [
 32.64005,
 -117.08419
+],
+"sd|North City, San Marcos, CA 92078": [
+33.13428,
+-117.16179
 ],
 "sd|Orange Ave, Coronado, CA 92118": [
 32.69421,
@@ -1134,6 +1389,10 @@
 47.60996,
 -122.175
 ],
+"sea|1201 Lake Washington Blvd N, Renton, WA 98056": [
+47.50648,
+-122.2005
+],
 "sea|12901 Newcastle Way, Newcastle, WA 98056": [
 47.53802,
 -122.16749
@@ -1145,6 +1404,10 @@
 "sea|1400 E Prospect St, Seattle, WA 98112": [
 47.62847,
 -122.31449
+],
+"sea|1427 S Main St, Seattle, WA 98144": [
+47.59995,
+-122.31374
 ],
 "sea|22520 SE 248th St, Maple Valley, WA 98038": [
 47.37969,
@@ -1173,6 +1436,10 @@
 "sea|411 University St, Seattle, WA 98101": [
 47.60825,
 -122.33465
+],
+"sea|4724 42nd Ave SW, Seattle, WA 98116": [
+47.56062,
+-122.38539
 ],
 "sea|5011 Bernie Whitebear Way, Seattle, WA 98199": [
 47.66793,
@@ -1206,6 +1473,10 @@
 47.60383,
 -122.33006
 ],
+"sea|Redmond, WA 98052": [
+47.66941,
+-122.12388
+],
 "sea|Renton, WA": [
 47.47991,
 -122.20345
@@ -1214,6 +1485,10 @@
 47.60383,
 -122.33006
 ],
+"sea|Woodinville, WA 98072": [
+47.74579,
+-122.15693
+],
 "sf|1 Library Ave, Millbrae, CA 94030": [
 37.60313,
 -122.39639
@@ -1221,6 +1496,10 @@
 "sf|100 34th Ave, San Francisco, CA 94121": [
 37.78436,
 -122.49916
+],
+"sf|10800 Torre Ave, Cupertino, CA 95014": [
+37.31834,
+-122.02915
 ],
 "sf|1199 9th Ave, San Francisco, CA 94122": [
 37.76642,
@@ -1238,6 +1517,10 @@
 37.76349,
 -122.43899
 ],
+"sf|2 Dinkelspiel Station Ln, Atherton, CA 94027": [
+37.46295,
+-122.19585
+],
 "sf|351 9th Ave, San Francisco, CA 94118": [
 37.78185,
 -122.46763
@@ -1245,6 +1528,10 @@
 "sf|4 Embarcadero Center, San Francisco, CA 94111": [
 37.79509,
 -122.39449
+],
+"sf|425 Mission St, San Francisco, CA 94105": [
+37.79023,
+-122.39688
 ],
 "sf|429 Castro St, San Francisco, CA 94114": [
 37.76214,
@@ -1298,9 +1585,21 @@
 37.76818,
 -122.49276
 ],
+"sf|Hayes St & Octavia St, San Francisco, CA 94102": [
+37.78794,
+-122.40752
+],
 "sf|History Park, 1650 Senter Rd, San Jose, CA 95112": [
 37.32013,
 -121.85791
+],
+"sf|Irving St & 22nd Ave, San Francisco, CA 94122": [
+37.76342,
+-122.48034
+],
+"sf|Market St & Montgomery St, San Francisco, CA 94104": [
+37.78918,
+-122.40177
 ],
 "sf|Ocean Ave & Mission St, San Francisco, CA 94112": [
 37.72385,
@@ -1321,6 +1620,10 @@
 "sf|Polo Field, Golden Gate Park, San Francisco, CA 94122": [
 37.76818,
 -122.49276
+],
+"sf|San Francisco, CA 94110": [
+37.78794,
+-122.40752
 ],
 "tor|1 Austin Terrace, Toronto, ON M5R 1X8": [
 43.6781,
@@ -1354,6 +1657,14 @@
 43.67893,
 -79.40811
 ],
+"tor|444 Yonge St, Toronto, ON M5B 2H4": [
+43.66051,
+-79.38343
+],
+"tor|496 Birchmount Rd, Scarborough, ON M1K 1N8": [
+43.70806,
+-79.2693
+],
 "tor|51 Dockside Dr, Toronto, ON M5A 0B6": [
 43.64414,
 -79.36574
@@ -1379,9 +1690,18 @@
 -79.35866
 ],
 "tor|Bloor St W & Bellair St, Toronto, ON M5R": null,
+"tor|Carlton St & Parliament St, Toronto, ON M5A 2L1": [
+43.66447,
+-79.36778
+],
 "tor|Christie Pits, Toronto, ON": [
 43.66717,
 -79.42348
+],
+"tor|Concord, ON L4K": null,
+"tor|Concord, Vaughan, ON": [
+43.80036,
+-79.49939
 ],
 "tor|Main St N, Markham, ON L3P 1X3": [
 43.87941,
@@ -1402,6 +1722,10 @@
 "van|100 N Renfrew St, Vancouver, BC V5K 3N7": [
 49.28924,
 -123.04409
+],
+"van|1039 Mainland St, Vancouver, BC V6B 5P9": [
+49.27632,
+-123.11974
 ],
 "van|1055 Canada Pl, Vancouver, BC V6C 0C3": [
 49.28951,
@@ -1428,6 +1752,10 @@
 -122.84914
 ],
 "van|176 St, Surrey, BC V3S": null,
+"van|2700 E Broadway, Vancouver, BC V5M 1Y8": [
+49.26156,
+-123.04887
+],
 "van|3735 Capilano Rd, North Vancouver, BC V7R 4J1": [
 49.32585,
 -123.12068
@@ -1464,6 +1792,10 @@
 49.16408,
 -123.14134
 ],
+"van|800 Robson St, Vancouver, BC V6Z 3B7": [
+49.2807,
+-123.12367
+],
 "van|805 E Pender St, Vancouver, BC V6A 1V9": [
 49.28041,
 -123.08697
@@ -1477,14 +1809,24 @@
 -122.95306
 ],
 "van|Edmonds St, Burnaby, BC V3N": null,
+"van|Granville Island, Vancouver, BC V6H 3S3": [
+49.27071,
+-123.13429
+],
 "van|Langley, BC": [
 49.10393,
 -122.65705
+],
+"van|Port Coquitlam, BC": [
+49.26216,
+-122.78054
 ],
 "van|Richmond, BC": [
 49.16317,
 -123.13741
 ],
+"van|Robson St & Hornby St, Vancouver, BC V6Z": null,
+"van|Shaughnessy St, Port Coquitlam, BC V3C": null,
 "van|Vancouver area, BC": null,
 "van|Yaletown, Vancouver, BC V6B": [
 49.28128,

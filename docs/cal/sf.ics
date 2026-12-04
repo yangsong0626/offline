@@ -8,66 +8,86 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:555-california-lighting-2026-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T190000Z
-DTEND:20261202T030000Z
-SUMMARY:555 California 圣诞点灯 + 节日市集(免费)
-LOCATION:A.P. Giannini Plaza\, 555 California St\, San Francisco\, CA 94104
-DESCRIPTION:🎄 市集 11–7 点\,6 点点灯\,免费。\n费用:免费\n
- https://projectsf.com/events/555-california-holiday-tree-lighting-and-merc
- antile/
-URL:https://projectsf.com/events/555-california-holiday-tree-lighting-and-m
- ercantile/
+UID:cupertino-bilingual-storytime-1204-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T030000Z
+DTEND:20261205T050000Z
+SUMMARY:Cupertino 图书馆中英双语亲子故事会
+LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino\, CA 95014
+DESCRIPTION:📖 晚上的中英双语亲子故事会\,免费。\n费用:
+ 免费\nhttps://sccl.bibliocommons.com/events/6ad110129dbc2b002c8ed271
+URL:https://sccl.bibliocommons.com/events/6ad110129dbc2b002c8ed271
 END:VEVENT
 BEGIN:VEVENT
-UID:legion-free-tuesday-1201-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-SUMMARY:荣誉军团宫每月第一个周二免费
-LOCATION:Legion of Honor\, 100 34th Ave\, San Francisco\, CA 94121
-DESCRIPTION:🏛️ 每月第一个周二免费开放。\n费用:免费\nht
- tps://sf.funcheap.com/category/event/event-types/holidays/tree-lightings-a
- nd-holiday-festivities/
-URL:https://sf.funcheap.com/category/event/event-types/holidays/tree-lighti
- ngs-and-holiday-festivities/
+UID:atherton-mandarin-storytime-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T183000Z
+DTEND:20261205T203000Z
+SUMMARY:Atherton 图书馆中英双语故事会(留下来玩)
+LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
+DESCRIPTION:📖 故事会后留下来一起玩\,免费。\n费用:免费\n
+ https://smcl.bibliocommons.com/events/6afd56be4653e9002c38f19d
+URL:https://smcl.bibliocommons.com/events/6afd56be4653e9002c38f19d
 END:VEVENT
 BEGIN:VEVENT
-UID:civic-center-lighting-2026-2026-12-02@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261203T000000Z
-DTEND:20261203T030000Z
-SUMMARY:市政厅广场 50 英尺圣诞树点灯(免费)
-LOCATION:Civic Center Plaza\, Civic Center Plaza\, San Francisco\, CA 94102
-DESCRIPTION:❄️ 4 点开始演出\,5:30 点灯\,有人造雪、手工和
- 图书馆送书\,风雨无阻。\n费用:免费\nhttps://sf.funcheap.com/f
- ree-civic-center-tree-lighting-50foot-fir-santa-sf/
-URL:https://sf.funcheap.com/free-civic-center-tree-lighting-50foot-fir-sant
- a-sf/
+UID:salesforce-winterfest-2026-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T010000Z
+DTEND:20261205T030000Z
+SUMMARY:Salesforce 空中公园 Winterfest(免费)
+LOCATION:Salesforce Park\, 425 Mission St\, San Francisco\, CA 94105
+DESCRIPTION:🎁 12/4–6\,周六儿童日有礼物包装站\,周日做花
+ 环\,免费。\n费用:免费\nhttps://sf.funcheap.com/sfs-2026-winterfest
+ -salesforce-park-dec-46/
+URL:https://sf.funcheap.com/sfs-2026-winterfest-salesforce-park-dec-46/
 END:VEVENT
 BEGIN:VEVENT
-UID:ritz-tree-lighting-2026-2026-12-02@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261203T013000Z
-DTEND:20261203T033000Z
-SUMMARY:丽思卡尔顿酒店圣诞点灯(免费)
-LOCATION:The Ritz-Carlton\, San Francisco\, 600 Stockton St\, San Francisco
- \, CA 94108
-DESCRIPTION:🎄 免费点灯仪式。\n费用:免费\nhttps://projectsf.co
- m/free-holiday-events-san-francisco-2026/
-URL:https://projectsf.com/free-holiday-events-san-francisco-2026/
+UID:hayes-valley-stroll-2026-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T010000Z
+DTEND:20261205T040000Z
+SUMMARY:Hayes Valley 节日漫步(免费)
+LOCATION:Hayes Valley\, Hayes St & Octavia St\, San Francisco\, CA 94102
+DESCRIPTION:🛍️ 逛街和节日气氛。\n费用:免费\nhttps://sf.fun
+ cheap.com/category/event/event-types/kids-families/
+URL:https://sf.funcheap.com/category/event/event-types/kids-families/
 END:VEVENT
 BEGIN:VEVENT
-UID:pier39-tree-lighting-2026-2026-12-03@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261204T010000Z
-DTEND:20261204T050000Z
-SUMMARY:39 号码头 60 英尺圣诞树点灯
-LOCATION:PIER 39\, Pier 39\, San Francisco\, CA 94133
-DESCRIPTION:🎅 摇摆乐、唱诗班\,圣诞老人到场。\n费用:以
- 官网为准\nhttps://projectsf.com/free-holiday-events-san-francisco-2026
- /
-URL:https://projectsf.com/free-holiday-events-san-francisco-2026/
+UID:lets-glow-sf-2026-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Let's Glow SF 高楼投影灯光节(免费)
+LOCATION:Financial District\, Market St & Montgomery St\, San Francisco\, C
+ A 94104
+DESCRIPTION:🌃 10 个晚上的大楼投影\,12/4–13\,免费。\n费用:
+ 免费\nhttps://sf.funcheap.com/event-series/downtowns-glow-sf-tall-buildi
+ ng-light-festival/
+URL:https://sf.funcheap.com/event-series/downtowns-glow-sf-tall-building-li
+ ght-festival/
+END:VEVENT
+BEGIN:VEVENT
+UID:family-winter-party-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T210000Z
+DTEND:20261205T230000Z
+SUMMARY:0–3 岁亲子冬日派对(免费)
+LOCATION:Rafiki Coalition\, San Francisco\, CA 94110
+DESCRIPTION:🧸 给 0–3 岁宝宝家庭的游戏、玩具和家长放松
+ 时间。\n费用:免费\nhttps://sf.funcheap.com/family-winter-wonderland
+ -party/
+URL:https://sf.funcheap.com/family-winter-wonderland-party/
+END:VEVENT
+BEGIN:VEVENT
+UID:sunset-mercantile-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Sunset 节日手作市集(免费)
+LOCATION:Sunset District\, Irving St & 22nd Ave\, San Francisco\, CA 94122
+DESCRIPTION:🧶 100 多位手作人、餐车和现场音乐\,12/5–6。\n
+ 费用:免费\nhttps://sf.funcheap.com/category/event/event-types/kids-fam
+ ilies/
+URL:https://sf.funcheap.com/category/event/event-types/kids-families/
 END:VEVENT
 END:VCALENDAR

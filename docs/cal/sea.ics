@@ -8,8 +8,19 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:bellevue-teen-taichi-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:Bellevue 图书馆青少年太极入门(中英双语)
+LOCATION:KCLS Bellevue Library\, 1111 110th Ave NE\, Bellevue\, WA 98004
+DESCRIPTION:🥋 中英双语的青少年太极课\,免费。\n费用:免
+ 费\nhttps://kcls.bibliocommons.com/events/6abaed19e06996003a7fe5e4
+URL:https://kcls.bibliocommons.com/events/6abaed19e06996003a7fe5e4
+END:VEVENT
+BEGIN:VEVENT
 UID:wingluke-cid-santa-2026-2026-12-12@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Wing Luke 博物馆:国际区圣诞老人
@@ -20,14 +31,77 @@ DESCRIPTION:🎅 国际区的圣诞老人合影、节日手工和专业肖
 URL:https://www.wingluke.org/eventscalendar/cidsanta2026
 END:VEVENT
 BEGIN:VEVENT
-UID:occidental-art-walk-1203-2026-12-03@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Occidental 广场 Sunset 艺术市集
-LOCATION:Occidental Square\, Occidental Square\, Seattle\, WA 98104
-DESCRIPTION:🎨 先锋广场的艺术市集。\n费用:以官网为准\nht
- tps://everout.com/seattle/cheap-and-easy/
-URL:https://everout.com/seattle/cheap-and-easy/
+UID:jassw-holiday-market-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T180000Z
+DTEND:20261206T010000Z
+SUMMARY:西雅图佛教会 JASSW 节日市集(免费)
+LOCATION:Seattle Buddhist Temple\, 1427 S Main St\, Seattle\, WA 98144
+DESCRIPTION:🏮 日裔社区的节日市集\,免费。\n费用:免费\nhtt
+ ps://www.parentmap.com/calendar/jassw-holiday-market/
+URL:https://www.parentmap.com/calendar/jassw-holiday-market/
+END:VEVENT
+BEGIN:VEVENT
+UID:clam-lights-2026-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Renton Clam Lights 开幕(免费)
+LOCATION:Gene Coulon Memorial Beach Park\, 1201 Lake Washington Blvd N\, Re
+ nton\, WA 98056
+DESCRIPTION:⛵ 开幕夜有圣诞老人合影、合唱和灯船游行\,灯
+ 开到 1/3。\n费用:免费\nhttps://www.parentmap.com/things-to-do/free-
+ things-to-do-events-seattle/
+URL:https://www.parentmap.com/things-to-do/free-things-to-do-events-seattle
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:figgy-pudding-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T200000Z
+DTEND:20261205T230000Z
+SUMMARY:派克市场 Figgy Pudding 颂歌(免费)
+LOCATION:Pike Place Market\, 85 Pike St\, Seattle\, WA 98101
+DESCRIPTION:🎶 免费圣诞颂歌。\n费用:免费\nhttps://www.parentma
+ p.com/things-to-do/free-things-to-do-events-seattle/
+URL:https://www.parentmap.com/things-to-do/free-things-to-do-events-seattle
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:woodinville-winterfest-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T230000Z
+DTEND:20261206T020000Z
+SUMMARY:Woodinville 冬季节(免费)
+LOCATION:Woodinville\, Woodinville\, WA 98072
+DESCRIPTION:🔥 点灯、免费和圣诞老人拍照、画脸、小动物
+ 园和烤棉花糖\;带一件玩具捐赠。\n费用:免费\nhttps://www.p
+ arentmap.com/things-to-do/free-things-to-do-events-seattle/
+URL:https://www.parentmap.com/things-to-do/free-things-to-do-events-seattle
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:redmond-lights-2026-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261206T010000Z
+DTEND:20261206T070000Z
+SUMMARY:Redmond Lights 开幕(免费)
+LOCATION:Downtown Redmond\, Redmond\, WA 98052
+DESCRIPTION:✨ 节日灯光、现场音乐和跳舞。\n费用:免费\nhtt
+ ps://www.parentmap.com/things-to-do/free-things-to-do-events-seattle/
+URL:https://www.parentmap.com/things-to-do/free-things-to-do-events-seattle
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:west-seattle-hanukkah-2026-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261207T010000Z
+DTEND:20261207T020000Z
+SUMMARY:West Seattle 快闪光明节(免费)
+LOCATION:Junction Plaza Park\, 4724 42nd Ave SW\, Seattle\, WA 98116
+DESCRIPTION:🕎 点烛台、吃甜甜圈。\n费用:免费\nhttps://www.pa
+ rentmap.com/things-to-do/free-things-to-do-events-seattle/
+URL:https://www.parentmap.com/things-to-do/free-things-to-do-events-seattle
+ /
 END:VEVENT
 END:VCALENDAR

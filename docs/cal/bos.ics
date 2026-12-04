@@ -8,42 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ccc-bookworms-1201-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T143000Z
-DTEND:20261201T163000Z
-SUMMARY:华人文化中心:小书虫故事会
-LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
-DESCRIPTION:📚 华人文化中心的幼儿故事会。\n费用:以官网
- 为准\nhttps://chinesecultureconnection.org/event/busy-bookworms-4/
-URL:https://chinesecultureconnection.org/event/busy-bookworms-4/
-END:VEVENT
-BEGIN:VEVENT
-UID:ccc-engineering-1201-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T153000Z
-DTEND:20261201T173000Z
-SUMMARY:华人文化中心:工程与动手做(儿童)
-LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
-DESCRIPTION:🔧 儿童动手做时间。\n费用:以官网为准\nhttps://
- chinesecultureconnection.org/event/engineering-tinkering-4/
-URL:https://chinesecultureconnection.org/event/engineering-tinkering-4/
-END:VEVENT
-BEGIN:VEVENT
-UID:ccc-bilingual-rhythm-2026-12-03@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261203T150000Z
-DTEND:20261203T154500Z
-SUMMARY:华人文化中心:中英双语节奏时光(幼儿)
-LOCATION:Chinese Culture Connection\, Malden\, MA
-DESCRIPTION:🎵 中英双语儿歌律动\,给小小孩的中文启蒙\,每
- 两周一次\,地址以官网为准。\n费用:以官网为准\nhttps://ch
- inesecultureconnection.org/upcoming-events/
-URL:https://chinesecultureconnection.org/upcoming-events/
-END:VEVENT
-BEGIN:VEVENT
 UID:ccc-taichi-1204-2026-12-04@noboringweekends
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART:20261204T150000Z
 DTEND:20261204T170000Z
 SUMMARY:华人文化中心:太极课
@@ -54,42 +20,89 @@ URL:https://chinesecultureconnection.org/event/tai-chi-class-%e5%a4%aa%e6%9
  e%81%e8%af%be-50/
 END:VEVENT
 BEGIN:VEVENT
-UID:copley-lighting-2026-2026-12-01@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261201T210000Z
-DTEND:20261201T230000Z
-SUMMARY:Copley 广场圣诞点灯(免费)
-LOCATION:Copley Square\, Copley Square\, Boston\, MA 02116
-DESCRIPTION:🎄 免费点灯\;日期一说 11/30\,一说 12/1\,以官网
- 为准。\n费用:免费\nhttps://www.meetboston.com/blog/post/holiday-lig
- hting-ceremonies-in-boston/
-URL:https://www.meetboston.com/blog/post/holiday-lighting-ceremonies-in-bos
- ton/
+UID:ccc-holiday-cards-1209-2026-12-09@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261209T230000Z
+DTEND:20261210T010000Z
+SUMMARY:华人文化中心:画节日贺卡
+LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
+DESCRIPTION:💌 一起画节日贺卡。\n费用:以官网为准\nhttps://
+ chinesecultureconnection.org/event/create-for-wellness-9/
+URL:https://chinesecultureconnection.org/event/create-for-wellness-9/
 END:VEVENT
 BEGIN:VEVENT
-UID:boston-common-tree-2026-12-03@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261203T230000Z
-DTEND:20261204T010000Z
-SUMMARY:波士顿公园圣诞树点灯+烟花
+UID:ccc-rhythm-1210-2026-12-10@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261210T150000Z
+DTEND:20261210T170000Z
+SUMMARY:华人文化中心:中英双语节奏时光
+LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
+DESCRIPTION:🎵 幼儿中英双语音乐律动。\n费用:以官网为准\
+ nhttps://chinesecultureconnection.org/event/bilingual-rhythm-time-48/
+URL:https://chinesecultureconnection.org/event/bilingual-rhythm-time-48/
+END:VEVENT
+BEGIN:VEVENT
+UID:bpl-taichi-1205-2026-12-05@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261205T143000Z
+DTEND:20261205T163000Z
+SUMMARY:波士顿图书馆 Adams Street 分馆太极气功
+LOCATION:Boston Public Library – Adams Street\, 690 Adams St\, Dorchester
+ \, MA 02122
+DESCRIPTION:🥋 免费太极和气功。\n费用:免费\nhttps://bpl.bibli
+ ocommons.com/events/6aeba47c96ec3a003adf60c0
+URL:https://bpl.bibliocommons.com/events/6aeba47c96ec3a003adf60c0
+END:VEVENT
+BEGIN:VEVENT
+UID:snowport-1204-2026-12-04@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Seaport Snowport 节日市集(免费\,到 12/27)
+LOCATION:Seaport\, Seaport Blvd\, Boston\, MA 02210
+DESCRIPTION:🛍️ 130 多个摊位\,免费入场。\n费用:免费\nhttps
+ ://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-families
+URL:https://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-famil
+ ies
+END:VEVENT
+BEGIN:VEVENT
+UID:open-newbury-2026-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261206T150000Z
+DTEND:20261206T230000Z
+SUMMARY:Newbury 街无车节日漫步(免费)
+LOCATION:Newbury Street\, Newbury St\, Boston\, MA 02116
+DESCRIPTION:🛍️ 整条街变步行街\,雨天改到 12/13。\n费用:
+ 免费\nhttps://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-
+ families
+URL:https://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-famil
+ ies
+END:VEVENT
+BEGIN:VEVENT
+UID:common-menorah-2026-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART:20261206T210000Z
+DTEND:20261206T230000Z
+SUMMARY:波士顿公园 22 英尺烛台点灯(免费)
 LOCATION:Boston Common\, Boston Common\, Boston\, MA 02108
-DESCRIPTION:🎆 新斯科舍送来的大圣诞树点灯\,Frog Pond 冰上
- 表演+烟花。\n费用:免费\nhttps://www.meetboston.com/blog/post/holi
- day-lighting-ceremonies-in-boston/
-URL:https://www.meetboston.com/blog/post/holiday-lighting-ceremonies-in-bos
- ton/
+DESCRIPTION:🕎 光明节第三晚点灯\,现场音乐\,欢迎 RSVP。\n
+ 费用:免费\nhttps://mommypoppins.com/things-to-do-in-boston-this-weeken
+ d-kids-families
+URL:https://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-famil
+ ies
 END:VEVENT
 BEGIN:VEVENT
-UID:beacon-hill-stroll-2026-2026-12-03@noboringweekends
-DTSTAMP:20261130T000000Z
-DTSTART:20261203T230000Z
-DTEND:20261204T020000Z
-SUMMARY:Beacon Hill 节日漫步 + 点灯(免费)
-LOCATION:Charles Street\, Charles St & Mt Vernon St\, Boston\, MA 02108
-DESCRIPTION:🕯️ Charles 街封路变步行街\,7 点点灯\,免费。\n
- 费用:免费\nhttps://www.thebostoncalendar.com/events/beacon-hill-holida
- y-stroll-and-tree-lighting-2023
-URL:https://www.thebostoncalendar.com/events/beacon-hill-holiday-stroll-and
- -tree-lighting-2023
+UID:ica-family-day-1206-2026-12-06@noboringweekends
+DTSTAMP:20261204T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:ICA 当代艺术馆免费亲子艺术日
+LOCATION:Institute of Contemporary Art\, 25 Harbor Shore Dr\, Boston\, MA 0
+ 2210
+DESCRIPTION:🎨 艺术创作、展厅活动、演出和工作坊。\n费
+ 用:免费\nhttps://mommypoppins.com/things-to-do-in-boston-this-weekend-k
+ ids-families
+URL:https://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-famil
+ ies
 END:VEVENT
 END:VCALENDAR
