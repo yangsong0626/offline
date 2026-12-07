@@ -8,55 +8,33 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:moca-chinatown-walk-dec-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T163000Z
-DTEND:20261205T180000Z
-SUMMARY:MOCA 华埠历史徒步导览(12 月)
-LOCATION:Museum of Chinese in America\, 215 Centre St\, New York\, NY 10013
-DESCRIPTION:🚶 华埠历史导览 12 月场\,需预约。\n费用:以官
- 网为准\nhttps://www.mocanyc.org/calendar/
-URL:https://www.mocanyc.org/calendar/
-END:VEVENT
-BEGIN:VEVENT
-UID:ci-chinese-tea-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
-SUMMARY:华美协进社:中国茶的艺术
-LOCATION:China Institute\, 40 Rector St\, New York\, NY 10006
-DESCRIPTION:🍵 从古代茶道到现代生活\,边品边聊中国茶。\n
- 费用:以官网为准\nhttps://chinainstitute.org/upcoming-events/
-URL:https://chinainstitute.org/upcoming-events/
-END:VEVENT
-BEGIN:VEVENT
-UID:moca-yuyu-rong-1205-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
-SUMMARY:MOCACREATE:跟艺术家郁蓉做微缩山水
-LOCATION:Museum of Chinese in America\, 215 Centre St\, New York\, NY 10013
-DESCRIPTION:🏔️ 跟绘本艺术家郁蓉一起做微缩山水\,亲子
- 手作。\n费用:以官网为准\nhttps://www.mocanyc.org/event/landscape
- inminiature-3/
-URL:https://www.mocanyc.org/event/landscapeinminiature-3/
-END:VEVENT
-BEGIN:VEVENT
 UID:moca-yuletide-1212-2026-12-12@noboringweekends
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
+DTEND:20261212T210000Z
 SUMMARY:MOCA:全美亚裔艺术家计划圣诞音乐会
 LOCATION:Museum of Chinese in America\, 215 Centre St\, New York\, NY 10013
-DESCRIPTION:🎄 亚裔艺术家的圣诞歌声。\n费用:以官网为准\
- nhttps://www.mocanyc.org/event/yuletide-celebration-with-national-asian-ar
- tists-project/
+DESCRIPTION:🎄 亚裔艺术家的圣诞歌声。\n费用:免费\nhttps://
+ www.mocanyc.org/event/yuletide-celebration-with-national-asian-artists-pro
+ ject/
 URL:https://www.mocanyc.org/event/yuletide-celebration-with-national-asian-
  artists-project/
 END:VEVENT
 BEGIN:VEVENT
+UID:ci-mandarin-meetup-1218-2026-12-18@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261218T230000Z
+DTEND:20261219T010000Z
+SUMMARY:华美协进社:书法、音乐和中文聚会(12 月)
+LOCATION:China Institute\, 40 Rector St\, New York\, NY 10006
+DESCRIPTION:🖌️ 每月一次:写书法、听音乐、说中文\,认识
+ 新朋友。\n费用:以官网为准\nhttps://chinainstitute.org/upcoming-
+ events/
+URL:https://chinainstitute.org/upcoming-events/
+END:VEVENT
+BEGIN:VEVENT
 UID:ci-ancient-ensemble-2026-12-19@noboringweekends
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
 SUMMARY:华美协进社:古乐雅集音乐会
@@ -67,288 +45,116 @@ DESCRIPTION:🎶 中国古典雅乐演出\,圣诞前的一场中式音乐
 URL:https://chinainstitute.org/upcoming-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:old-stone-house-1204-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261204T170000Z
-DTEND:20261204T210000Z
-SUMMARY:Old Stone House 开放参观(免费)
-LOCATION:Old Stone House\, 336 3rd St\, Brooklyn\, NY 11215
-DESCRIPTION:🏚️ 公园里的老石屋\,免费参观。\n费用:免费\n
- https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do-in
- -new-york-city-this-weekend-kids-families
-URL:https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do
- -in-new-york-city-this-weekend-kids-families
+UID:bowne-tiny-tots-1208-2026-12-08@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T153000Z
+DTEND:20261208T163000Z
+SUMMARY:法拉盛 Bowne 公园幼儿游戏时间(免费)
+LOCATION:Bowne Park\, Bowne Park\, Flushing\, NY 11358
+DESCRIPTION:🧸 18 个月到 3 岁的免费亲子活动。\n费用:免费\
+ nhttps://www.nycgovparks.org/events/holidays
+URL:https://www.nycgovparks.org/events/holidays
 END:VEVENT
 BEGIN:VEVENT
-UID:richmond-town-lighting-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261204T220000Z
-DTEND:20261204T230000Z
-SUMMARY:Historic Richmond Town 点灯(免费)
-LOCATION:Historic Richmond Town\, 441 Clarke Ave\, Staten Island\, NY 10306
-DESCRIPTION:🎄 本地乐团演出\,圣诞老人到场后点灯。\n费用
- :免费\nhttps://mommypoppins.com/new-york-city-kids/weekend-events/things
- -to-do-in-new-york-city-this-weekend-kids-families
-URL:https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do
- -in-new-york-city-this-weekend-kids-families
+UID:wsp-menorah-2026-2026-12-08@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T220000Z
+DTEND:20261208T230000Z
+SUMMARY:华盛顿广场光明节点灯(免费)
+LOCATION:Washington Square Park\, Washington Square Park\, New York\, NY 10
+ 012
+DESCRIPTION:🕎 免费光明节点灯。\n费用:免费\nhttps://mommypopp
+ ins.com/new-york-city-kids/christmashanukkah/25-free-holiday-events-for-fa
+ milies-and-kids-in-nyc
+URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
+ oliday-events-for-families-and-kids-in-nyc
 END:VEVENT
 BEGIN:VEVENT
-UID:menorah-manhattan-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:全世界最大光明节烛台点灯(曼哈顿)
-LOCATION:Grand Army Plaza (Manhattan)\, Fifth Ave & W 59th St\, New York\, 
- NY 10019
-DESCRIPTION:🕎 中央公园东南角的巨型烛台\,光明节第一晚
- 点灯\,免费。\n费用:免费\nhttps://mommypoppins.com/the-worlds-larg
- est-hanukkah-menorah
-URL:https://mommypoppins.com/the-worlds-largest-hanukkah-menorah
+UID:wsp-tree-lighting-2026-2026-12-08@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T230000Z
+DTEND:20261209T000000Z
+SUMMARY:华盛顿广场拱门下圣诞点灯(免费)
+LOCATION:Washington Square Park\, Washington Square N & Fifth Ave\, New Yor
+ k\, NY 10011
+DESCRIPTION:🎄 拱门下的圣诞树点灯\,免费。\n费用:免费\nhtt
+ ps://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-holiday
+ -events-for-families-and-kids-in-nyc
+URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
+ oliday-events-for-families-and-kids-in-nyc
 END:VEVENT
 BEGIN:VEVENT
-UID:menorah-brooklyn-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:布鲁克林巨型光明节烛台点灯
-LOCATION:Grand Army Plaza (Brooklyn)\, Grand Army Plaza\, Brooklyn\, NY 112
- 38
-DESCRIPTION:🕎 展望公园入口的大烛台点灯\,免费。\n费用:
- 免费\nhttps://mommypoppins.com/new-york-city-kids/event/free/the-worlds-
- largest-hanukkah-menorah-broo
-URL:https://mommypoppins.com/new-york-city-kids/event/free/the-worlds-large
- st-hanukkah-menorah-broo
+UID:kwame-ture-grinch-1210-2026-12-10@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261210T210000Z
+DTEND:20261211T000000Z
+SUMMARY:布朗克斯热可可 + 《圣诞怪杰》(免费)
+LOCATION:Kwame Ture Recreation Center\, 1527 Jesup Ave\, Bronx\, NY 10452
+DESCRIPTION:☕ 看电影喝热可可\,免费。\n费用:免费\nhttps://ww
+ w.nycgovparks.org/events/holidays
+URL:https://www.nycgovparks.org/events/holidays
 END:VEVENT
 BEGIN:VEVENT
-UID:rockaway-parade-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:皇后区 Rockaway 灯光游行
-LOCATION:Rockaway Blvd\, 142-82 Rockaway Blvd\, Jamaica\, NY 11436
-DESCRIPTION:🚒 皇后区的节日灯光游行。\n费用:以官网为准\
- nhttps://mommypoppins.com/new-york-city-kids/event/events/parade-on-rockaw
- ay
-URL:https://mommypoppins.com/new-york-city-kids/event/events/parade-on-rock
- away
+UID:williamsbridge-wonderland-1211-2026-12-11@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261211T213000Z
+DTEND:20261212T003000Z
+SUMMARY:Williamsbridge Oval 冬季仙境(免费)
+LOCATION:Williamsbridge Oval Recreation Center\, 3225 Reservoir Oval E\, Br
+ onx\, NY 10467
+DESCRIPTION:⛄ 社区亲子冬季活动\,免费。\n费用:免费\nhttps:/
+ /www.nycgovparks.org/events/holidays
+URL:https://www.nycgovparks.org/events/holidays
 END:VEVENT
 BEGIN:VEVENT
-UID:washington-market-xmas-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T163000Z
-DTEND:20261205T183000Z
-SUMMARY:Washington Market 公园圣诞派对
-LOCATION:Washington Market Park\, Greenwich St & Chambers St\, New York\, N
- Y 10007
-DESCRIPTION:🎄 社区公园的圣诞派对。\n费用:以官网为准\nht
- tps://mommypoppins.com/event/christmas-party-0
-URL:https://mommypoppins.com/event/christmas-party-0
-END:VEVENT
-BEGIN:VEVENT
-UID:richmond-town-christmas-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T170000Z
-DTEND:20261205T190000Z
-SUMMARY:史坦顿岛 Historic Richmond Town 老式圣诞
-LOCATION:Historic Richmond Town\, 441 Clarke Ave\, Staten Island\, NY 10306
-DESCRIPTION:🕯️ 在历史小镇里过一个老式圣诞。\n费用:以
- 官网为准\nhttps://mommypoppins.com/new-york-city-kids/event/events/chr
- istmas-in-historic-richmond-town
-URL:https://mommypoppins.com/new-york-city-kids/event/events/christmas-in-h
- istoric-richmond-town
-END:VEVENT
-BEGIN:VEVENT
-UID:wyckoff-st-nicholas-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
-SUMMARY:Wyckoff 农舍圣尼古拉斯节
-LOCATION:Wyckoff House Museum\, 5816 Clarendon Rd\, Brooklyn\, NY 11203
-DESCRIPTION:🎅 做手工、一起装饰圣诞树\,圣尼古拉斯骑马
- 来见孩子们。免费\,2–4 点。\n费用:免费\nhttps://mommypoppin
- s.com/new-york-city-kids/event/events/st-nicholas-day-celebration-at-wycko
- ff
-URL:https://mommypoppins.com/new-york-city-kids/event/events/st-nicholas-da
- y-celebration-at-wyckoff
-END:VEVENT
-BEGIN:VEVENT
-UID:bronx-little-italy-lighting-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T210000Z
-DTEND:20261205T230000Z
-SUMMARY:布朗克斯小意大利点灯(免费)
-LOCATION:Arthur Avenue\, Arthur Ave & E 187th St\, Bronx\, NY 10458
-DESCRIPTION:🍪 圣诞老人、小精灵、颂歌和饼干。\n费用:免
- 费\nhttps://mommypoppins.com/new-york-city-kids/weekend-events/things-to-
- do-in-new-york-city-this-weekend-kids-families
-URL:https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do
- -in-new-york-city-this-weekend-kids-families
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-on-hudson-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T213000Z
-DTEND:20261205T230000Z
-SUMMARY:西哈林码头 Holiday on the Hudson 点灯(免费)
-LOCATION:West Harlem Piers\, W 125th St & Marginal St\, New York\, NY 10027
-DESCRIPTION:🎄 哈德逊河边点灯\,现场音乐、做装饰\,热可可
- 送完为止。\n费用:免费\nhttps://mommypoppins.com/new-york-city-kid
- s/weekend-events/things-to-do-in-new-york-city-this-weekend-kids-families
-URL:https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do
- -in-new-york-city-this-weekend-kids-families
-END:VEVENT
-BEGIN:VEVENT
-UID:morningside-lighting-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T213000Z
-DTEND:20261205T233000Z
-SUMMARY:Morningside 公园点灯
-LOCATION:Morningside Park\, Morningside Ave & W 116th St\, New York\, NY 10
- 026
-DESCRIPTION:💃 灯光、音乐、排舞、热可可和儿童手工。\n
- 费用:免费\nhttps://www.nycforfree.co/holiday
-URL:https://www.nycforfree.co/holiday
-END:VEVENT
-BEGIN:VEVENT
-UID:city-point-holiday-topia-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:City Point 布鲁克林节日乐园
-LOCATION:City Point\, 445 Albee Square W\, Brooklyn\, NY 11201
-DESCRIPTION:✨ 布鲁克林市中心的节日活动。\n费用:以官网
- 为准\nhttps://mommypoppins.com/new-york-city-kids/event/events/bklyn-hol
- iday-topia-at-city-point
-URL:https://mommypoppins.com/new-york-city-kids/event/events/bklyn-holiday-
- topia-at-city-point
-END:VEVENT
-BEGIN:VEVENT
-UID:sunnyside-market-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Sunnyside Gardens 公园节日市集(免费)
-LOCATION:Sunnyside Gardens Park\, 39th Ave & 48th St\, Sunnyside\, NY 11104
-DESCRIPTION:🛍️ 40 多个摊位、圣诞老人、唱诗班和手工。\
- n费用:免费\nhttps://mommypoppins.com/new-york-city-kids/weekend-events
- /things-to-do-in-new-york-city-this-weekend-kids-families
-URL:https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do
- -in-new-york-city-this-weekend-kids-families
-END:VEVENT
-BEGIN:VEVENT
-UID:food-bank-funraiser-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T150000Z
-DTEND:20261206T170000Z
-SUMMARY:为纽约食物银行办的亲子音乐会
-LOCATION:Shapeshifter Lab\, 837 Union St\, Brooklyn\, NY 11215
-DESCRIPTION:🎶 带孩子听音乐\,顺便为食物银行出份力。\n费
- 用:以官网为准\nhttps://mommypoppins.com/new-york-city-kids/event/eve
- nts/family-music-funraiser-for-food-bank-n
-URL:https://mommypoppins.com/new-york-city-kids/event/events/family-music-f
- unraiser-for-food-bank-n
-END:VEVENT
-BEGIN:VEVENT
-UID:jewish-museum-hanukkah-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T160000Z
-DTEND:20261206T180000Z
-SUMMARY:犹太博物馆光明节家庭日
-LOCATION:The Jewish Museum\, 1109 Fifth Ave\, New York\, NY 10128
-DESCRIPTION:🕎 光明节主题的亲子手工和活动。\n费用:以官
- 网为准\nhttps://mommypoppins.com/new-york-city-kids/event/events/hanukk
- ah-family-day-at-the-jewish-muse
-URL:https://mommypoppins.com/new-york-city-kids/event/events/hanukkah-famil
- y-day-at-the-jewish-muse
-END:VEVENT
-BEGIN:VEVENT
-UID:conference-house-xmas-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T160000Z
-DTEND:20261206T210000Z
-SUMMARY:Conference House 殖民时期圣诞(免费)
+UID:conference-house-splendor-1212-2026-12-12@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T200000Z
+SUMMARY:Conference House 节日装饰导览(免费)
 LOCATION:Conference House\, 298 Satterlee St\, Staten Island\, NY 10307
-DESCRIPTION:🎅 圣诞老爹和节日市集。\n费用:免费\nhttps://mom
- mypoppins.com/new-york-city-kids/weekend-events/things-to-do-in-new-york-c
- ity-this-weekend-kids-families
-URL:https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do
- -in-new-york-city-this-weekend-kids-families
+DESCRIPTION:🏛️ 参观节日装饰的老宅\,免费。\n费用:免费\n
+ https://www.nycgovparks.org/events/holidays
+URL:https://www.nycgovparks.org/events/holidays
 END:VEVENT
 BEGIN:VEVENT
-UID:nyhistorical-winter-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T170000Z
-DTEND:20261206T190000Z
-SUMMARY:纽约历史学会:18 世纪冬季传统
-LOCATION:New York Historical\, 170 Central Park West\, New York\, NY 10024
-DESCRIPTION:🕯️ 真人演绎 18 世纪纽约人怎么过冬。\n费用:
- 以官网为准\nhttps://mommypoppins.com/new-york-city-kids/event/living-
- history-18th-century-winter-traditions
-URL:https://mommypoppins.com/new-york-city-kids/event/living-history-18th-c
- entury-winter-traditions
+UID:everybody-sings-1213-2026-12-13@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261213T163000Z
+DTEND:20261213T180000Z
+SUMMARY:14th Street Y 节日大合唱(3–12 岁\,免费)
+LOCATION:14th Street Y\, 344 E 14th St\, New York\, NY 10003
+DESCRIPTION:🎶 3–12 岁的节日合唱\,免费。\n费用:免费\nhttps
+ ://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-holiday-e
+ vents-for-families-and-kids-in-nyc
+URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
+ oliday-events-for-families-and-kids-in-nyc
 END:VEVENT
 BEGIN:VEVENT
-UID:wave-hill-ice-carving-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T180000Z
-DTEND:20261206T200000Z
-SUMMARY:Wave Hill 冰雕表演
-LOCATION:Wave Hill\, W 249th St & Independence Ave\, Bronx\, NY 10471
-DESCRIPTION:🧊 看雕刻师把大冰块变成作品。\n费用:以官网
- 为准\nhttps://mommypoppins.com/new-york-city-kids/event/events/ice-carvi
- ng-demo-at-wave-hill
-URL:https://mommypoppins.com/new-york-city-kids/event/events/ice-carving-de
- mo-at-wave-hill
+UID:fifth-ave-open-streets-2026-2026-12-13@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261213T170000Z
+DTEND:20261213T230000Z
+SUMMARY:第五大道节日无车日(免费)
+LOCATION:Fifth Avenue\, Fifth Ave & W 52nd St\, New York\, NY 10019
+DESCRIPTION:🎄 48–57 街封路\,音乐、美食和橱窗\,免费。\n
+ 费用:免费\nhttps://mommypoppins.com/new-york-city-kids/christmashanukk
+ ah/25-free-holiday-events-for-families-and-kids-in-nyc
+URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
+ oliday-events-for-families-and-kids-in-nyc
 END:VEVENT
 BEGIN:VEVENT
-UID:scandinavia-house-lucia-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T190000Z
-DTEND:20261206T213000Z
-SUMMARY:Scandinavia House 北欧节日 + 圣露西亚烛光游行
-LOCATION:Scandinavia House\, 58 Park Ave\, New York\, NY 10016
-DESCRIPTION:🕯️ 手工日和点着蜡烛的圣露西亚游行。\n费
- 用:以官网为准\nhttps://mommypoppins.com/new-york-city-kids/weekend-e
- vents/things-to-do-in-new-york-city-this-weekend-kids-families
-URL:https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do
- -in-new-york-city-this-weekend-kids-families
-END:VEVENT
-BEGIN:VEVENT
-UID:seaport-menorah-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:南街海港光明节点灯 + 气球派对
-LOCATION:Pier 17\, 89 South St\, New York\, NY 10038
-DESCRIPTION:🎈 点烛台、18 英尺的气球大烛台、画脸和小点
- 心\,免费。\n费用:免费\nhttps://mommypoppins.com/new-york-city-kids
- /event/events/annual-seaport-district-monorah-lighti
-URL:https://mommypoppins.com/new-york-city-kids/event/events/annual-seaport
- -district-monorah-lighti
-END:VEVENT
-BEGIN:VEVENT
-UID:astoria-park-lighting-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T200000Z
-DTEND:20261206T220000Z
-SUMMARY:Astoria 公园节日庆典 + 点灯(免费)
-LOCATION:Astoria Park\, Shore Blvd & Ditmars Blvd\, Astoria\, NY 11105
-DESCRIPTION:🎄 演出和点灯\,免费。\n费用:免费\nhttps://mommypo
- ppins.com/new-york-city-kids/weekend-events/things-to-do-in-new-york-city-
- this-weekend-kids-families
-URL:https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do
- -in-new-york-city-this-weekend-kids-families
-END:VEVENT
-BEGIN:VEVENT
-UID:park-ave-tree-lighting-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T233000Z
-DTEND:20261207T013000Z
-SUMMARY:Park Avenue 圣诞树点灯
-LOCATION:Park Avenue Malls\, Park Ave & E 91st St\, New York\, NY 10128
-DESCRIPTION:🎄 Park Avenue 中间绿带上一整排树一起亮起来。\
- n费用:以官网为准\nhttps://mommypoppins.com/park-avenue-mall-christm
- as-tree-lighting
-URL:https://mommypoppins.com/park-avenue-mall-christmas-tree-lighting
+UID:unsilent-night-2026-2026-12-13@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Unsilent Night 手提音响大合奏游行(免费)
+LOCATION:Washington Square Park\, Washington Square Park\, New York\, NY 10
+ 012
+DESCRIPTION:📻 一群人拿着音响同时播放\,从西村走到东村\,
+ 免费。\n费用:免费\nhttps://mommypoppins.com/new-york-city-kids/chri
+ stmashanukkah/25-free-holiday-events-for-families-and-kids-in-nyc
+URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
+ oliday-events-for-families-and-kids-in-nyc
 END:VEVENT
 END:VCALENDAR

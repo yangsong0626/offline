@@ -1,44 +1,44 @@
 # 周末不无聊 No Boring Weekends
 
-> 北美华人周末活动指南：15 个城市的亲子和大人周末活动，华人与亚裔社区活动优先，中英双语，每周更新（本期 12/4–12/6，更新于 2026-12-04）。
+> 北美华人周末活动指南：15 个城市的亲子和大人周末活动，华人与亚裔社区活动优先，中英双语，每周更新（本期 12/4–12/6，更新于 2026-12-07）。
 > Weekend events for families and grown-ups in 15 North American cities (festivals, shows, family outings, Chinese/Asian community events), bilingual, updated weekly.
 
 每个城市有固定网址的「本周末」页面，内容每周替换；每个城市还有可订阅的日历（.ics）。活动信息以主办方官网为准。
 Each city has a fixed weekend page that is replaced weekly, plus a subscribable .ics calendar. Check organizers' sites before going.
 
 ## 城市页（中文）
-- [纽约本周末活动](https://noboringweekends.pages.dev/nyc/): 27 个活动，MOCA 华埠历史徒步导览(12 月)、华美协进社:中国茶的艺术、MOCACREATE:跟艺术家郁蓉做微缩山水
-- [新泽西本周末活动](https://noboringweekends.pages.dev/nj/): 18 个活动，Montgomery 图书馆中文故事会、普林斯顿图书馆中文故事会、新泽西植物园节日开放日
-- [洛杉矶本周末活动](https://noboringweekends.pages.dev/la/): 8 个活动，Sparkle DTLA 灯光秀(免费,到 12/31)、Frogtown 河边节日漫游(免费)、Altadena 圣诞树大道点灯
-- [旧金山湾区本周末活动](https://noboringweekends.pages.dev/sf/): 7 个活动，Cupertino 图书馆中英双语亲子故事会、Atherton 图书馆中英双语故事会(留下来玩)、Salesforce 空中公园 Winterfest(免费)
-- [西雅图本周末活动](https://noboringweekends.pages.dev/sea/): 8 个活动，Bellevue 图书馆青少年太极入门(中英双语)、Wing Luke 博物馆:国际区圣诞老人、西雅图佛教会 JASSW 节日市集(免费)
-- [波士顿本周末活动](https://noboringweekends.pages.dev/bos/): 8 个活动，华人文化中心:太极课、华人文化中心:画节日贺卡、华人文化中心:中英双语节奏时光
-- [芝加哥本周末活动](https://noboringweekends.pages.dev/chi/): 7 个活动，Wrigleyville Winterland 点灯(免费)、千禧公园节日大合唱(免费)、Hyde Park Holly-Day(冰雕、真驯鹿)
-- [休斯顿本周末活动](https://noboringweekends.pages.dev/hou/): 7 个活动，River Oaks 圣诞灯(免费,到 12/31)、Heights 节日市集(免费)、Levy 公园节日庆典
-- [达拉斯本周末活动](https://noboringweekends.pages.dev/dal/): 7 个活动，Light Up Lakewood 社区点灯(免费)、沃斯堡牧场区圣诞节(大部分免费)、Klyde Warren 公园市长圣诞树点灯(免费)
-- [华盛顿 DC本周末活动](https://noboringweekends.pages.dev/dc/): 7 个活动，白宫椭圆草坪节日(国家圣诞树、50 州小火车,免费)、Capital Turnaround 圣诞村(免费)、国家美术馆节日第一个周六(免费)
-- [橙县 / 尔湾本周末活动](https://noboringweekends.pages.dev/oc/): 7 个活动，Heritage Hill 烛光步道(免费)、Irvine Spectrum 周末和圣诞老人自拍(免费)、Fullerton 博物馆冬季市集(免费)
-- [圣地亚哥本周末活动](https://noboringweekends.pages.dev/sd/): 7 个活动，巴尔博亚公园 December Nights(12/4–5)、科罗纳多节日游行 + 点灯(免费)、Encinitas 节日村庄 + 市集(免费)
-- [亚特兰大本周末活动](https://noboringweekends.pages.dev/atl/): 9 个活动，Chamblee 节日狂欢、Roswell 圣诞点灯、亚特兰大历史中心冬季节
-- [多伦多本周末活动](https://noboringweekends.pages.dev/tor/): 6 个活动，多伦多图书馆:扬琴大师演奏(免费)、第 17 届 CCCTIMF 音乐节闭幕音乐会、Spadina 博物馆 1920 年代圣诞(免费,到 1/3)
-- [温哥华本周末活动](https://noboringweekends.pages.dev/van/): 6 个活动，温哥华 Fleurs de Villes JOYEUX 花艺展(免费)、Robson 广场溜冰场(自带冰鞋免费)、高贵林港灯光游行(免费)
+- [纽约本周末活动](https://noboringweekends.pages.dev/nyc/): 12 个活动，MOCA:全美亚裔艺术家计划圣诞音乐会、华美协进社:书法、音乐和中文聚会(12 月)、华美协进社:古乐雅集音乐会
+- [新泽西本周末活动](https://noboringweekends.pages.dev/nj/): 7 个活动，Millburn–Short Hills 冬季村庄、Jakes Branch 公园开车看灯、Historic Speedwell 老式圣诞
+- [洛杉矶本周末活动](https://noboringweekends.pages.dev/la/): 2 个活动，Sparkle DTLA 灯光秀(免费,到 12/31)、Marina del Rey 圣诞灯船游行(免费)
+- [旧金山湾区本周末活动](https://noboringweekends.pages.dev/sf/): 5 个活动，Let's Glow SF 高楼投影(免费,到 12/13)、联合广场光明节点灯(免费)、旧金山植物园每月第二个周二免费
+- [西雅图本周末活动](https://noboringweekends.pages.dev/sea/): 4 个活动，Wing Luke 博物馆:国际区圣诞老人、Bellevue Snowflake Lane(每晚 7 点,免费)、Arlington 节日旋转木马和摩天轮(免费)
+- [波士顿本周末活动](https://noboringweekends.pages.dev/bos/): 8 个活动，华人文化中心:小书虫故事会、华人文化中心:工程与动手做(儿童)、华人文化中心:画节日贺卡
+- [芝加哥本周末活动](https://noboringweekends.pages.dev/chi/): 1 个活动，林肯公园 ZooLights 周一免费
+- [休斯顿本周末活动](https://noboringweekends.pages.dev/hou/): 5 个活动，The Woodlands Market Street 灯光秀(免费)、Buffalo Bayou 节日灯光导览步行(免费)、休斯顿美术馆周四免费
+- [达拉斯本周末活动](https://noboringweekends.pages.dev/dal/): 3 个活动，Plano Deerfield 社区圣诞灯(免费开车看)、Addison Vitruvian 灯光(免费)、阿灵顿 Interlochen 社区圣诞灯(免费)
+- [华盛顿 DC本周末活动](https://noboringweekends.pages.dev/dc/): 2 个活动，白宫椭圆草坪节日(免费,到 12/31)、Canal 公园点灯(改期到 12/12)
+- [橙县 / 尔湾本周末活动](https://noboringweekends.pages.dev/oc/): 2 个活动，亨廷顿海滩 Christmas Market OC(免费,到 1/3)、尔湾公园 Santa's Village(免费,到 12/30)
+- [圣地亚哥本周末活动](https://noboringweekends.pages.dev/sd/): 2 个活动，El Cajon 家庭圣诞树农场(免费入场)、科罗纳多酒店灯光秀(免费,到 1/3)
+- [亚特兰大本周末活动](https://noboringweekends.pages.dev/atl/): 1 个活动，Colony Square 每晚圣诞树灯光秀(免费)
+- [多伦多本周末活动](https://noboringweekends.pages.dev/tor/): 4 个活动，第 17 届 CCCTIMF 音乐节闭幕音乐会、HarbourFrost 湖滨冬季节(大部分免费)、Pickering 冬季仙境(免费)
+- [温哥华本周末活动](https://noboringweekends.pages.dev/van/): 3 个活动，华人博物馆冬至家庭日(做汤圆)、Fleurs de Villes JOYEUX 花艺展(免费,到 12/13)、Robson 广场溜冰场(自带冰鞋免费)
 
 ## City pages (English)
-- [New York weekend events](https://noboringweekends.pages.dev/en/nyc/): 27 events, e.g. Old Stone House open hours; Historic Richmond Town tree lighting; World's Largest Hanukkah Menorah: Manhattan
-- [New Jersey weekend events](https://noboringweekends.pages.dev/en/nj/): 18 events, e.g. Holiday Open House at the New Jersey Botanical Garden; Asbury Park Holiday Bazaar; TD Winter Festival
-- [Los Angeles weekend events](https://noboringweekends.pages.dev/en/la/): 8 events, e.g. Sparkle DTLA; Frogtown Holiday Hop; Christmas Tree Lane Lighting in Altadena
-- [SF Bay Area weekend events](https://noboringweekends.pages.dev/en/sf/): 7 events, e.g. Winterfest at Salesforce Park; Hayes Valley Holiday Stroll; Mandarin/English Bilingual Family Storytime at Cupertino Library
-- [Seattle weekend events](https://noboringweekends.pages.dev/en/sea/): 8 events, e.g. Clam Lights kickoff in Renton; JASSW Holiday Market; Figgy Pudding caroling at Pike Place Market
-- [Boston weekend events](https://noboringweekends.pages.dev/en/bos/): 8 events, e.g. Tai Chi Class at Chinese Culture Connection; Snowport Holiday Market; Tai Chi & Qigong at BPL Adams Street
-- [Chicago weekend events](https://noboringweekends.pages.dev/en/chi/): 7 events, e.g. Winterland Tree Lighting at Gallagher Way; Millennium Park Holiday Sing-Along; Hyde Park Holly-Day Celebration
-- [Houston weekend events](https://noboringweekends.pages.dev/en/hou/): 7 events, e.g. River Oaks Christmas Lights; Heights Holiday Market; Holiday Festival at Levy Park
-- [Dallas weekend events](https://noboringweekends.pages.dev/en/dal/): 7 events, e.g. Light Up Lakewood; Christmas in the Stockyards; Klyde Warren Park tree lighting
-- [Washington DC weekend events](https://noboringweekends.pages.dev/en/dc/): 7 events, e.g. Holidays on the Ellipse; Christmas Village at Capital Turnaround; A Festive First Saturday at the National Gallery of Art
-- [Orange County weekend events](https://noboringweekends.pages.dev/en/oc/): 7 events, e.g. Heritage Hill Candlelight Walk; Selfies with Santa at Irvine Spectrum; Fullerton Museum Center Winter Market
-- [San Diego weekend events](https://noboringweekends.pages.dev/en/sd/): 7 events, e.g. December Nights in Balboa Park; Coronado Holiday Parade & Tree Lighting; Encinitas Holiday Village & Market
-- [Atlanta weekend events](https://noboringweekends.pages.dev/en/atl/): 9 events, e.g. Holiday Hoopla in Chamblee; Roswell Christmas Tree Lighting; Winter Fest at Atlanta History Center
-- [Toronto weekend events](https://noboringweekends.pages.dev/en/tor/): 6 events, e.g. Holiday Season at Spadina Museum; Master of Chinese Dulcimer (yangqin) Performance; Holiday in the Patch, Cabbagetown
-- [Vancouver weekend events](https://noboringweekends.pages.dev/en/van/): 6 events, e.g. Fleurs de Villes JOYEUX; Robson Square Ice Rink; Port Coquitlam Parade of Lights
+- [New York weekend events](https://noboringweekends.pages.dev/en/nyc/): 12 events, e.g. Tiny Tots at Bowne Park; Menorah lighting in Washington Square Park; Washington Square Park tree lighting
+- [New Jersey weekend events](https://noboringweekends.pages.dev/en/nj/): 7 events, e.g. Millburn-Short Hills Winter Villages; Lighting Up Nature Drive-Thru; Jolly Old Christmas at Historic Speedwell
+- [Los Angeles weekend events](https://noboringweekends.pages.dev/en/la/): 2 events, e.g. Sparkle DTLA; Marina del Rey Holiday Boat Parade
+- [SF Bay Area weekend events](https://noboringweekends.pages.dev/en/sf/): 5 events, e.g. Let's Glow SF; Union Square Menorah Lighting; SF Botanical Garden free 2nd Tuesday
+- [Seattle weekend events](https://noboringweekends.pages.dev/en/sea/): 4 events, e.g. Snowflake Lane; Arlington holiday carousel & Ferris wheel; Pike Place Market Holiday Night Market
+- [Boston weekend events](https://noboringweekends.pages.dev/en/bos/): 8 events, e.g. Downtown's Holiday Kingdom; Snowport Holiday Market; Busy Bookworms at Chinese Culture Connection
+- [Chicago weekend events](https://noboringweekends.pages.dev/en/chi/): 1 events, e.g. Lincoln Park ZooLights free Monday
+- [Houston weekend events](https://noboringweekends.pages.dev/en/hou/): 5 events, e.g. Market Street in Lights; Tinsel Trek at Buffalo Bayou Park; MFAH free Thursday
+- [Dallas weekend events](https://noboringweekends.pages.dev/en/dal/): 3 events, e.g. Deerfield Holiday Lights; Vitruvian Lights; Interlochen Lights
+- [Washington DC weekend events](https://noboringweekends.pages.dev/en/dc/): 2 events, e.g. Holidays on the Ellipse; Tree lighting at Canal Park (rescheduled)
+- [Orange County weekend events](https://noboringweekends.pages.dev/en/oc/): 2 events, e.g. Christmas Market OC; Santa's Village at Irvine Park
+- [San Diego weekend events](https://noboringweekends.pages.dev/en/sd/): 2 events, e.g. Family Christmas Tree Farm; Hotel del Coronado light show
+- [Atlanta weekend events](https://noboringweekends.pages.dev/en/atl/): 1 events, e.g. Nightly tree shows at Colony Square
+- [Toronto weekend events](https://noboringweekends.pages.dev/en/tor/): 4 events, e.g. HarbourFrost at Harbourfront Centre; Pickering Winter Wonderland; Holiday Fair in the Square
+- [Vancouver weekend events](https://noboringweekends.pages.dev/en/van/): 3 events, e.g. Fleurs de Villes JOYEUX; Robson Square Ice Rink; Family Discovery: Winter Solstice Festival
 
 ## 免费 / 优惠攻略 Free-day guides
 - [纽约免费博物馆日 & 优惠 / Free museum days in New York](https://noboringweekends.pages.dev/nyc/guides/free/)

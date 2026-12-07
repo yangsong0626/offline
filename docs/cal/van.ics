@@ -8,79 +8,39 @@ X-WR-TIMEZONE:America/Vancouver
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:fleurs-joyeux-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:温哥华 Fleurs de Villes JOYEUX 花艺展(免费)
+UID:ccm-winter-solstice-1219-2026-12-19@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T230000Z
+SUMMARY:华人博物馆冬至家庭日(做汤圆)
+LOCATION:Chinese Canadian Museum\, 555 Columbia St\, Vancouver\, BC V6A 4H5
+DESCRIPTION:🥣 冬至故事、手工和汤圆。\n费用:以官网为准\
+ nhttps://www.chinesecanadianmuseum.ca/program/winter-solstice-at-the-museu
+ m/
+URL:https://www.chinesecanadianmuseum.ca/program/winter-solstice-at-the-mus
+ eum/
+END:VEVENT
+BEGIN:VEVENT
+UID:fleurs-joyeux-1207-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Fleurs de Villes JOYEUX 花艺展(免费\,到 12/13)
 LOCATION:Downtown Vancouver\, 800 Robson St\, Vancouver\, BC V6Z 3B7
-DESCRIPTION:💐 市中心多处花艺装置\,12/4–13。\n费用:免费\n
- https://miss604.com/2026/12/fleurs-de-villes-joyeux/
+DESCRIPTION:💐 免费自助参观。\n费用:免费\nhttps://miss604.com/
+ 2026/12/fleurs-de-villes-joyeux/
 URL:https://miss604.com/2026/12/fleurs-de-villes-joyeux/
 END:VEVENT
 BEGIN:VEVENT
-UID:robson-square-rink-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+UID:robson-rink-1207-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:Robson 广场溜冰场(自带冰鞋免费)
 LOCATION:Robson Square\, 800 Robson St\, Vancouver\, BC V6Z 3B7
-DESCRIPTION:⛸️ 自带冰鞋免费\,开到 2/28。\n费用:免费\nhttps
- ://miss604.com/2026/12/things-to-do-in-vancouver-this-weekend-events-decem
- ber-4-6/
-URL:https://miss604.com/2026/12/things-to-do-in-vancouver-this-weekend-even
- ts-december-4-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:poco-parade-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T200000Z
-DTEND:20261205T220000Z
-SUMMARY:高贵林港灯光游行(免费)
-LOCATION:Downtown Port Coquitlam\, Port Coquitlam\, BC
-DESCRIPTION:🎆 下午 1–5 点活动\,5 点游行。\n费用:免费\nhtt
- ps://miss604.com/2026/12/things-to-do-in-vancouver-this-weekend-events-dec
- ember-4-6/
-URL:https://miss604.com/2026/12/things-to-do-in-vancouver-this-weekend-even
- ts-december-4-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:singing-tree-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T220000Z
-DTEND:20261206T000000Z
-SUMMARY:温哥华「会唱歌的圣诞树」(免费需登记)
-LOCATION:Broadway Church\, 2700 E Broadway\, Vancouver\, BC V5M 1Y8
-DESCRIPTION:🎄 12/4–6\,周六日 3 点和 7 点\;免费\,需网上登
- 记。\n费用:免费\nhttps://miss604.com/2026/12/things-to-do-in-vancouv
- er-this-weekend-events-december-4-6/
-URL:https://miss604.com/2026/12/things-to-do-in-vancouver-this-weekend-even
- ts-december-4-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:banter-toy-drive-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T180000Z
-DTEND:20261207T000000Z
-SUMMARY:Banter Room 玩具募捐 + 免费画圣诞球
-LOCATION:Banter Room\, 1039 Mainland St\, Vancouver\, BC V6B 5P9
-DESCRIPTION:🎁 孩子免费画圣诞球\,带一件玩具捐给儿童医
- 院。\n费用:免费\nhttps://miss604.com/2026/12/things-to-do-in-vancouv
- er-this-weekend-events-december-4-6/
-URL:https://miss604.com/2026/12/things-to-do-in-vancouver-this-weekend-even
- ts-december-4-6/
-END:VEVENT
-BEGIN:VEVENT
-UID:ferry-ballet-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261207T000000Z
-DTEND:20261207T022000Z
-SUMMARY:False Creek 渡轮芭蕾灯光秀(免费)
-LOCATION:False Creek\, Granville Island\, Vancouver\, BC V6H 3S3
-DESCRIPTION:⛴️ 挂满灯的小渡轮在水面跳「芭蕾」\,5 场\,
- 沿海堤免费看。\n费用:免费\nhttps://miss604.com/2026/12/things-t
- o-do-in-vancouver-this-weekend-events-december-4-6/
-URL:https://miss604.com/2026/12/things-to-do-in-vancouver-this-weekend-even
- ts-december-4-6/
+DESCRIPTION:⛸️ 开到 2/28。\n费用:免费\nhttps://miss604.com/2026/
+ 11/free-holiday-events-in-vancouver-the-valley-2026/
+URL:https://miss604.com/2026/11/free-holiday-events-in-vancouver-the-valley
+ -2026/
 END:VEVENT
 END:VCALENDAR

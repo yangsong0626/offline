@@ -8,20 +8,30 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ccc-taichi-1204-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261204T150000Z
-DTEND:20261204T170000Z
-SUMMARY:华人文化中心:太极课
+UID:ccc-bookworms-1208-2026-12-08@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T143000Z
+DTEND:20261208T163000Z
+SUMMARY:华人文化中心:小书虫故事会
 LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
-DESCRIPTION:🥋 每周太极课。\n费用:以官网为准\nhttps://chines
- ecultureconnection.org/event/tai-chi-class-%e5%a4%aa%e6%9e%81%e8%af%be-50/
-URL:https://chinesecultureconnection.org/event/tai-chi-class-%e5%a4%aa%e6%9
- e%81%e8%af%be-50/
+DESCRIPTION:📚 幼儿故事会。\n费用:以官网为准\nhttps://chines
+ ecultureconnection.org/event/busy-bookworms-5/
+URL:https://chinesecultureconnection.org/event/busy-bookworms-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccc-engineering-1208-2026-12-08@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T153000Z
+DTEND:20261208T173000Z
+SUMMARY:华人文化中心:工程与动手做(儿童)
+LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
+DESCRIPTION:🔧 儿童动手做。\n费用:以官网为准\nhttps://chines
+ ecultureconnection.org/event/engineering-tinkering-5/
+URL:https://chinesecultureconnection.org/event/engineering-tinkering-5/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccc-holiday-cards-1209-2026-12-09@noboringweekends
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART:20261209T230000Z
 DTEND:20261210T010000Z
 SUMMARY:华人文化中心:画节日贺卡
@@ -32,7 +42,7 @@ URL:https://chinesecultureconnection.org/event/create-for-wellness-9/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccc-rhythm-1210-2026-12-10@noboringweekends
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART:20261210T150000Z
 DTEND:20261210T170000Z
 SUMMARY:华人文化中心:中英双语节奏时光
@@ -42,67 +52,52 @@ DESCRIPTION:🎵 幼儿中英双语音乐律动。\n费用:以官网为准\
 URL:https://chinesecultureconnection.org/event/bilingual-rhythm-time-48/
 END:VEVENT
 BEGIN:VEVENT
-UID:bpl-taichi-1205-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T143000Z
-DTEND:20261205T163000Z
-SUMMARY:波士顿图书馆 Adams Street 分馆太极气功
-LOCATION:Boston Public Library – Adams Street\, 690 Adams St\, Dorchester
- \, MA 02122
-DESCRIPTION:🥋 免费太极和气功。\n费用:免费\nhttps://bpl.bibli
- ocommons.com/events/6aeba47c96ec3a003adf60c0
-URL:https://bpl.bibliocommons.com/events/6aeba47c96ec3a003adf60c0
+UID:ccc-taichi-1211-2026-12-11@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261211T150000Z
+DTEND:20261211T170000Z
+SUMMARY:华人文化中心:太极课
+LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
+DESCRIPTION:🥋 每周太极课。\n费用:以官网为准\nhttps://chines
+ ecultureconnection.org/event/tai-chi-class-%e5%a4%aa%e6%9e%81%e8%af%be-51/
+URL:https://chinesecultureconnection.org/event/tai-chi-class-%e5%a4%aa%e6%9
+ e%81%e8%af%be-51/
 END:VEVENT
 BEGIN:VEVENT
-UID:snowport-1204-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
+UID:holiday-kingdom-2026-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Downtown Crossing 动物胡桃夹子装置(免费)
+LOCATION:Downtown Crossing\, Downtown Crossing\, Boston\, MA 02111
+DESCRIPTION:🐻 动物版胡桃夹子艺术装置\,免费\,到 1/2。\n费
+ 用:免费\nhttps://www.thebostoncalendar.com/events/105-magical-things-to
+ -do-in-boston-december-2026
+URL:https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-bo
+ ston-december-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:snowport-1207-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:Seaport Snowport 节日市集(免费\,到 12/27)
 LOCATION:Seaport\, Seaport Blvd\, Boston\, MA 02210
-DESCRIPTION:🛍️ 130 多个摊位\,免费入场。\n费用:免费\nhttps
- ://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-families
-URL:https://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-famil
- ies
+DESCRIPTION:🛍️ 免费入场。\n费用:免费\nhttps://www.thebostonca
+ lendar.com/events/105-magical-things-to-do-in-boston-december-2026
+URL:https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-bo
+ ston-december-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:open-newbury-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T150000Z
-DTEND:20261206T230000Z
-SUMMARY:Newbury 街无车节日漫步(免费)
-LOCATION:Newbury Street\, Newbury St\, Boston\, MA 02116
-DESCRIPTION:🛍️ 整条街变步行街\,雨天改到 12/13。\n费用:
- 免费\nhttps://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-
- families
-URL:https://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-famil
- ies
-END:VEVENT
-BEGIN:VEVENT
-UID:common-menorah-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T210000Z
-DTEND:20261206T230000Z
-SUMMARY:波士顿公园 22 英尺烛台点灯(免费)
-LOCATION:Boston Common\, Boston Common\, Boston\, MA 02108
-DESCRIPTION:🕎 光明节第三晚点灯\,现场音乐\,欢迎 RSVP。\n
- 费用:免费\nhttps://mommypoppins.com/things-to-do-in-boston-this-weeken
- d-kids-families
-URL:https://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-famil
- ies
-END:VEVENT
-BEGIN:VEVENT
-UID:ica-family-day-1206-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:ICA 当代艺术馆免费亲子艺术日
-LOCATION:Institute of Contemporary Art\, 25 Harbor Shore Dr\, Boston\, MA 0
- 2210
-DESCRIPTION:🎨 艺术创作、展厅活动、演出和工作坊。\n费
- 用:免费\nhttps://mommypoppins.com/things-to-do-in-boston-this-weekend-k
- ids-families
-URL:https://mommypoppins.com/things-to-do-in-boston-this-weekend-kids-famil
- ies
+UID:pru-messiah-1209-2026-12-09@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Prudential 中心《弥赛亚》合唱(免费)
+LOCATION:Prudential Center\, 800 Boylston St\, Boston\, MA 02199
+DESCRIPTION:🎶 免费\,一起唱。\n费用:免费\nhttps://www.theboston
+ calendar.com/events/105-magical-things-to-do-in-boston-december-2026
+URL:https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-bo
+ ston-december-2026
 END:VEVENT
 END:VCALENDAR

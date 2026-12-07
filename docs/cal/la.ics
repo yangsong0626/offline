@@ -8,10 +8,10 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sparkle-dtla-1204-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T050000Z
+UID:sparkle-dtla-1207-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T010000Z
+DTEND:20261208T050000Z
 SUMMARY:Sparkle DTLA 灯光秀(免费\,到 12/31)
 LOCATION:The Bloc\, 700 S Flower St\, Los Angeles\, CA 90017
 DESCRIPTION:✨ 每个整点一场\,免费。\n费用:免费\nhttps://www.f
@@ -20,86 +20,8 @@ URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
 END:VEVENT
 BEGIN:VEVENT
-UID:frogtown-holiday-hop-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T200000Z
-DTEND:20261206T010000Z
-SUMMARY:Frogtown 河边节日漫游(免费)
-LOCATION:Frogtown\, Elysian Valley\, Los Angeles\, CA 90039
-DESCRIPTION:🐸 洛杉矶河边无车节日活动。\n费用:免费\nhttps
- ://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-4-2026-to-
- 12-6-2026/
-URL:https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-4-
- 2026-to-12-6-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:altadena-tree-lane-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T230000Z
-DTEND:20261206T050000Z
-SUMMARY:Altadena 圣诞树大道点灯
-LOCATION:Santa Rosa Avenue\, Santa Rosa Ave\, Altadena\, CA 91001
-DESCRIPTION:🌲 3–9 点冬季节\,6 点点灯。\n费用:以官网为准
- \nhttps://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-4-2
- 026-to-12-6-2026/
-URL:https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-4-
- 2026-to-12-6-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:belmont-shore-parade-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T020000Z
-DTEND:20261206T050000Z
-SUMMARY:长滩 Belmont Shore 圣诞游行(免费)
-LOCATION:2nd Street\, 2nd St\, Long Beach\, CA 90803
-DESCRIPTION:🎄 免费\,全年龄。\n费用:免费\nhttps://www.welikela.
- com/things-to-do-this-weekend-in-los-angeles-12-4-2026-to-12-6-2026/
-URL:https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-4-
- 2026-to-12-6-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:venice-winter-fest-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Venice Winter Fest 节日街市(免费)
-LOCATION:Venice Blvd\, Mar Vista\, 12400 Venice Blvd\, Los Angeles\, CA 900
- 66
-DESCRIPTION:🎅 免费和圣诞老人拍照、颂歌、儿童活动\,可
- 带宠物。\n费用:免费\nhttps://www.welikela.com/things-to-do-this-we
- ekend-in-los-angeles-12-4-2026-to-12-6-2026/
-URL:https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-4-
- 2026-to-12-6-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:pasadena-holidayfest-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:帕萨迪纳 Holidayfest(免费)
-LOCATION:South Lake Avenue\, S Lake Ave\, Pasadena\, CA 91101
-DESCRIPTION:🍪 免费和圣诞老人拍照、手作市集、装饰饼干
- 。\n费用:免费\nhttps://www.welikela.com/things-to-do-this-weekend-in-
- los-angeles-12-4-2026-to-12-6-2026/
-URL:https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-4-
- 2026-to-12-6-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:farmers-market-chanukah-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T223000Z
-DTEND:20261207T013000Z
-SUMMARY:Original Farmers Market 光明节庆祝
-LOCATION:The Original Farmers Market\, 6333 W 3rd St\, Los Angeles\, CA 900
- 36
-DESCRIPTION:🕎 5 点点烛台。\n费用:以官网为准\nhttps://www.wel
- ikela.com/things-to-do-this-weekend-in-los-angeles-12-4-2026-to-12-6-2026/
-URL:https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-4-
- 2026-to-12-6-2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:mdr-boat-parade-2026-2026-12-12@noboringweekends
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 SUMMARY:Marina del Rey 圣诞灯船游行(免费)
