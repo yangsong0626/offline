@@ -147,6 +147,10 @@
 42.42683,
 -71.06857
 ],
+"bos|800 Boylston St, Boston, MA 02199": [
+42.34875,
+-71.08213
+],
 "bos|Boston Common, Boston, MA 02108": [
 42.35477,
 -71.06813
@@ -392,6 +396,10 @@
 33.19765,
 -96.61545
 ],
+"dal|Interlochen, Arlington, TX 76012": [
+32.73558,
+-97.10712
+],
 "dal|Main St, Grapevine, TX 76051": [
 32.9337,
 -97.07744
@@ -544,6 +552,10 @@
 29.75263,
 -95.35854
 ],
+"hou|1001 Bissonnet St, Houston, TX 77005": [
+29.72608,
+-95.39285
+],
 "hou|11200 Broadway St, Pearland, TX 77584": [
 29.55563,
 -95.39263
@@ -568,6 +580,10 @@
 29.54881,
 -95.09797
 ],
+"hou|1700 Hermann Dr, Houston, TX 77004": [
+29.72035,
+-95.38486
+],
 "hou|2000 Edwards St, Houston, TX 77007": [
 29.77077,
 -95.37818
@@ -587,6 +603,10 @@
 "hou|401 Franklin St, Houston, TX 77201": [
 29.76538,
 -95.36623
+],
+"hou|411 Smith St, Houston, TX 77002": [
+29.76342,
+-95.36482
 ],
 "hou|4444 Westheimer Rd, Houston, TX 77027": [
 29.74147,
@@ -608,6 +628,10 @@
 "hou|935 Harvard St, Houston, TX 77008": [
 29.78768,
 -95.39641
+],
+"hou|9595 Six Pines Dr, The Woodlands, TX 77380": [
+30.1639,
+-95.46294
 ],
 "hou|Buffalo Bayou Park, Houston, TX 77007": [
 29.76318,
@@ -792,6 +816,10 @@
 39.8133,
 -74.92239
 ],
+"nj|101 S Orange Ave, South Orange, NJ 07079": [
+40.74701,
+-74.26181
+],
 "nj|101 Washington St, Toms River, NJ 08753": [
 39.95268,
 -74.19511
@@ -803,6 +831,10 @@
 "nj|1050 River Rd, Piscataway, NJ 08854": [
 40.51438,
 -74.47645
+],
+"nj|1100 Double Trouble Rd, Beachwood, NJ 08722": [
+39.92927,
+-74.20952
 ],
 "nj|116 Garden State Pkwy, Holmdel, NJ 07733": [
 40.373,
@@ -844,6 +876,14 @@
 40.7265,
 -74.30892
 ],
+"nj|330 Cold Soil Rd, Princeton, NJ 08540": [
+40.33244,
+-74.72857
+],
+"nj|333 Speedwell Ave, Morristown, NJ 07960": [
+40.81334,
+-74.48053
+],
 "nj|340 Plainfield Ave, Edison, NJ 08817": [
 40.51771,
 -74.40796
@@ -852,6 +892,10 @@
 40.31791,
 -74.65467
 ],
+"nj|375 Millburn Ave, Millburn, NJ 07041": [
+40.72337,
+-74.30946
+],
 "nj|379 S Branch Rd, Hillsborough, NJ 08844": [
 40.50973,
 -74.68519
@@ -859,6 +903,10 @@
 "nj|4140 Church Rd, Mount Laurel, NJ 08054": [
 39.92435,
 -74.95434
+],
+"nj|4263 Atlantic Ave, Farmingdale, NJ 07727": [
+40.16139,
+-74.1283
 ],
 "nj|430 Park Ave, Scotch Plains, NJ 07076": [
 40.65023,
@@ -937,6 +985,10 @@
 40.79704,
 -74.48099
 ],
+"nj|Newark Ave, Jersey City, NJ 07302": [
+40.72462,
+-74.05094
+],
 "nj|Pier Village, Long Branch, NJ 07740": [
 40.30184,
 -73.97969
@@ -989,6 +1041,10 @@
 40.75048,
 -73.98927
 ],
+"nyc|1527 Jesup Ave, Bronx, NY 10452": [
+40.84382,
+-73.91888
+],
 "nyc|170 Central Park West, New York, NY 10024": [
 40.77898,
 -73.97402
@@ -1029,9 +1085,17 @@
 40.5024,
 -74.25154
 ],
+"nyc|3225 Reservoir Oval E, Bronx, NY 10467": [
+40.87622,
+-73.87883
+],
 "nyc|336 3rd St, Brooklyn, NY 11215": [
 40.67243,
 -73.98267
+],
+"nyc|344 E 14th St, New York, NY 10003": [
+40.73185,
+-73.9839
 ],
 "nyc|39th Ave & 48th St, Sunnyside, NY 11104": [
 40.74914,
@@ -1101,6 +1165,10 @@
 40.60968,
 -73.98576
 ],
+"nyc|Bowne Park, Flushing, NY 11358": [
+40.77164,
+-73.81546
+],
 "nyc|Broadway & W 125th St, New York, NY 10027": [
 40.81569,
 -73.95829
@@ -1124,6 +1192,10 @@
 "nyc|Chelsea, New York, NY 10011": [
 40.74649,
 -74.00153
+],
+"nyc|Fifth Ave & W 52nd St, New York, NY 10019": [
+40.75979,
+-73.97629
 ],
 "nyc|Fifth Ave & W 59th St, New York, NY 10019": [
 40.76428,
@@ -1184,6 +1256,14 @@
 "nyc|W 77th St & Central Park West to Herald Square, New York, NY": [
 40.77948,
 -73.97357
+],
+"nyc|Washington Square N & Fifth Ave, New York, NY 10011": [
+40.71273,
+-74.00602
+],
+"nyc|Washington Square Park, New York, NY 10012": [
+40.73083,
+-73.99671
 ],
 "oc|1 Hope Dr, Tustin, CA 92782": [
 33.71473,
@@ -1385,6 +1465,10 @@
 47.62024,
 -122.19374
 ],
+"sea|114 N Olympic Ave, Arlington, WA 98223": [
+48.19155,
+-122.12659
+],
 "sea|12001 Main St, Bellevue, WA 98005": [
 47.60996,
 -122.175
@@ -1521,6 +1605,10 @@
 37.46295,
 -122.19585
 ],
+"sf|333 Post St, San Francisco, CA 94108": [
+37.78837,
+-122.40732
+],
 "sf|351 9th Ave, San Francisco, CA 94118": [
 37.78185,
 -122.46763
@@ -1569,6 +1657,10 @@
 37.78794,
 -122.40752
 ],
+"sf|Cole St & Parnassus Ave, San Francisco, CA 94117": [
+37.76461,
+-122.44982
+],
 "sf|Colma, CA 94014": [
 37.67669,
 -122.45835
@@ -1584,6 +1676,10 @@
 "sf|Golden Gate Park, San Francisco, CA 94122": [
 37.76818,
 -122.49276
+],
+"sf|Haight St & Ashbury St, San Francisco, CA 94117": [
+37.76992,
+-122.44687
 ],
 "sf|Hayes St & Octavia St, San Francisco, CA 94102": [
 37.78794,
@@ -1628,6 +1724,14 @@
 "tor|1 Austin Terrace, Toronto, ON M5R 1X8": [
 43.6781,
 -79.40942
+],
+"tor|1 Dundas St E, Toronto, ON M5B 2R8": [
+43.66378,
+-79.34485
+],
+"tor|1 The Esplanade, Pickering, ON L1V 6K7": [
+43.83902,
+-79.08177
 ],
 "tor|100 Queen St W, Toronto, ON M5H 2N2": [
 43.6536,
@@ -1711,6 +1815,7 @@
 43.85637,
 -79.33768
 ],
+"tor|Millennium Square, Pickering, ON L1V": null,
 "tor|Toronto, ON": [
 43.65348,
 -79.38393
@@ -1767,6 +1872,10 @@
 "van|5251 Oak St, Vancouver, BC V6M 4H1": [
 49.23931,
 -123.1288
+],
+"van|555 Columbia St, Vancouver, BC V6A 4H5": [
+49.27976,
+-123.10254
 ],
 "van|578 Carrall St, Vancouver, BC V6B 5K2": [
 49.28099,

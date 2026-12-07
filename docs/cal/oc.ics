@@ -8,85 +8,26 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:heritage-hill-candlelight-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T050000Z
-SUMMARY:Heritage Hill 烛光步道(免费)
-LOCATION:Heritage Hill Historical Park\, 25151 Serrano Rd\, Lake Forest\, C
- A 92630
-DESCRIPTION:🕯️ 第 40 届\,12/4–6\,圣诞老人、儿童手工和现
- 场音乐\,免费停车。\n费用:免费\nhttps://enjoyorangecounty.com/h
- eritage-hill-holidays/
-URL:https://enjoyorangecounty.com/heritage-hill-holidays/
-END:VEVENT
-BEGIN:VEVENT
-UID:spectrum-santa-selfies-1205-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T200000Z
-DTEND:20261206T000000Z
-SUMMARY:Irvine Spectrum 周末和圣诞老人自拍(免费)
-LOCATION:Irvine Spectrum Center\, 670 Spectrum Center Dr\, Irvine\, CA 9261
- 8
-DESCRIPTION:🤳 周末免费和圣诞老人自拍\,不用预约。\n费用
- :免费\nhttps://enjoyorangecounty.com/whats-happening/
+UID:christmas-market-oc-1207-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:亨廷顿海滩 Christmas Market OC(免费\,到 1/3)
+LOCATION:Christmas Market OC\, Huntington Beach\, CA 92648
+DESCRIPTION:🎄 免费入场。\n费用:免费\nhttps://enjoyorangecounty.
+ com/whats-happening/
 URL:https://enjoyorangecounty.com/whats-happening/
 END:VEVENT
 BEGIN:VEVENT
-UID:fullerton-winter-market-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T220000Z
-DTEND:20261206T020000Z
-SUMMARY:Fullerton 博物馆冬季市集(免费)
-LOCATION:Fullerton Museum Center\, 301 N Pomona Ave\, Fullerton\, CA 92832
-DESCRIPTION:🎅 摊位、手工和圣诞老人合影。\n费用:免费\nht
- tps://enjoyorangecounty.com/whats-happening/
-URL:https://enjoyorangecounty.com/whats-happening/
-END:VEVENT
-BEGIN:VEVENT
-UID:winter-in-the-grove-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T230000Z
-DTEND:20261206T030000Z
-SUMMARY:Garden Grove Winter in the Grove(免费)
-LOCATION:Village Green Park\, 12732 Main St\, Garden Grove\, CA 92840
-DESCRIPTION:🛍️ 节日活动和本地摊位\,免费入场。\n费用:
- 免费\nhttps://enjoyorangecounty.com/whats-happening/
-URL:https://enjoyorangecounty.com/whats-happening/
-END:VEVENT
-BEGIN:VEVENT
-UID:yorba-linda-holiday-main-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T000000Z
-DTEND:20261206T050000Z
-SUMMARY:Yorba Linda Holiday on Main(免费)
-LOCATION:Yorba Linda Town Center\, Main St\, Yorba Linda\, CA 92886
-DESCRIPTION:🎄 圣诞老人合影、手作市集、小动物园\,6 点点
- 灯。\n费用:免费\nhttps://enjoyorangecounty.com/whats-happening/
-URL:https://enjoyorangecounty.com/whats-happening/
-END:VEVENT
-BEGIN:VEVENT
-UID:orange-christmas-market-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T180000Z
-DTEND:20261207T030000Z
-SUMMARY:Old Towne Orange 圣诞市集 + 点灯(免费)
-LOCATION:Plaza Park\, 1 Plaza Square\, Orange\, CA 92866
-DESCRIPTION:🎄 市集 10–6 点\,5:15 点灯。\n费用:免费\nhttps://
- enjoyorangecounty.com/whats-happening/
-URL:https://enjoyorangecounty.com/whats-happening/
-END:VEVENT
-BEGIN:VEVENT
-UID:bowers-winter-holidays-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Bowers 博物馆国际冬季节日(免费)
-LOCATION:Bowers Museum\, 2002 N Main St\, Santa Ana\, CA 92706
-DESCRIPTION:🌍 一个下午同时过光明节、Las Posadas 和宽扎节
- 。\n费用:免费\nhttps://www.welikela.com/things-to-do-this-weekend-in-
- los-angeles-12-4-2026-to-12-6-2026/
-URL:https://www.welikela.com/things-to-do-this-weekend-in-los-angeles-12-4-
- 2026-to-12-6-2026/
+UID:irvine-park-santas-village-1207-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:尔湾公园 Santa's Village(免费\,到 12/30)
+LOCATION:Irvine Regional Park\, 1 Irvine Park Rd\, Orange\, CA 92869
+DESCRIPTION:🎅 免费\,部分项目另收费。\n费用:免费\nhttps://w
+ ww.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026
+URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
+ 2026
 END:VEVENT
 END:VCALENDAR

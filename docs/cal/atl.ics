@@ -8,120 +8,16 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:chamblee-hoopla-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261204T220000Z
-DTEND:20261205T000000Z
-SUMMARY:Chamblee 节日狂欢
-LOCATION:Chamblee City Hall\, 3518 Broad St\, Chamblee\, GA 30341
-DESCRIPTION:🎄 中国城所在的 Chamblee 市节日活动。\n费用:以
- 官网为准\nhttps://mommypoppins.com/atlanta-kids/event/events/holiday-h
- oopla-in-chamblee
-URL:https://mommypoppins.com/atlanta-kids/event/events/holiday-hoopla-in-ch
- amblee
-END:VEVENT
-BEGIN:VEVENT
-UID:roswell-lighting-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261204T230000Z
-DTEND:20261205T010000Z
-SUMMARY:Roswell 圣诞点灯
-LOCATION:Heart of Roswell Park\, 925 Canton St\, Roswell\, GA 30075
-DESCRIPTION:🎄 小镇点灯。\n费用:以官网为准\nhttps://mommypopp
- ins.com/atlanta-kids/event/events/roswell-christmas-tree-lighting
-URL:https://mommypoppins.com/atlanta-kids/event/events/roswell-christmas-tr
- ee-lighting
-END:VEVENT
-BEGIN:VEVENT
-UID:atl-history-winterfest-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T150000Z
-DTEND:20261205T170000Z
-SUMMARY:亚特兰大历史中心冬季节
-LOCATION:Atlanta History Center\, 130 W Paces Ferry Rd NW\, Atlanta\, GA 30
- 305
-DESCRIPTION:⛄ 冬季节日活动。\n费用:以官网为准\nhttps://momm
- ypoppins.com/atlanta-kids/event/events/winter-fest-at-atlanta-history-cent
- er
-URL:https://mommypoppins.com/atlanta-kids/event/events/winter-fest-at-atlan
- ta-history-center
-END:VEVENT
-BEGIN:VEVENT
-UID:spruill-puzzle-swap-1205-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T153000Z
-DTEND:20261205T173000Z
-SUMMARY:Spruill Oaks 图书馆节日拼图交换
-LOCATION:Fulton County Library – Northeast/Spruill Oaks\, 9560 Spruill Rd
- \, Johns Creek\, GA 30022
-DESCRIPTION:🧩 带一盒拼图来换\,认识拼图同好。\n费用:免
- 费\nhttps://fulcolibrary.bibliocommons.com/events/6aadac0cca248a002916d66
- 5
-URL:https://fulcolibrary.bibliocommons.com/events/6aadac0cca248a002916d665
-END:VEVENT
-BEGIN:VEVENT
-UID:duluth-deck-hall-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T190000Z
-DTEND:20261205T210000Z
-SUMMARY:Duluth 市政绿地节日庆典
-LOCATION:Duluth Town Green\, 3578 W Lawrenceville St\, Duluth\, GA 30096
-DESCRIPTION:🎄 华人和韩裔家庭多的 Duluth 节日活动。\n费用
- :以官网为准\nhttps://mommypoppins.com/atlanta-kids/event/events/deck-
- the-hall-in-duluth
-URL:https://mommypoppins.com/atlanta-kids/event/events/deck-the-hall-in-dul
- uth
-END:VEVENT
-BEGIN:VEVENT
-UID:hip-hop-day-fest-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:亚特兰大嘻哈日音乐节(免费)
-LOCATION:Old Fourth Ward Park\, 680 Dallas St NE\, Atlanta\, GA 30308
-DESCRIPTION:🎤 12/5–6 免费音乐节。\n费用:免费\nhttps://discov
- eratlanta.com/stories/things-to-do/free-things-to-do-in-december-in-atlant
- a/
-URL:https://discoveratlanta.com/stories/things-to-do/free-things-to-do-in-d
- ecember-in-atlanta/
-END:VEVENT
-BEGIN:VEVENT
-UID:sec-fanfare-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:SEC FanFare 球迷嘉年华(免费)
-LOCATION:Georgia World Congress Center\, 285 Andrew Young International Blv
- d NW\, Atlanta\, GA 30313
-DESCRIPTION:🏈 两天免费橄榄球嘉年华。\n费用:免费\nhttps://
- discoveratlanta.com/stories/things-to-do/free-things-to-do-in-december-in-
- atlanta/
-URL:https://discoveratlanta.com/stories/things-to-do/free-things-to-do-in-d
- ecember-in-atlanta/
-END:VEVENT
-BEGIN:VEVENT
-UID:colony-square-shows-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
+UID:colony-square-1207-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:Colony Square 每晚圣诞树灯光秀(免费)
 LOCATION:Colony Square\, 1197 Peachtree St NE\, Atlanta\, GA 30361
-DESCRIPTION:🎄 每晚免费树灯秀\,开始日期一说 12/2 一说 12/5
- \,到 12/25。\n费用:免费\nhttps://discoveratlanta.com/stories/things-
- to-do/free-things-to-do-in-december-in-atlanta/
+DESCRIPTION:🎄 每晚免费\,到 12/25。\n费用:免费\nhttps://discove
+ ratlanta.com/stories/things-to-do/free-things-to-do-in-december-in-atlanta
+ /
 URL:https://discoveratlanta.com/stories/things-to-do/free-things-to-do-in-d
  ecember-in-atlanta/
-END:VEVENT
-BEGIN:VEVENT
-UID:adams-park-letters-santa-1205-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Adams Park 图书馆给圣诞老人写信
-LOCATION:Fulton County Library – Adams Park\, 2231 Campbellton Rd SW\, At
- lanta\, GA 30311
-DESCRIPTION:✉️ 免费写信给圣诞老人。\n费用:免费\nhttps://f
- ulcolibrary.bibliocommons.com/events/6b0f478ec3c08a003368cf20
-URL:https://fulcolibrary.bibliocommons.com/events/6b0f478ec3c08a003368cf20
 END:VEVENT
 END:VCALENDAR

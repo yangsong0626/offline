@@ -8,91 +8,65 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:river-oaks-lights-1204-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:River Oaks 圣诞灯(免费\,到 12/31)
-LOCATION:River Oaks\, River Oaks Blvd\, Houston\, TX 77019
-DESCRIPTION:🏡 免费开车或散步看。\n费用:免费\nhttps://www.ho
- ustononthecheap.com/houston-picks-november-30-december-3-2026/
-URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
+UID:market-street-lights-1207-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T233000Z
+DTEND:20261208T033000Z
+SUMMARY:The Woodlands Market Street 灯光秀(免费)
+LOCATION:Market Street\, 9595 Six Pines Dr\, The Woodlands\, TX 77380
+DESCRIPTION:💡 每半小时一场\,到 12/31。\n费用:免费\nhttps://w
+ ww.houstononthecheap.com/houston-picks-december-7-december-10-2026/
+URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
  2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:heights-holiday-market-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T170000Z
-DTEND:20261206T000000Z
-SUMMARY:Heights 节日市集(免费)
-LOCATION:Heights\, 935 Harvard St\, Houston\, TX 77008
-DESCRIPTION:🛍️ 第 22 届\,免费。\n费用:免费\nhttps://www.houst
- ononthecheap.com/top-events-in-houston-december-4-december-6-2026/
-URL:https://www.houstononthecheap.com/top-events-in-houston-december-4-dece
- mber-6-2026/
+UID:tinsel-trek-1209-2026-12-09@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261210T003000Z
+DTEND:20261210T023000Z
+SUMMARY:Buffalo Bayou 节日灯光导览步行(免费)
+LOCATION:Buffalo Bayou Park\, Buffalo Bayou Park\, Houston\, TX 77007
+DESCRIPTION:✨ 免费导览看节日灯。\n费用:免费\nhttps://www.hou
+ stononthecheap.com/houston-picks-december-7-december-10-2026/
+URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
+ 2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:levy-park-festival-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T170000Z
-DTEND:20261205T190000Z
-SUMMARY:Levy 公园节日庆典
-LOCATION:Levy Park\, 3801 Eastside St\, Houston\, TX 77098
-DESCRIPTION:🎄 公园节日活动。\n费用:以官网为准\nhttps://mom
- mypoppins.com/index%2Ephp/houston-kids/event/events/holiday-festival-at-le
- vy-park
-URL:https://mommypoppins.com/index%2Ephp/houston-kids/event/events/holiday-
- festival-at-levy-park
+UID:mfah-free-thursday-1210-2026-12-10@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261210T170000Z
+DTEND:20261211T030000Z
+SUMMARY:休斯顿美术馆周四免费
+LOCATION:Museum of Fine Arts\, Houston\, 1001 Bissonnet St\, Houston\, TX 7
+ 7005
+DESCRIPTION:🖼️ 每周四常设展免费。\n费用:免费\nhttps://www
+ .houstononthecheap.com/houston-picks-december-7-december-10-2026/
+URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
+ 2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:houston-chanukah-fest-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T210000Z
-DTEND:20261205T230000Z
-SUMMARY:休斯顿光明节庆典(免费)
-LOCATION:Houston City Hall\, 901 Bagby St\, Houston\, TX 77002
-DESCRIPTION:🕎 市政厅光明节\,免费\;时间以官网为准。\n费
- 用:免费\nhttps://www.houstononthecheap.com/top-events-in-houston-decemb
- er-4-december-6-2026/
-URL:https://www.houstononthecheap.com/top-events-in-houston-december-4-dece
- mber-6-2026/
+UID:lyric-artisan-market-1210-2026-12-10@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261210T230000Z
+DTEND:20261211T020000Z
+SUMMARY:Lyric Market 圣诞手作市集(免费)
+LOCATION:Lyric Market\, 411 Smith St\, Houston\, TX 77002
+DESCRIPTION:🛍️ 免费手作市集。\n费用:免费\nhttps://www.houst
+ ononthecheap.com/houston-picks-december-7-december-10-2026/
+URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
+ 2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:deck-the-hall-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T220000Z
-DTEND:20261206T000000Z
-SUMMARY:休斯顿市政厅 Deck the Hall(免费)
-LOCATION:Hermann Square at City Hall\, 901 Bagby St\, Houston\, TX 77002
-DESCRIPTION:🎄 市政厅节日活动\,免费。\n费用:免费\nhttps://w
- ww.houstononthecheap.com/top-events-in-houston-december-4-december-6-2026/
-URL:https://www.houstononthecheap.com/top-events-in-houston-december-4-dece
- mber-6-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:armand-bayou-xmas-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T180000Z
-DTEND:20261206T200000Z
-SUMMARY:Armand Bayou 自然中心河口圣诞
-LOCATION:Armand Bayou Nature Center\, 8500 Bay Area Blvd\, Pasadena\, TX 77
- 507
-DESCRIPTION:🌿 自然中心的圣诞活动。\n费用:以官网为准\nht
- tps://mommypoppins.com/index%2Ephp/houston-kids/event/events/christmas-by-
- the-bayou-at-armand
-URL:https://mommypoppins.com/index%2Ephp/houston-kids/event/events/christma
- s-by-the-bayou-at-armand
-END:VEVENT
-BEGIN:VEVENT
-UID:citycentre-listening-lights-2026-2026-12-06@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261206T210000Z
-DTEND:20261207T000000Z
-SUMMARY:CITYCENTRE 灯下听音乐(免费)
-LOCATION:CITYCENTRE\, 800 Town and Country Blvd\, Houston\, TX 77024
-DESCRIPTION:🎵 免费入场\,吃喝自费。\n费用:免费\nhttps://www.
- houstononthecheap.com/top-events-in-houston-december-4-december-6-2026/
-URL:https://www.houstononthecheap.com/top-events-in-houston-december-4-dece
- mber-6-2026/
+UID:hermann-park-holidays-2026-2026-12-12@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Hermann 公园节日活动
+LOCATION:Hermann Park\, 1700 Hermann Dr\, Houston\, TX 77004
+DESCRIPTION:🎠 公园节日活动\;小火车和旋转木马另收费。\n
+ 费用:以官网为准\nhttps://mommypoppins.com/houston-kids/event/events
+ /holidays-in-hermann-park
+URL:https://mommypoppins.com/houston-kids/event/events/holidays-in-hermann-
+ park
 END:VEVENT
 END:VCALENDAR

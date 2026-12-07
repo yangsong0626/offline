@@ -8,86 +8,66 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cupertino-bilingual-storytime-1204-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T030000Z
-DTEND:20261205T050000Z
-SUMMARY:Cupertino 图书馆中英双语亲子故事会
-LOCATION:Cupertino Library\, 10800 Torre Ave\, Cupertino\, CA 95014
-DESCRIPTION:📖 晚上的中英双语亲子故事会\,免费。\n费用:
- 免费\nhttps://sccl.bibliocommons.com/events/6ad110129dbc2b002c8ed271
-URL:https://sccl.bibliocommons.com/events/6ad110129dbc2b002c8ed271
-END:VEVENT
-BEGIN:VEVENT
-UID:atherton-mandarin-storytime-1205-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T183000Z
-DTEND:20261205T203000Z
-SUMMARY:Atherton 图书馆中英双语故事会(留下来玩)
-LOCATION:Atherton Library\, 2 Dinkelspiel Station Ln\, Atherton\, CA 94027
-DESCRIPTION:📖 故事会后留下来一起玩\,免费。\n费用:免费\n
- https://smcl.bibliocommons.com/events/6afd56be4653e9002c38f19d
-URL:https://smcl.bibliocommons.com/events/6afd56be4653e9002c38f19d
-END:VEVENT
-BEGIN:VEVENT
-UID:salesforce-winterfest-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:Salesforce 空中公园 Winterfest(免费)
-LOCATION:Salesforce Park\, 425 Mission St\, San Francisco\, CA 94105
-DESCRIPTION:🎁 12/4–6\,周六儿童日有礼物包装站\,周日做花
- 环\,免费。\n费用:免费\nhttps://sf.funcheap.com/sfs-2026-winterfest
- -salesforce-park-dec-46/
-URL:https://sf.funcheap.com/sfs-2026-winterfest-salesforce-park-dec-46/
-END:VEVENT
-BEGIN:VEVENT
-UID:hayes-valley-stroll-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T040000Z
-SUMMARY:Hayes Valley 节日漫步(免费)
-LOCATION:Hayes Valley\, Hayes St & Octavia St\, San Francisco\, CA 94102
-DESCRIPTION:🛍️ 逛街和节日气氛。\n费用:免费\nhttps://sf.fun
- cheap.com/category/event/event-types/kids-families/
-URL:https://sf.funcheap.com/category/event/event-types/kids-families/
-END:VEVENT
-BEGIN:VEVENT
-UID:lets-glow-sf-2026-2026-12-04@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-SUMMARY:Let's Glow SF 高楼投影灯光节(免费)
+UID:lets-glow-1207-2026-12-07@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261208T013000Z
+DTEND:20261208T060000Z
+SUMMARY:Let's Glow SF 高楼投影(免费\,到 12/13)
 LOCATION:Financial District\, Market St & Montgomery St\, San Francisco\, C
  A 94104
-DESCRIPTION:🌃 10 个晚上的大楼投影\,12/4–13\,免费。\n费用:
- 免费\nhttps://sf.funcheap.com/event-series/downtowns-glow-sf-tall-buildi
- ng-light-festival/
-URL:https://sf.funcheap.com/event-series/downtowns-glow-sf-tall-building-li
- ght-festival/
+DESCRIPTION:🌃 每晚 5:30–10 点\,免费\;部分场次要 RSVP。\n费
+ 用:免费\nhttps://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-pro
+ jection-arts-festival-dec-4-13-11/
+URL:https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-a
+ rts-festival-dec-4-13-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:family-winter-party-1205-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART:20261205T210000Z
-DTEND:20261205T230000Z
-SUMMARY:0–3 岁亲子冬日派对(免费)
-LOCATION:Rafiki Coalition\, San Francisco\, CA 94110
-DESCRIPTION:🧸 给 0–3 岁宝宝家庭的游戏、玩具和家长放松
- 时间。\n费用:免费\nhttps://sf.funcheap.com/family-winter-wonderland
- -party/
-URL:https://sf.funcheap.com/family-winter-wonderland-party/
+UID:union-square-menorah-2026-2026-12-08@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261209T010000Z
+DTEND:20261209T030000Z
+SUMMARY:联合广场光明节点灯(免费)
+LOCATION:Union Square\, 333 Post St\, San Francisco\, CA 94108
+DESCRIPTION:🕎 免费点灯。\n费用:免费\nhttps://projectsf.com/san-
+ francisco-events-december-2026/
+URL:https://projectsf.com/san-francisco-events-december-2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:sunset-mercantile-2026-2026-12-05@noboringweekends
-DTSTAMP:20261204T000000Z
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-SUMMARY:Sunset 节日手作市集(免费)
-LOCATION:Sunset District\, Irving St & 22nd Ave\, San Francisco\, CA 94122
-DESCRIPTION:🧶 100 多位手作人、餐车和现场音乐\,12/5–6。\n
- 费用:免费\nhttps://sf.funcheap.com/category/event/event-types/kids-fam
- ilies/
-URL:https://sf.funcheap.com/category/event/event-types/kids-families/
+UID:sf-botanical-free-1208-2026-12-08@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:旧金山植物园每月第二个周二免费
+LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, CA
+  94122
+DESCRIPTION:🌿 每月第二个周二免费。\n费用:免费\nhttps://pro
+ jectsf.com/san-francisco-events-december-2026/
+URL:https://projectsf.com/san-francisco-events-december-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:cole-valley-nights-2026-2026-12-10@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261211T000000Z
+DTEND:20261211T050000Z
+SUMMARY:Cole Valley 节日夜街市
+LOCATION:Cole & Parnassus\, Cole St & Parnassus Ave\, San Francisco\, CA 94
+ 117
+DESCRIPTION:🌟 社区节日夜街市。\n费用:免费\nhttps://projectsf
+ .com/san-francisco-events-december-2026/
+URL:https://projectsf.com/san-francisco-events-december-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:haight-block-party-2026-2026-12-10@noboringweekends
+DTSTAMP:20261207T000000Z
+DTSTART:20261211T010000Z
+DTEND:20261211T050000Z
+SUMMARY:Haight 街节日街区派对(免费)
+LOCATION:Haight & Ashbury\, Haight St & Ashbury St\, San Francisco\, CA 941
+ 17
+DESCRIPTION:🎉 30 多家本地店铺的节日街区派对。\n费用:免
+ 费\nhttps://sf.funcheap.com/free-haight-holiday-block-party-30-local-busi
+ nesses-2026/
+URL:https://sf.funcheap.com/free-haight-holiday-block-party-30-local-busine
+ sses-2026/
 END:VEVENT
 END:VCALENDAR
