@@ -8,8 +8,21 @@ X-WR-TIMEZONE:America/Toronto
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:milliken-multicultural-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T150000Z
+DTEND:20261212T170000Z
+SUMMARY:万锦图书馆 Milliken Mills 冬日多元文化节(中文)
+LOCATION:Markham Public Library – Milliken Mills\, 7600 Kennedy Rd\, Unio
+ nville\, ON L3R 9S5
+DESCRIPTION:🏮 十二月冬日专题:点亮异国灯火\,中文活动。\
+ n费用:免费\nhttps://markham.bibliocommons.com/events/6a515b82f213992f0
+ 0c35de4
+URL:https://markham.bibliocommons.com/events/6a515b82f213992f00c35de4
+END:VEVENT
+BEGIN:VEVENT
 UID:ccctimf-gala-1213-2026-12-13@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261213T183000Z
 DTEND:20261213T203000Z
 SUMMARY:第 17 届 CCCTIMF 音乐节闭幕音乐会
@@ -22,37 +35,50 @@ URL:https://cccgt.org/events/the-17th-ccctimf-gala-concert-and-awards-cerem
  ony/
 END:VEVENT
 BEGIN:VEVENT
-UID:harbourfrost-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:HarbourFrost 湖滨冬季节(大部分免费)
-LOCATION:Harbourfront Centre\, 235 Queens Quay W\, Toronto\, ON M5J 2G8
-DESCRIPTION:🔥 免费小火车、火焰表演和 33 英尺圣诞树\,到 
- 12/20。\n费用:免费\nhttps://www.todocanada.ca/20-free-things-toronto-
- december/
-URL:https://www.todocanada.ca/20-free-things-toronto-december/
+UID:markham-mandarin-storytime-1213-2026-12-13@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T203000Z
+DTEND:20261213T223000Z
+SUMMARY:万锦图书馆 Thornhill 分馆中文故事会
+LOCATION:Markham Public Library – Thornhill Community Centre\, 7755 Bayvi
+ ew Ave\, Thornhill\, ON L3T 4P1
+DESCRIPTION:📖 免费中文故事会。\n费用:免费\nhttps://markham.b
+ ibliocommons.com/events/6a5bbb60a41369ab2c66ee77
+URL:https://markham.bibliocommons.com/events/6a5bbb60a41369ab2c66ee77
 END:VEVENT
 BEGIN:VEVENT
-UID:pickering-wonderland-2026-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Pickering 冬季仙境(免费)
-LOCATION:Millennium Square\, 1 The Esplanade\, Pickering\, ON L1V 6K7
-DESCRIPTION:⛄ 免费\,到 12/12。\n费用:免费\nhttps://www.todocanada
- .ca/20-free-things-toronto-december/
-URL:https://www.todocanada.ca/20-free-things-toronto-december/
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-fair-square-2026-2026-12-10@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-SUMMARY:Sankofa 广场节日集市(免费)
+UID:holiday-fair-square-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Sankofa 广场节日集市(免费\,到 12/20)
 LOCATION:Sankofa Square\, 1 Dundas St E\, Toronto\, ON M5B 2R8
-DESCRIPTION:🎡 12/10–20\,免费。\n费用:免费\nhttps://www.todocana
- da.ca/20-free-things-toronto-december/
-URL:https://www.todocanada.ca/20-free-things-toronto-december/
+DESCRIPTION:🎡 免费。\n费用:免费\nhttps://www.todocanada.ca/things
+ -to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:cavalcade-skate-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Nathan Phillips 广场灯光 + 公共溜冰(免费)
+LOCATION:Nathan Phillips Square\, 100 Queen St W\, Toronto\, ON M5H 2N2
+DESCRIPTION:⛸️ 30 万盏灯和公共溜冰场\,免费。\n费用:免费
+ \nhttps://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:unionville-olde-tyme-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Unionville 老街老式圣诞(免费)
+LOCATION:Historic Main Street Unionville\, Main St Unionville\, Markham\, O
+ N L3R 2G6
+DESCRIPTION:🎄 华人家庭多的万锦 Unionville 老街\,12 月三个
+ 周末\,免费。\n费用:免费\nhttps://www.todocanada.ca/things-to-do-i
+ n-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
 END:VEVENT
 END:VCALENDAR

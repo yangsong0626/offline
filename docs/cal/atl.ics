@@ -8,10 +8,10 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:colony-square-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+UID:colony-square-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 SUMMARY:Colony Square 每晚圣诞树灯光秀(免费)
 LOCATION:Colony Square\, 1197 Peachtree St NE\, Atlanta\, GA 30361
 DESCRIPTION:🎄 每晚免费\,到 12/25。\n费用:免费\nhttps://discove
@@ -19,5 +19,103 @@ DESCRIPTION:🎄 每晚免费\,到 12/25。\n费用:免费\nhttps://discove
  /
 URL:https://discoveratlanta.com/stories/things-to-do/free-things-to-do-in-d
  ecember-in-atlanta/
+END:VEVENT
+BEGIN:VEVENT
+UID:alpharetta-comic-workshop-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Alpharetta 图书馆漫画书工作坊
+LOCATION:Fulton County Library – Alpharetta\, 10 Park Plaza\, Alpharetta\
+ , GA 30009
+DESCRIPTION:📚 免费做漫画书。\n费用:免费\nhttps://fulcolibrary
+ .bibliocommons.com/events/6afcc18d04009d0033892ece
+URL:https://fulcolibrary.bibliocommons.com/events/6afcc18d04009d0033892ece
+END:VEVENT
+BEGIN:VEVENT
+UID:cleveland-stem-club-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Cleveland Avenue 图书馆 STEM 俱乐部
+LOCATION:Fulton County Library – Cleveland Avenue\, 47 Cleveland Ave SW\,
+  Atlanta\, GA 30315
+DESCRIPTION:🔬 免费 STEM 活动。\n费用:免费\nhttps://fulcolibrary
+ .bibliocommons.com/events/6a97025636204e08fbb8c72d
+URL:https://fulcolibrary.bibliocommons.com/events/6a97025636204e08fbb8c72d
+END:VEVENT
+BEGIN:VEVENT
+UID:ocee-ornament-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Ocee 图书馆做节日挂饰
+LOCATION:Fulton County Library – Ocee\, 5090 Abbotts Bridge Rd\, Johns Cr
+ eek\, GA 30005
+DESCRIPTION:🎄 免费手工。\n费用:免费\nhttps://fulcolibrary.bibli
+ ocommons.com/events/6b00cbdce6adc81f2ab38022
+URL:https://fulcolibrary.bibliocommons.com/events/6b00cbdce6adc81f2ab38022
+END:VEVENT
+BEGIN:VEVENT
+UID:college-park-kwanzaa-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T193000Z
+DTEND:20261212T213000Z
+SUMMARY:College Park 图书馆宽扎节庆祝
+LOCATION:Fulton County Library – College Park\, 3647 Main St\, College Pa
+ rk\, GA 30337
+DESCRIPTION:🕯️ 免费宽扎节活动。\n费用:免费\nhttps://fulcol
+ ibrary.bibliocommons.com/events/6b1060e7213f6602f1f5f314
+URL:https://fulcolibrary.bibliocommons.com/events/6b1060e7213f6602f1f5f314
+END:VEVENT
+BEGIN:VEVENT
+UID:alpharetta-parade-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T223000Z
+DTEND:20261213T003000Z
+SUMMARY:Alpharetta 冬季游行
+LOCATION:Alpharetta Community Center\, 175 Roswell St\, Alpharetta\, GA 300
+ 09
+DESCRIPTION:🎺 冬季游行。\n费用:以官网为准\nhttps://mommypopp
+ ins.com/atlanta-kids/event/events/alpharetta-winter-parade
+URL:https://mommypoppins.com/atlanta-kids/event/events/alpharetta-winter-pa
+ rade
+END:VEVENT
+BEGIN:VEVENT
+UID:vahi-winterfest-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Virginia-Highland 冬季节
+LOCATION:Virginia-Highland\, Virginia Ave NE & N Highland Ave NE\, Atlanta\
+ , GA 30306
+DESCRIPTION:⛄ 社区冬季节。\n费用:以官网为准\nhttps://mommypo
+ ppins.com/atlanta-kids/event/events/virginia-highland-winterfest
+URL:https://mommypoppins.com/atlanta-kids/event/events/virginia-highland-wi
+ nterfest
+END:VEVENT
+BEGIN:VEVENT
+UID:high-street-sparkle-1213-2026-12-13@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T230000Z
+DTEND:20261214T010000Z
+SUMMARY:High Street Sparkle on the Green
+LOCATION:High Street\, 101 High St\, Dunwoody\, GA 30346
+DESCRIPTION:✨ 节日灯光活动。\n费用:以官网为准\nhttps://momm
+ ypoppins.com/atlanta-kids/event/events/sparkle-on-the-green-at-high-street
+URL:https://mommypoppins.com/atlanta-kids/event/events/sparkle-on-the-green
+ -at-high-street
+END:VEVENT
+BEGIN:VEVENT
+UID:kennesaw-drone-show-1213-2026-12-13@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T230000Z
+DTEND:20261214T010000Z
+SUMMARY:Kennesaw Glimmer & Glee 无人机表演
+LOCATION:Depot Park\, 2828 Cherokee St NW\, Kennesaw\, GA 30144
+DESCRIPTION:🚁 节日无人机表演。\n费用:以官网为准\nhttps://
+ mommypoppins.com/atlanta-kids/event/events/glimmer-glee-drone-show
+URL:https://mommypoppins.com/atlanta-kids/event/events/glimmer-glee-drone-s
+ how
 END:VEVENT
 END:VCALENDAR

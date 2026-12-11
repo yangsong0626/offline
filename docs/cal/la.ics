@@ -8,28 +8,91 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:sparkle-dtla-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261208T010000Z
-DTEND:20261208T050000Z
-SUMMARY:Sparkle DTLA 灯光秀(免费\,到 12/31)
-LOCATION:The Bloc\, 700 S Flower St\, Los Angeles\, CA 90017
-DESCRIPTION:✨ 每个整点一场\,免费。\n费用:免费\nhttps://www.f
- unwithkidsinla.com/post/free-christmas-events-los-angeles-2026
+UID:grove-trolley-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T190000Z
+DTEND:20261212T040000Z
+SUMMARY:The Grove 免费坐叮当小电车
+LOCATION:The Grove\, 189 The Grove Dr\, Los Angeles\, CA 90036
+DESCRIPTION:🚋 12 月每天免费坐。\n费用:免费\nhttps://www.funwi
+ thkidsinla.com/post/free-christmas-events-los-angeles-2026
 URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
 END:VEVENT
 BEGIN:VEVENT
+UID:sparkle-dtla-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T050000Z
+SUMMARY:Sparkle DTLA 灯光秀(免费\,到 12/31)
+LOCATION:The Bloc\, 700 S Flower St\, Los Angeles\, CA 90017
+DESCRIPTION:✨ 每个整点一场。\n费用:免费\nhttps://www.funwithki
+ dsinla.com/post/free-christmas-events-los-angeles-2026
+URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
+ 2026
+END:VEVENT
+BEGIN:VEVENT
+UID:conejo-familyfest-2026-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T210000Z
+SUMMARY:Conejo FamilyFEST 冬季版(免费)
+LOCATION:Conejo\, Thousand Oaks\, CA 91360
+DESCRIPTION:🎈 免费亲子节。\n费用:免费\nhttps://www.funwithkids
+ inla.com/post/things-to-do-with-kids-in-los-angeles-in-december
+URL:https://www.funwithkidsinla.com/post/things-to-do-with-kids-in-los-ange
+ les-in-december
+END:VEVENT
+BEGIN:VEVENT
 UID:mdr-boat-parade-2026-2026-12-12@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261213T020000Z
 DTEND:20261213T040000Z
 SUMMARY:Marina del Rey 圣诞灯船游行(免费)
 LOCATION:Marina del Rey\, Burton Chace Park\, Marina del Rey\, CA 90292
-DESCRIPTION:⛵ 挂满灯的船在码头巡游\,免费观看\;时间以官
- 网为准。\n费用:免费\nhttps://www.funwithkidsinla.com/post/holiday-
- boat-parades-around-los-angeles
+DESCRIPTION:⛵ 挂满灯的船在码头巡游\,免费观看\;Burton Chace 
+ 公园 4–8 点有活动。\n费用:免费\nhttps://www.funwithkidsinla.c
+ om/post/holiday-boat-parades-around-los-angeles
 URL:https://www.funwithkidsinla.com/post/holiday-boat-parades-around-los-an
  geles
+END:VEVENT
+BEGIN:VEVENT
+UID:redondo-pier-holiday-2026-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Redondo 码头节日庆典
+LOCATION:Redondo Beach Pier\, Redondo Beach Pier\, Redondo Beach\, CA 90277
+DESCRIPTION:🎄 码头节日活动。\n费用:以官网为准\nhttps://www
+ .funwithkidsinla.com/post/things-to-do-with-kids-in-los-angeles-in-decembe
+ r
+URL:https://www.funwithkidsinla.com/post/things-to-do-with-kids-in-los-ange
+ les-in-december
+END:VEVENT
+BEGIN:VEVENT
+UID:whittier-parade-2026-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Uptown Whittier 圣诞游行
+LOCATION:Uptown Whittier\, Greenleaf Ave\, Whittier\, CA 90601
+DESCRIPTION:🎺 小城圣诞游行。\n费用:以官网为准\nhttps://www
+ .funwithkidsinla.com/post/things-to-do-with-kids-in-los-angeles-in-decembe
+ r
+URL:https://www.funwithkidsinla.com/post/things-to-do-with-kids-in-los-ange
+ les-in-december
+END:VEVENT
+BEGIN:VEVENT
+UID:manhattan-beach-fireworks-2026-2026-12-13@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:曼哈顿海滩节日烟花(免费)
+LOCATION:Manhattan Beach Pier\, Manhattan Beach Pier\, Manhattan Beach\, CA
+  90266
+DESCRIPTION:🎆 海边节日烟花\,免费。\n费用:免费\nhttps://www.
+ funwithkidsinla.com/post/things-to-do-with-kids-in-los-angeles-in-december
+URL:https://www.funwithkidsinla.com/post/things-to-do-with-kids-in-los-ange
+ les-in-december
 END:VEVENT
 END:VCALENDAR

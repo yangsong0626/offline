@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ccm-winter-solstice-1219-2026-12-19@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261219T170000Z
 DTEND:20261219T230000Z
 SUMMARY:华人博物馆冬至家庭日(做汤圆)
@@ -21,26 +21,72 @@ URL:https://www.chinesecanadianmuseum.ca/program/winter-solstice-at-the-mus
  eum/
 END:VEVENT
 BEGIN:VEVENT
-UID:fleurs-joyeux-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Fleurs de Villes JOYEUX 花艺展(免费\,到 12/13)
-LOCATION:Downtown Vancouver\, 800 Robson St\, Vancouver\, BC V6Z 3B7
-DESCRIPTION:💐 免费自助参观。\n费用:免费\nhttps://miss604.com/
- 2026/12/fleurs-de-villes-joyeux/
-URL:https://miss604.com/2026/12/fleurs-de-villes-joyeux/
-END:VEVENT
-BEGIN:VEVENT
-UID:robson-rink-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+UID:robson-rink-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 SUMMARY:Robson 广场溜冰场(自带冰鞋免费)
 LOCATION:Robson Square\, 800 Robson St\, Vancouver\, BC V6Z 3B7
-DESCRIPTION:⛸️ 开到 2/28。\n费用:免费\nhttps://miss604.com/2026/
- 11/free-holiday-events-in-vancouver-the-valley-2026/
-URL:https://miss604.com/2026/11/free-holiday-events-in-vancouver-the-valley
- -2026/
+DESCRIPTION:⛸️ 开到 2/28。\n费用:免费\nhttps://www.todocanada.ca
+ /things-vancouver-weekend/
+URL:https://www.todocanada.ca/things-vancouver-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:fleurs-joyeux-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Fleurs de Villes JOYEUX 花艺展(免费\,到 12/13)
+LOCATION:Downtown Vancouver\, 800 Robson St\, Vancouver\, BC V6Z 3B7
+DESCRIPTION:💐 最后三天。\n费用:免费\nhttps://www.todocanada.ca/
+ things-vancouver-weekend/
+URL:https://www.todocanada.ca/things-vancouver-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:lafarge-lights-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Lafarge 湖灯光(免费)
+LOCATION:Lafarge Lake\, 1299 Pinetree Way\, Coquitlam\, BC V3B 7S4
+DESCRIPTION:✨ 免费户外灯光。\n费用:免费\nhttps://604now.com/th
+ ings-to-do-in-metro-vancouver-this-weekend-nov-27-29/
+URL:https://604now.com/things-to-do-in-metro-vancouver-this-weekend-nov-27-
+ 29/
+END:VEVENT
+BEGIN:VEVENT
+UID:deep-winter-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Yaletown「深冬」投影灯光秀(免费\,到 1/20)
+LOCATION:Yaletown\, Yaletown\, Vancouver\, BC V6B
+DESCRIPTION:🌌 八个地点的免费投影灯光。\n费用:免费\nhttps
+ ://604now.com/things-to-do-in-metro-vancouver-this-weekend-nov-27-29/
+URL:https://604now.com/things-to-do-in-metro-vancouver-this-weekend-nov-27-
+ 29/
+END:VEVENT
+BEGIN:VEVENT
+UID:williams-park-lights-2026-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:兰里 Williams 公园节日灯光(免费开车看)
+LOCATION:Williams Park\, Langley City\, BC
+DESCRIPTION:🚗 12/12–27 免费开车看灯。\n费用:免费\nhttps://w
+ ww.todocanada.ca/things-vancouver-weekend/
+URL:https://www.todocanada.ca/things-vancouver-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:nwfm-holiday-market-2026-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:新西敏市政厅节日市集(免费)
+LOCATION:New Westminster City Hall\, 511 Royal Ave\, New Westminster\, BC V
+ 3L 1H9
+DESCRIPTION:🛍️ 12/12–13\,免费。\n费用:免费\nhttps://www.todoc
+ anada.ca/things-vancouver-weekend/
+URL:https://www.todocanada.ca/things-vancouver-weekend/
 END:VEVENT
 END:VCALENDAR

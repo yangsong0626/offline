@@ -372,14 +372,6 @@
     ]
    },
    {
-    "name": "Chinese Culture Center of SF",
-    "domain": "c-c-c.org",
-    "type": "chinese",
-    "urls": [
-     "https://www.c-c-c.org/"
-    ]
-   },
-   {
     "name": "Chinese Historical Society of America",
     "domain": "chsa.org",
     "type": "chinese",

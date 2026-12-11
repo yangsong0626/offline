@@ -8,10 +8,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:market-street-lights-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261207T233000Z
-DTEND:20261208T033000Z
+UID:lyric-jingle-mingle-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T170000Z
+DTEND:20261212T030000Z
+SUMMARY:Lyric Market Jingle & Mingle 圣诞快闪(免费)
+LOCATION:Lyric Market\, 411 Smith St\, Houston\, TX 77002
+DESCRIPTION:🎄 免费\,到 12/31。\n费用:免费\nhttps://www.houstonon
+ thecheap.com/houston-picks-december-7-december-10-2026/
+URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
+ 2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:market-street-lights-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T233000Z
+DTEND:20261212T033000Z
 SUMMARY:The Woodlands Market Street 灯光秀(免费)
 LOCATION:Market Street\, 9595 Six Pines Dr\, The Woodlands\, TX 77380
 DESCRIPTION:💡 每半小时一场\,到 12/31。\n费用:免费\nhttps://w
@@ -20,45 +32,33 @@ URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
  2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:tinsel-trek-1209-2026-12-09@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261210T003000Z
-DTEND:20261210T023000Z
-SUMMARY:Buffalo Bayou 节日灯光导览步行(免费)
-LOCATION:Buffalo Bayou Park\, Buffalo Bayou Park\, Houston\, TX 77007
-DESCRIPTION:✨ 免费导览看节日灯。\n费用:免费\nhttps://www.hou
- stononthecheap.com/houston-picks-december-7-december-10-2026/
-URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
- 2026/
+UID:tomball-german-market-2026-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Tomball 德国圣诞市集
+LOCATION:Old Town Tomball\, 201 S Elm St\, Tomball\, TX 77375
+DESCRIPTION:🇩🇪 老城德式圣诞市集。\n费用:以官网为准\nh
+ ttps://mommypoppins.com/houston-kids/event/events/tomball-german-christmas
+ -market-and-festi
+URL:https://mommypoppins.com/houston-kids/event/events/tomball-german-chris
+ tmas-market-and-festi
 END:VEVENT
 BEGIN:VEVENT
-UID:mfah-free-thursday-1210-2026-12-10@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261210T170000Z
-DTEND:20261211T030000Z
-SUMMARY:休斯顿美术馆周四免费
-LOCATION:Museum of Fine Arts\, Houston\, 1001 Bissonnet St\, Houston\, TX 7
- 7005
-DESCRIPTION:🖼️ 每周四常设展免费。\n费用:免费\nhttps://www
- .houstononthecheap.com/houston-picks-december-7-december-10-2026/
-URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
- 2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:lyric-artisan-market-1210-2026-12-10@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261210T230000Z
-DTEND:20261211T020000Z
-SUMMARY:Lyric Market 圣诞手作市集(免费)
-LOCATION:Lyric Market\, 411 Smith St\, Houston\, TX 77002
-DESCRIPTION:🛍️ 免费手作市集。\n费用:免费\nhttps://www.houst
- ononthecheap.com/houston-picks-december-7-december-10-2026/
-URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
+UID:river-oaks-lights-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:River Oaks 圣诞灯(免费)
+LOCATION:River Oaks\, River Oaks Blvd\, Houston\, TX 77019
+DESCRIPTION:🏡 免费开车或散步看。\n费用:免费\nhttps://www.ho
+ ustononthecheap.com/houston-picks-november-30-december-3-2026/
+URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
  2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:hermann-park-holidays-2026-2026-12-12@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
 SUMMARY:Hermann 公园节日活动
@@ -68,5 +68,69 @@ DESCRIPTION:🎠 公园节日活动\;小火车和旋转木马另收费。\n
  /holidays-in-hermann-park
 URL:https://mommypoppins.com/houston-kids/event/events/holidays-in-hermann-
  park
+END:VEVENT
+BEGIN:VEVENT
+UID:gingerbread-buildoff-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T180000Z
+SUMMARY:Levy 公园第 17 届姜饼屋大赛
+LOCATION:Levy Park\, 3801 Eastside St\, Houston\, TX 77098
+DESCRIPTION:🍪 姜饼屋比赛。\n费用:以官网为准\nhttps://mommyp
+ oppins.com/houston-kids/event/events/the-17th-annual-gingerbread-build-off
+ -at-
+URL:https://mommypoppins.com/houston-kids/event/events/the-17th-annual-ging
+ erbread-build-off-at-
+END:VEVENT
+BEGIN:VEVENT
+UID:wakefield-wonderland-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T180000Z
+DTEND:20261212T200000Z
+SUMMARY:Wakefield 冬季仙境(免费亲子活动)
+LOCATION:Wakefield Crowbar\, 954 Wakefield Dr\, Houston\, TX 77018
+DESCRIPTION:🎄 免费节日亲子活动。\n费用:免费\nhttps://mommyp
+ oppins.com/houston-kids/event/events/wakefield-wonderland-free-holiday-fam
+ ily-
+URL:https://mommypoppins.com/houston-kids/event/events/wakefield-wonderland
+ -free-holiday-family-
+END:VEVENT
+BEGIN:VEVENT
+UID:lights-in-heights-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:Lights in the Heights 社区灯光夜
+LOCATION:Woodland Heights\, Bayland Ave\, Houston\, TX 77009
+DESCRIPTION:🏡 整个社区挂满灯的夜晚。\n费用:以官网为准\
+ nhttps://mommypoppins.com/houston-kids/event/events/lights-in-the-heights
+URL:https://mommypoppins.com/houston-kids/event/events/lights-in-the-height
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:boat-lane-parade-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T000000Z
+DTEND:20261213T020000Z
+SUMMARY:League City 圣诞灯船游行
+LOCATION:South Shore Harbour Marina\, 2551 South Shore Blvd\, League City\,
+  TX 77573
+DESCRIPTION:⛵ 海港灯船游行。\n费用:以官网为准\nhttps://momm
+ ypoppins.com/houston-kids/event/events/christmas-boat-lane-parade
+URL:https://mommypoppins.com/houston-kids/event/events/christmas-boat-lane-
+ parade
+END:VEVENT
+BEGIN:VEVENT
+UID:mfah-free-thursday-1217-2026-12-17@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261217T170000Z
+DTEND:20261218T030000Z
+SUMMARY:休斯顿美术馆周四免费
+LOCATION:Museum of Fine Arts\, Houston\, 1001 Bissonnet St\, Houston\, TX 7
+ 7005
+DESCRIPTION:🖼️ 每周四常设展免费。\n费用:免费\nhttps://www
+ .houstononthecheap.com/houston-picks-december-7-december-10-2026/
+URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
+ 2026/
 END:VEVENT
 END:VCALENDAR

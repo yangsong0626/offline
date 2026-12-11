@@ -8,10 +8,24 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:christmas-market-oc-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+UID:dana-point-boat-parade-2026-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Dana Point 海港灯船游行(免费)
+LOCATION:Dana Point Harbor\, 34624 Golden Lantern St\, Dana Point\, CA 9262
+ 9
+DESCRIPTION:⛵ 12/11–13 灯船游行\,免费观看。\n费用:免费\nht
+ tps://www.funwithkidsinla.com/post/things-to-do-with-kids-in-los-angeles-i
+ n-december
+URL:https://www.funwithkidsinla.com/post/things-to-do-with-kids-in-los-ange
+ les-in-december
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-market-oc-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 SUMMARY:亨廷顿海滩 Christmas Market OC(免费\,到 1/3)
 LOCATION:Christmas Market OC\, Huntington Beach\, CA 92648
 DESCRIPTION:🎄 免费入场。\n费用:免费\nhttps://enjoyorangecounty.
@@ -19,15 +33,40 @@ DESCRIPTION:🎄 免费入场。\n费用:免费\nhttps://enjoyorangecounty.
 URL:https://enjoyorangecounty.com/whats-happening/
 END:VEVENT
 BEGIN:VEVENT
-UID:irvine-park-santas-village-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+UID:irvine-park-santas-village-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
 SUMMARY:尔湾公园 Santa's Village(免费\,到 12/30)
 LOCATION:Irvine Regional Park\, 1 Irvine Park Rd\, Orange\, CA 92869
 DESCRIPTION:🎅 免费\,部分项目另收费。\n费用:免费\nhttps://w
  ww.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026
 URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
+END:VEVENT
+BEGIN:VEVENT
+UID:spectrum-santa-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T200000Z
+DTEND:20261213T000000Z
+SUMMARY:Irvine Spectrum 周末和圣诞老人自拍(免费)
+LOCATION:Irvine Spectrum Center\, 670 Spectrum Center Dr\, Irvine\, CA 9261
+ 8
+DESCRIPTION:🤳 周末免费。\n费用:免费\nhttps://enjoyorangecounty.
+ com/whats-happening/
+URL:https://enjoyorangecounty.com/whats-happening/
+END:VEVENT
+BEGIN:VEVENT
+UID:huntington-harbour-parade-2026-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Huntington Harbour 灯船游行(免费)
+LOCATION:Huntington Harbour\, Huntington Harbour\, Huntington Beach\, CA 92
+ 649
+DESCRIPTION:⛵ 12/12–13\,免费观看。\n费用:免费\nhttps://www.fun
+ withkidsinla.com/post/things-to-do-with-kids-in-los-angeles-in-december
+URL:https://www.funwithkidsinla.com/post/things-to-do-with-kids-in-los-ange
+ les-in-december
 END:VEVENT
 END:VCALENDAR

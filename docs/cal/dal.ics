@@ -8,36 +8,59 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:deerfield-lights-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Plano Deerfield 社区圣诞灯(免费开车看)
-LOCATION:Deerfield subdivision\, Deerfield\, Plano\, TX 75093
-DESCRIPTION:🏡 免费开车看\,到 12/30。\n费用:免费\nhttps://dfwc
- hild.com/things-to-do-with-kids-in-dfw-this-december/
-URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
-END:VEVENT
-BEGIN:VEVENT
-UID:vitruvian-lights-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Addison Vitruvian 灯光(免费)
-LOCATION:Vitruvian Park\, 3966 Vitruvian Way\, Addison\, TX 75001
-DESCRIPTION:✨ 每晚免费看。\n费用:免费\nhttps://dfwchild.com/thi
- ngs-to-do-with-kids-in-dfw-this-december/
-URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
-END:VEVENT
-BEGIN:VEVENT
 UID:interlochen-lights-2026-2026-12-11@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:阿灵顿 Interlochen 社区圣诞灯(免费)
 LOCATION:Interlochen neighborhood\, Interlochen\, Arlington\, TX 76012
 DESCRIPTION:🏡 12/11–25 免费看社区灯。\n费用:免费\nhttps://d
  fwchild.com/things-to-do-with-kids-in-dfw-this-december/
+URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
+END:VEVENT
+BEGIN:VEVENT
+UID:vitruvian-lights-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Addison Vitruvian 灯光(免费)
+LOCATION:Vitruvian Park\, 3966 Vitruvian Way\, Addison\, TX 75001
+DESCRIPTION:✨ 每晚免费。\n费用:免费\nhttps://dfwchild.com/things
+ -to-do-with-kids-in-dfw-this-december/
+URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
+END:VEVENT
+BEGIN:VEVENT
+UID:deerfield-lights-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Plano Deerfield 社区圣诞灯(免费)
+LOCATION:Deerfield subdivision\, Deerfield\, Plano\, TX 75093
+DESCRIPTION:🏡 免费开车看\,到 12/30。\n费用:免费\nhttps://dfwc
+ hild.com/things-to-do-with-kids-in-dfw-this-december/
+URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
+END:VEVENT
+BEGIN:VEVENT
+UID:christmas-at-ranch-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T200000Z
+SUMMARY:Highland Village 牧场圣诞(滑雪橇玩雪\,免费)
+LOCATION:Doubletree Ranch Park\, 310 Highland Village Rd\, Highland Village
+ \, TX 75077
+DESCRIPTION:🛷 滑雪橇、玩雪\,免费。\n费用:免费\nhttps://dfwc
+ hild.com/things-to-do-with-kids-in-dfw-this-december/
+URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
+END:VEVENT
+BEGIN:VEVENT
+UID:arlington-lights-parade-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:阿灵顿节日灯光游行(免费)
+LOCATION:Downtown Arlington\, Abram St\, Arlington\, TX 76010
+DESCRIPTION:✨ 免费灯光游行。\n费用:免费\nhttps://dfwchild.com/
+ things-to-do-with-kids-in-dfw-this-december/
 URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
 END:VEVENT
 END:VCALENDAR

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:millburn-winter-villages-2026-2026-12-11@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261211T220000Z
 DTEND:20261212T000000Z
 SUMMARY:Millburn–Short Hills 冬季村庄
@@ -21,8 +21,22 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/explore-millburn-
  short-hills-winter-villa
 END:VEVENT
 BEGIN:VEVENT
+UID:turtle-back-lights-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T220000Z
+DTEND:20261212T020000Z
+SUMMARY:Turtle Back 动物园节日灯光(免费入园看灯)
+LOCATION:Turtle Back Zoo\, 560 Northfield Ave\, West Orange\, NJ 07052
+DESCRIPTION:🦒 50 多个冬季和动物灯光造型\,每晚 5–9 点到 
+ 12/31\;本周来源列为免费入园\,以官网为准。\n费用:免费\n
+ https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13-20
+ 26/
+URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13
+ -2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:lighting-up-nature-2026-2026-12-11@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261211T230000Z
 DTEND:20261212T010000Z
 SUMMARY:Jakes Branch 公园开车看灯
@@ -35,8 +49,21 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/lighting-up-natur
  e-drive-thru
 END:VEVENT
 BEGIN:VEVENT
+UID:wildwood-holiday-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T140000Z
+DTEND:20261212T160000Z
+SUMMARY:Wildwood 家庭节日 + 点灯
+LOCATION:Wildwoods Convention Center\, 4501 Boardwalk\, Wildwood\, NJ 08260
+DESCRIPTION:🎄 海边会展中心的节日活动和点灯。\n费用:以
+ 官网为准\nhttps://mommypoppins.com/new-jersey-kids/event/events/wildwo
+ od-family-holiday-celebration-tree-
+URL:https://mommypoppins.com/new-jersey-kids/event/events/wildwood-family-h
+ oliday-celebration-tree-
+END:VEVENT
+BEGIN:VEVENT
 UID:speedwell-christmas-2026-2026-12-12@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261212T150000Z
 DTEND:20261212T170000Z
 SUMMARY:Historic Speedwell 老式圣诞
@@ -48,8 +75,20 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/jolly-old-christm
  as-at-historic-speedwell
 END:VEVENT
 BEGIN:VEVENT
+UID:montgomery-kids-craft-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T153000Z
+DTEND:20261212T173000Z
+SUMMARY:Montgomery 图书馆儿童手工
+LOCATION:Somerset County Library – Montgomery\, 100 Community Dr\, Skillm
+ an\, NJ 08558
+DESCRIPTION:🎨 免费手工。\n费用:免费\nhttps://sclsnj.libnet.info
+ /event/17778779
+URL:https://sclsnj.libnet.info/event/17778779
+END:VEVENT
+BEGIN:VEVENT
 UID:jc-handmade-market-2026-2026-12-12@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261212T160000Z
 DTEND:20261212T180000Z
 SUMMARY:泽西城手作市集
@@ -62,32 +101,58 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/jersey-city-handm
 END:VEVENT
 BEGIN:VEVENT
 UID:terhune-holiday-workshop-2026-2026-12-12@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261212T160000Z
-DTEND:20261212T180000Z
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
 SUMMARY:Terhune 果园儿童节日手工坊
 LOCATION:Terhune Orchards\, 330 Cold Soil Rd\, Princeton\, NJ 08540
-DESCRIPTION:🍎 果园里的儿童节日手工。\n费用:以官网为准\
- nhttps://mommypoppins.com/new-jersey-kids/event/events/holiday-childrens-w
- orkshop-at-terhune-orc
+DESCRIPTION:🍎 免费儿童节日工作坊:讲故事、做手工\,有暖
+ 气的谷仓里喝热可可。\n费用:免费\nhttps://mommypoppins.com/ne
+ w-jersey-kids/event/events/holiday-childrens-workshop-at-terhune-orc
 URL:https://mommypoppins.com/new-jersey-kids/event/events/holiday-childrens
  -workshop-at-terhune-orc
 END:VEVENT
 BEGIN:VEVENT
 UID:south-orange-lighting-2026-2026-12-12@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261212T190000Z
-DTEND:20261212T210000Z
+DTEND:20261212T230000Z
 SUMMARY:South Orange 圣诞点灯
 LOCATION:Downtown South Orange\, 101 S Orange Ave\, South Orange\, NJ 07079
-DESCRIPTION:🎄 小镇点灯。\n费用:以官网为准\nhttps://mommypopp
- ins.com/new-jersey-kids/event/events/south-orange-tree-lighting
+DESCRIPTION:🎄 Hometown Holiday 小镇节日和点灯\,下午 2–6 点\,
+ 有免费专业圣诞老人合影。\n费用:免费\nhttps://mommypoppins.
+ com/new-jersey-kids/event/events/south-orange-tree-lighting
 URL:https://mommypoppins.com/new-jersey-kids/event/events/south-orange-tree
  -lighting
 END:VEVENT
 BEGIN:VEVENT
+UID:milltown-grinch-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T220000Z
+DTEND:20261213T010000Z
+SUMMARY:Milltown 见格林奇(免费)
+LOCATION:Milltown\, Milltown\, NJ 08850
+DESCRIPTION:💚 免费和格林奇见面。\n费用:免费\nhttps://www.nj
+ family.com/things-to-do-this-weekend-in-nj-december-11-13-2026/
+URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13
+ -2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:sensory-santa-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Piscataway 感统友好圣诞老人(免费拍照)
+LOCATION:Piscataway\, Piscataway\, NJ 08854
+DESCRIPTION:🤫 给自闭症孩子的安静版见圣诞老人\,免费拍
+ 照\;可能要预约。\n费用:免费\nhttps://www.njfamily.com/things-to
+ -do-this-weekend-in-nj-december-11-13-2026/
+URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13
+ -2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:allaire-christmas-2026-2026-12-13@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261213T160000Z
 DTEND:20261213T180000Z
 SUMMARY:Allaire 历史村圣诞
@@ -98,5 +163,18 @@ DESCRIPTION:🕯️ 19 世纪村庄里的圣诞。\n费用:以官网为准\
  e-0
 URL:https://mommypoppins.com/new-jersey-kids/event/events/christmas-at-alla
  ire-0
+END:VEVENT
+BEGIN:VEVENT
+UID:wicoff-santa-grinch-1213-2026-12-13@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T190000Z
+DTEND:20261213T210000Z
+SUMMARY:Plainsboro Wicoff 故居见圣诞老人和格林奇(免费)
+LOCATION:Wicoff House Museum\, 641 Plainsboro Rd\, Plainsboro\, NJ 08536
+DESCRIPTION:🎅 见圣诞老人和格林奇、做手工、玩游戏、装
+ 饰饼干\,免费。\n费用:免费\nhttps://www.njfamily.com/things-to-do
+ -this-weekend-in-nj-december-11-13-2026/
+URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13
+ -2026/
 END:VEVENT
 END:VCALENDAR

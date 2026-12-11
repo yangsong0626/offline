@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:wingluke-cid-santa-2026-2026-12-12@noboringweekends
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART:20261212T200000Z
 DTEND:20261212T230000Z
 SUMMARY:Wing Luke 博物馆:国际区圣诞老人
@@ -20,39 +20,78 @@ DESCRIPTION:🎅 国际区的圣诞老人合影、节日手工和专业肖
 URL:https://www.wingluke.org/eventscalendar/cidsanta2026
 END:VEVENT
 BEGIN:VEVENT
-UID:snowflake-lane-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261208T030000Z
-DTEND:20261208T050000Z
-SUMMARY:Bellevue Snowflake Lane(每晚 7 点\,免费)
-LOCATION:Bellevue Collection\, 575 Bellevue Square\, Bellevue\, WA 98004
-DESCRIPTION:❄️ 每晚 7 点\,到 12/24。\n费用:免费\nhttps://www.p
- arentmap.com/things-to-do/seattle-eastside-holiday-magic-on-a-budget/
+UID:bellevue-chinese-book-group-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+SUMMARY:Bellevue 图书馆中文读书会
+LOCATION:KCLS Bellevue Library\, 1111 110th Ave NE\, Bellevue\, WA 98004
+DESCRIPTION:📚 中文读书会\,认识爱读书的同好。\n费用:免
+ 费\nhttps://kcls.bibliocommons.com/events/6a1dc6448ea300e2631a2ab2
+URL:https://kcls.bibliocommons.com/events/6a1dc6448ea300e2631a2ab2
+END:VEVENT
+BEGIN:VEVENT
+UID:bellevue-nativity-2026-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T210000Z
+DTEND:20261212T050000Z
+SUMMARY:Bellevue 圣诞马槽节(免费)
+LOCATION:Bellevue LDS church\, 15205 SE 28th St\, Bellevue\, WA 98007
+DESCRIPTION:🌟 寻宝游戏、换装和拍照背景\,每天 1–9 点到 
+ 12/13。\n费用:免费\nhttps://www.parentmap.com/calendar/bellevue-festi
+ val-of-the-nativity-a-christmas-tradition-for-the-whole-family/2026-12-11/
+URL:https://www.parentmap.com/calendar/bellevue-festival-of-the-nativity-a-
+ christmas-tradition-for-the-whole-family/2026-12-11/
+END:VEVENT
+BEGIN:VEVENT
+UID:winterfest-movie-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T023000Z
+DTEND:20261212T043000Z
+SUMMARY:西雅图中心 Winterfest 周五电影夜(免费)
+LOCATION:Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
+DESCRIPTION:🎬 免费节日电影。\n费用:免费\nhttps://www.parentma
+ p.com/things-to-do/seattle-eastside-holiday-magic-on-a-budget/
 URL:https://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-o
  n-a-budget/
 END:VEVENT
 BEGIN:VEVENT
-UID:arlington-carousel-2026-2026-12-08@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-SUMMARY:Arlington 节日旋转木马和摩天轮(免费)
-LOCATION:Legion Park\, 114 N Olympic Ave\, Arlington\, WA 98223
-DESCRIPTION:🎠 免费坐\,每天开到 12/13。\n费用:免费\nhttps://w
- ww.parentmap.com/things-to-do/seattle-eastside-holiday-magic-on-a-budget/
+UID:nordstrom-santa-parade-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Nordstrom 圣诞老人游行(免费)
+LOCATION:Nordstrom Downtown Seattle\, 500 Pine St\, Seattle\, WA 98101
+DESCRIPTION:🎅 周六日 11 点、2 点、5 点。\n费用:免费\nhttps:
+ //www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-on-a-budge
+ t/
 URL:https://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-o
  n-a-budget/
 END:VEVENT
 BEGIN:VEVENT
-UID:pike-night-market-1210-2026-12-10@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261211T010000Z
-DTEND:20261211T050000Z
-SUMMARY:派克市场节日夜市(免费和圣诞老人拍照)
-LOCATION:Pike Place Market\, 85 Pike St\, Seattle\, WA 98101
-DESCRIPTION:🎅 夜市里免费和圣诞老人拍照。\n费用:免费\nht
- tps://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-on-a-b
- udget/
+UID:occidental-skating-2026-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T200000Z
+DTEND:20261213T020000Z
+SUMMARY:Occidental 广场狄更斯风户外溜冰(免费)
+LOCATION:Occidental Square\, Occidental Square\, Seattle\, WA 98104
+DESCRIPTION:⛸️ 12/12–20 每天中午到 6 点\,免费。\n费用:免
+ 费\nhttps://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic
+ -on-a-budget/
+URL:https://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-o
+ n-a-budget/
+END:VEVENT
+BEGIN:VEVENT
+UID:newcastle-dreidel-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T233000Z
+DTEND:20261213T010000Z
+SUMMARY:Newcastle 图书馆做糖果陀螺
+LOCATION:KCLS Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA 9805
+ 6
+DESCRIPTION:🍬 用棉花糖、饼干棒和巧克力做光明节陀螺。\
+ n费用:免费\nhttps://www.parentmap.com/things-to-do/seattle-eastside-ho
+ liday-magic-on-a-budget/
 URL:https://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-o
  n-a-budget/
 END:VEVENT

@@ -8,21 +8,76 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ellipse-holidays-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:白宫椭圆草坪节日(免费\,到 12/31)
-LOCATION:President's Park\, President's Park\, Washington\, DC 20500
-DESCRIPTION:🚂 国家圣诞树和 50 州小火车。\n费用:免费\nhttp
- s://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-4-6-3/
-URL:https://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-
- 4-6-3/
+UID:college-park-trains-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T150000Z
+DTEND:20261211T210000Z
+SUMMARY:College Park 航空博物馆节日火车与飞机(免费)
+LOCATION:College Park Aviation Museum\, 1985 Corporal Frank Scott Dr\, Coll
+ ege Park\, MD 20740
+DESCRIPTION:🚂 模型火车和手工\,免费\,不用报名。\n费用:免
+ 费\nhttps://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-decembe
+ r-11-13-3/
+URL:https://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-
+ 11-13-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:usbg-greenings-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T150000Z
+DTEND:20261211T220000Z
+SUMMARY:美国植物园 Season's Greenings(免费\,到 1/3)
+LOCATION:United States Botanic Garden\, 100 Maryland Ave SW\, Washington\, 
+ DC 20001
+DESCRIPTION:🚂 植物园里的模型小火车。\n费用:免费\nhttps://
+ www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-11-13-3/
+URL:https://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-
+ 11-13-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:woodley-makers-market-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T160000Z
+DTEND:20261212T210000Z
+SUMMARY:Woodley Park 节日手作市集(免费)
+LOCATION:Woodley Park\, Connecticut Ave NW & Woodley Rd NW\, Washington\, D
+ C 20008
+DESCRIPTION:🛍️ 红线地铁旁的亲子市集。\n费用:免费\nhttps
+ ://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-11-13-3/
+URL:https://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-
+ 11-13-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:nga-clarinet-christmas-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T173000Z
+DTEND:20261212T183000Z
+SUMMARY:国家美术馆单簧管圣诞音乐会(免费)
+LOCATION:National Gallery of Art – East Building\, 4th St & Constitution 
+ Ave NW\, Washington\, DC 20565
+DESCRIPTION:🎶 东馆中庭免费音乐会。\n费用:免费\nhttps://www
+ .kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-11-13-3/
+URL:https://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-
+ 11-13-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-lights-bike-ride-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T220000Z
+DTEND:20261213T000000Z
+SUMMARY:Capitol Hill 节日灯光骑行(免费)
+LOCATION:Capitol Hill\, Eastern Market\, 225 7th St SE\, Washington\, DC 20
+ 003
+DESCRIPTION:🚲 夜骑看节日灯\,终点有免费热可可。\n费用:
+ 免费\nhttps://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-dece
+ mber-11-13-3/
+URL:https://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-
+ 11-13-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:canal-park-lighting-1212-2026-12-12@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261212T220000Z
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T230000Z
 DTEND:20261213T020000Z
 SUMMARY:Canal 公园点灯(改期到 12/12)
 LOCATION:Canal Park\, 200 M St SE\, Washington\, DC 20003
@@ -31,5 +86,17 @@ DESCRIPTION:⛸️ 原定 12/6\,改到 12/12\;音乐、点心\,前 100 位
  he-weekend-round-up-december-4-6-3/
 URL:https://www.kidfriendlydc.com/2026/12/03/the-weekend-round-up-december-
  4-6-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:edgewood-holiday-market-1213-2026-12-13@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T170000Z
+DTEND:20261213T220000Z
+SUMMARY:Edgewood 社区农场节日市集(免费)
+LOCATION:Edgewood Community Farm\, Edgewood\, Washington\, DC 20017
+DESCRIPTION:🎨 手作、热可可和画圣诞球。\n费用:免费\nhttps
+ ://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-11-13-3/
+URL:https://www.kidfriendlydc.com/2026/12/10/the-weekend-round-up-december-
+ 11-13-3/
 END:VEVENT
 END:VCALENDAR
