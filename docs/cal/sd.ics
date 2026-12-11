@@ -8,28 +8,83 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:family-tree-farm-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261207T180000Z
-DTEND:20261208T050000Z
-SUMMARY:El Cajon 家庭圣诞树农场(免费入场)
-LOCATION:Family Christmas Tree Farm\, 300 Pepper Dr\, El Cajon\, CA 92021
-DESCRIPTION:🌲 干草车、小动物园\;买树另付。\n费用:免费\n
- https://www.sandiegofamily.com/things-to-do/events-calendar/category/285-f
- ree
-URL:https://www.sandiegofamily.com/things-to-do/events-calendar/category/28
- 5-free
+UID:poway-christmas-park-2026-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T233000Z
+DTEND:20261212T043000Z
+SUMMARY:Poway 老公园圣诞(坐小火车\,免费)
+LOCATION:Old Poway Park\, 14134 Midland Rd\, Poway\, CA 92064
+DESCRIPTION:🚂 圣诞老人坐火车来\,晚上坐 Poway Midland 小火
+ 车\,12/11 晚 6 点点灯。\n费用:免费\nhttps://timesofsandiego.com/
+ san-diego-events/2026/12/10/san-diego-weekend-guide-dec-11-13-flock-santas
+ /
+URL:https://timesofsandiego.com/san-diego-events/2026/12/10/san-diego-weeke
+ nd-guide-dec-11-13-flock-santas/
 END:VEVENT
 BEGIN:VEVENT
-UID:del-lights-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART:20261208T010000Z
-DTEND:20261208T050000Z
-SUMMARY:科罗纳多酒店灯光秀(免费\,到 1/3)
-LOCATION:Hotel del Coronado\, 1500 Orange Ave\, Coronado\, CA 92118
-DESCRIPTION:✨ 每 30 分钟一场\,免费。\n费用:免费\nhttps://www.
- sandiegofamily.com/things-to-do/events-calendar/category/285-free
-URL:https://www.sandiegofamily.com/things-to-do/events-calendar/category/28
- 5-free
+UID:merry-bright-fest-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T010000Z
+DTEND:20261212T030000Z
+SUMMARY:San Carlos Merry & Bright 节日夜(免费)
+LOCATION:San Carlos Recreation Center\, 6445 Lake Badin Ave\, San Diego\, C
+ A 92119
+DESCRIPTION:🎄 节日手工和神秘嘉宾。\n费用:免费\nhttps://tim
+ esofsandiego.com/san-diego-events/2026/12/10/san-diego-weekend-guide-dec-1
+ 1-13-flock-santas/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/10/san-diego-weeke
+ nd-guide-dec-11-13-flock-santas/
+END:VEVENT
+BEGIN:VEVENT
+UID:pb-holiday-parade-2026-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T210000Z
+DTEND:20261212T230000Z
+SUMMARY:Pacific Beach 节日游行(免费)
+LOCATION:Pacific Beach\, Garnet Ave\, San Diego\, CA 92109
+DESCRIPTION:🎅 圣诞老人跑之后的游行。\n费用:免费\nhttps://
+ timesofsandiego.com/san-diego-events/2026/12/10/san-diego-weekend-guide-de
+ c-11-13-flock-santas/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/10/san-diego-weeke
+ nd-guide-dec-11-13-flock-santas/
+END:VEVENT
+BEGIN:VEVENT
+UID:escondido-holiday-fest-2026-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T010000Z
+DTEND:20261213T030000Z
+SUMMARY:Escondido 节日庆典(免费)
+LOCATION:Grape Day Park\, 321 N Broadway\, Escondido\, CA 92025
+DESCRIPTION:🎁 周日有圣诞老人和送玩具。\n费用:免费\nhttps
+ ://timesofsandiego.com/san-diego-events/2026/12/10/san-diego-weekend-guide
+ -dec-11-13-flock-santas/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/10/san-diego-weeke
+ nd-guide-dec-11-13-flock-santas/
+END:VEVENT
+BEGIN:VEVENT
+UID:la-jolla-parade-1213-2026-12-13@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T203000Z
+DTEND:20261213T223000Z
+SUMMARY:拉霍亚圣诞游行(改期到 12/13\,免费)
+LOCATION:La Jolla\, 615 Prospect St\, La Jolla\, CA 92037
+DESCRIPTION:🎄 第 70 届\,因上周下雨改到 12/13\,12:30 开始。\n
+ 费用:免费\nhttps://timesofsandiego.com/san-diego-events/2026/12/10/san
+ -diego-weekend-guide-dec-11-13-flock-santas/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/10/san-diego-weeke
+ nd-guide-dec-11-13-flock-santas/
+END:VEVENT
+BEGIN:VEVENT
+UID:market-creek-carnival-1213-2026-12-13@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T210000Z
+DTEND:20261214T000000Z
+SUMMARY:Market Creek 冬季嘉年华(真雪\,免费)
+LOCATION:Market Creek Plaza\, 310 Euclid Ave\, San Diego\, CA 92114
+DESCRIPTION:❄️ 资源集市、丑毛衣比赛、20 英尺圣诞树和
+ 真雪。\n费用:免费\nhttps://timesofsandiego.com/san-diego-events/202
+ 6/12/10/san-diego-weekend-guide-dec-11-13-flock-santas/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/10/san-diego-weeke
+ nd-guide-dec-11-13-flock-santas/
 END:VEVENT
 END:VCALENDAR

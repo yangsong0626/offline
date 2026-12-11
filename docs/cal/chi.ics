@@ -8,15 +8,104 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:zoolights-free-1207-2026-12-07@noboringweekends
-DTSTAMP:20261207T000000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+UID:christkindlmarket-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Daley 广场圣诞市集(免费入场\,到 12/24)
+LOCATION:Daley Plaza\, 50 W Washington St\, Chicago\, IL 60602
+DESCRIPTION:🇩🇪 免费入场的德式圣诞市集。\n费用:免费\nh
+ ttps://www.choosechicago.com/blog/free-cheap/10-free-things-to-do-in-chica
+ go/
+URL:https://www.choosechicago.com/blog/free-cheap/10-free-things-to-do-in-c
+ hicago/
+END:VEVENT
+BEGIN:VEVENT
+UID:gallagher-winterland-1211-2026-12-11@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Wrigleyville Winterland(免费入场)
+LOCATION:Gallagher Way\, 3637 N Clark St\, Chicago\, IL 60613
+DESCRIPTION:⛸️ 免费入场\,部分项目另收费。\n费用:免费\nh
+ ttps://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this-wee
+ kend-tree-lightings-winter-wonderlands-and-more/
+URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
+ -weekend-tree-lightings-winter-wonderlands-and-more/
+END:VEVENT
+BEGIN:VEVENT
+UID:brands-park-cocoa-santa-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T170000Z
+DTEND:20261212T190000Z
+SUMMARY:Brands 公园和圣诞老人喝热可可
+LOCATION:Brands Park\, 3285 N Elston Ave\, Chicago\, IL 60618
+DESCRIPTION:☕ 公园活动。\n费用:以官网为准\nhttps://mommypoppi
+ ns.com/chicago-kids/event/events/cocoa-with-santa-at-adams-park
+URL:https://mommypoppins.com/chicago-kids/event/events/cocoa-with-santa-at-
+ adams-park
+END:VEVENT
+BEGIN:VEVENT
+UID:merlo-printmaking-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:芝加哥图书馆 Merlo 分馆:跟 Izzy Toy 学凸版画
+LOCATION:Chicago Public Library – Merlo\, 644 W Belmont Ave\, Chicago\, I
+ L 60657
+DESCRIPTION:🖨️ 免费版画工作坊。\n费用:免费\nhttps://chipub
+ lib.bibliocommons.com/events/6ad78711a85a2c003380c72e
+URL:https://chipublib.bibliocommons.com/events/6ad78711a85a2c003380c72e
+END:VEVENT
+BEGIN:VEVENT
+UID:north-park-solstice-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261212T230000Z
+DTEND:20261213T010000Z
+SUMMARY:North Park Village 自然中心冬至节
+LOCATION:North Park Village Nature Center\, 5801 N Pulaski Rd\, Chicago\, I
+ L 60646
+DESCRIPTION:🔥 自然中心的冬至夜。\n费用:以官网为准\nhttps
+ ://mommypoppins.com/chicago-kids/event/events/winter-solstice-festival-at-
+ north-park-vi
+URL:https://mommypoppins.com/chicago-kids/event/events/winter-solstice-fest
+ ival-at-north-park-vi
+END:VEVENT
+BEGIN:VEVENT
+UID:navy-pier-fireworks-1212-2026-12-12@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:海军码头冬季烟花(免费\,周六)
+LOCATION:Navy Pier\, 600 E Grand Ave\, Chicago\, IL 60611
+DESCRIPTION:🎆 每周六免费烟花。\n费用:免费\nhttps://blockclub
+ chicago.org/2026/12/03/26-things-to-do-in-chicago-this-weekend-tree-lighti
+ ngs-winter-wonderlands-and-more/
+URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
+ -weekend-tree-lightings-winter-wonderlands-and-more/
+END:VEVENT
+BEGIN:VEVENT
+UID:st-lucia-swedish-1213-2026-12-13@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART:20261213T180000Z
+DTEND:20261213T200000Z
+SUMMARY:瑞典美国博物馆圣露西亚节
+LOCATION:Swedish American Museum\, 5211 N Clark St\, Chicago\, IL 60640
+DESCRIPTION:🕯️ 头戴烛光的圣露西亚游行。\n费用:以官网
+ 为准\nhttps://mommypoppins.com/chicago-kids/event/events/st-lucia-celebr
+ ation
+URL:https://mommypoppins.com/chicago-kids/event/events/st-lucia-celebration
+END:VEVENT
+BEGIN:VEVENT
+UID:zoolights-free-1214-2026-12-14@noboringweekends
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
 SUMMARY:林肯公园 ZooLights 周一免费
 LOCATION:Lincoln Park Zoo\, 2001 N Clark St\, Chicago\, IL 60614
-DESCRIPTION:💡 12/7、12/14 周一免费\,需提前预约。\n费用:免
- 费\nhttps://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-th
- is-weekend-tree-lightings-winter-wonderlands-and-more/
+DESCRIPTION:💡 12/14 周一免费\,需预约。\n费用:免费\nhttps://b
+ lockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this-weekend-tre
+ e-lightings-winter-wonderlands-and-more/
 URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
  -weekend-tree-lightings-winter-wonderlands-and-more/
 END:VEVENT
