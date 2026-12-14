@@ -8,77 +8,36 @@ X-WR-TIMEZONE:America/Toronto
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:milliken-multicultural-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
-SUMMARY:万锦图书馆 Milliken Mills 冬日多元文化节(中文)
-LOCATION:Markham Public Library – Milliken Mills\, 7600 Kennedy Rd\, Unio
- nville\, ON L3R 9S5
-DESCRIPTION:🏮 十二月冬日专题:点亮异国灯火\,中文活动。\
- n费用:免费\nhttps://markham.bibliocommons.com/events/6a515b82f213992f0
- 0c35de4
-URL:https://markham.bibliocommons.com/events/6a515b82f213992f00c35de4
-END:VEVENT
-BEGIN:VEVENT
-UID:ccctimf-gala-1213-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T183000Z
-DTEND:20261213T203000Z
-SUMMARY:第 17 届 CCCTIMF 音乐节闭幕音乐会
-LOCATION:P. C. Ho Theatre\, CCCGT\, 5183 Sheppard Ave E\, Scarborough\, ON 
- M1B 5Z5
-DESCRIPTION:🎻 多伦多华人文化中心音乐节的颁奖音乐会。\
- n费用:以官网为准\nhttps://cccgt.org/events/the-17th-ccctimf-gala-co
- ncert-and-awards-ceremony/
-URL:https://cccgt.org/events/the-17th-ccctimf-gala-concert-and-awards-cerem
- ony/
-END:VEVENT
-BEGIN:VEVENT
-UID:markham-mandarin-storytime-1213-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T203000Z
-DTEND:20261213T223000Z
-SUMMARY:万锦图书馆 Thornhill 分馆中文故事会
-LOCATION:Markham Public Library – Thornhill Community Centre\, 7755 Bayvi
- ew Ave\, Thornhill\, ON L3T 4P1
-DESCRIPTION:📖 免费中文故事会。\n费用:免费\nhttps://markham.b
- ibliocommons.com/events/6a5bbb60a41369ab2c66ee77
-URL:https://markham.bibliocommons.com/events/6a5bbb60a41369ab2c66ee77
-END:VEVENT
-BEGIN:VEVENT
-UID:holiday-fair-square-1211-2026-12-11@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
+UID:holiday-fair-square-1214-2026-12-14@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
 SUMMARY:Sankofa 广场节日集市(免费\,到 12/20)
 LOCATION:Sankofa Square\, 1 Dundas St E\, Toronto\, ON M5B 2R8
-DESCRIPTION:🎡 免费。\n费用:免费\nhttps://www.todocanada.ca/things
- -to-do-in-toronto-kids-this-weekend/
-URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+DESCRIPTION:🎡 免费。\n费用:免费\nhttps://www.todocanada.ca/20-fre
+ e-things-toronto-december/
+URL:https://www.todocanada.ca/20-free-things-toronto-december/
 END:VEVENT
 BEGIN:VEVENT
-UID:cavalcade-skate-1211-2026-12-11@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Nathan Phillips 广场灯光 + 公共溜冰(免费)
-LOCATION:Nathan Phillips Square\, 100 Queen St W\, Toronto\, ON M5H 2N2
-DESCRIPTION:⛸️ 30 万盏灯和公共溜冰场\,免费。\n费用:免费
- \nhttps://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
-URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+UID:rom-free-tuesday-1215-2026-12-15@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261215T213000Z
+DTEND:20261216T013000Z
+SUMMARY:皇家安大略博物馆第三个周二晚免费
+LOCATION:Royal Ontario Museum\, 100 Queens Park\, Toronto\, ON M5S 2C6
+DESCRIPTION:🦕 每月第三个周二晚上免费。\n费用:免费\nhttps
+ ://www.todocanada.ca/20-free-things-toronto-december/
+URL:https://www.todocanada.ca/20-free-things-toronto-december/
 END:VEVENT
 BEGIN:VEVENT
-UID:unionville-olde-tyme-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Unionville 老街老式圣诞(免费)
-LOCATION:Historic Main Street Unionville\, Main St Unionville\, Markham\, O
- N L3R 2G6
-DESCRIPTION:🎄 华人家庭多的万锦 Unionville 老街\,12 月三个
- 周末\,免费。\n费用:免费\nhttps://www.todocanada.ca/things-to-do-i
- n-toronto-kids-this-weekend/
-URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+UID:show-gallery-holiday-1215-2026-12-15@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Show Gallery 节日展(免费)
+LOCATION:Show Gallery\, 978 Queen St W\, Toronto\, ON M6J 1H1
+DESCRIPTION:🎨 12/15–1/3\,免费。\n费用:免费\nhttps://www.todocan
+ ada.ca/20-free-things-toronto-december/
+URL:https://www.todocanada.ca/20-free-things-toronto-december/
 END:VEVENT
 END:VCALENDAR

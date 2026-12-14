@@ -8,21 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:moca-yuletide-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T200000Z
-DTEND:20261212T210000Z
-SUMMARY:MOCA:全美亚裔艺术家计划圣诞音乐会
-LOCATION:Museum of Chinese in America\, 215 Centre St\, New York\, NY 10013
-DESCRIPTION:🎄 亚裔艺术家的圣诞歌声。\n费用:免费\nhttps://
- www.mocanyc.org/event/yuletide-celebration-with-national-asian-artists-pro
- ject/
-URL:https://www.mocanyc.org/event/yuletide-celebration-with-national-asian-
- artists-project/
-END:VEVENT
-BEGIN:VEVENT
 UID:ci-mandarin-meetup-1218-2026-12-18@noboringweekends
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261218T230000Z
 DTEND:20261219T010000Z
 SUMMARY:华美协进社:书法、音乐和中文聚会(12 月)
@@ -34,7 +21,7 @@ URL:https://chinainstitute.org/upcoming-events/
 END:VEVENT
 BEGIN:VEVENT
 UID:ci-ancient-ensemble-2026-12-19@noboringweekends
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
 SUMMARY:华美协进社:古乐雅集音乐会
@@ -45,160 +32,111 @@ DESCRIPTION:🎶 中国古典雅乐演出\,圣诞前的一场中式音乐
 URL:https://chinainstitute.org/upcoming-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:el-barrio-film-fest-2026-2026-12-11@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261211T170000Z
-DTEND:20261211T190000Z
-SUMMARY:El Barrio 儿童电影节(免费)
-LOCATION:Teatro SEA\, 107 Suffolk St\, New York\, NY 10002
-DESCRIPTION:🎬 免费儿童电影放映\,12/11–12。\n费用:免费\nht
- tps://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-with-kids/
-URL:https://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-with-kid
- s/
+UID:bowne-tiny-tots-1215-2026-12-15@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261215T153000Z
+DTEND:20261215T163000Z
+SUMMARY:法拉盛 Bowne 公园幼儿游戏时间(免费)
+LOCATION:Bowne Park\, Bowne Park\, Flushing\, NY 11358
+DESCRIPTION:🧸 18 个月到 3 岁\,12/15 和 12/17\,免费。\n费用:免
+ 费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
-UID:williamsbridge-wonderland-1211-2026-12-11@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261211T213000Z
-DTEND:20261212T003000Z
-SUMMARY:Williamsbridge Oval 冬季仙境(免费)
-LOCATION:Williamsbridge Oval Recreation Center\, 3225 Reservoir Oval E\, Br
- onx\, NY 10467
-DESCRIPTION:⛄ 社区亲子冬季活动\,免费。\n费用:免费\nhttps:/
- /www.nycgovparks.org/events/holidays
-URL:https://www.nycgovparks.org/events/holidays
+UID:wave-hill-solstice-1217-2026-12-17@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261217T210000Z
+DTEND:20261217T233000Z
+SUMMARY:Wave Hill 冬至许愿(做灯笼\,免费)
+LOCATION:Wave Hill\, W 249th St & Independence Ave\, Bronx\, NY 10471
+DESCRIPTION:🏮 做灯笼、冬至剪贴本\,写下新季节的愿望。\n
+ 费用:免费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
-UID:ballet-hispanico-winter-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
-SUMMARY:Ballet Hispánico 学前儿童冬日舞蹈体验课(免费)
-LOCATION:Ballet Hispánico School\, 167 W 89th St\, New York\, NY 10024
-DESCRIPTION:🩰 学龄前儿童免费体验课和冬季小点心。\n费
- 用:免费\nhttps://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend
- -with-kids/
-URL:https://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-with-kid
- s/
+UID:broadway-under-stars-1217-2026-12-17@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Columbus Circle 百老汇星空音乐会(免费)
+LOCATION:The Shops at Columbus Circle\, 10 Columbus Cir\, New York\, NY 100
+ 19
+DESCRIPTION:🎭 免费百老汇演出\,适合 5 岁以上。\n费用:免
+ 费\nhttps://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free
+ -holiday-events-for-families-and-kids-in-nyc
+URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
+ oliday-events-for-families-and-kids-in-nyc
 END:VEVENT
 BEGIN:VEVENT
-UID:conference-house-splendor-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T170000Z
-DTEND:20261212T200000Z
-SUMMARY:Conference House 节日装饰导览(免费)
-LOCATION:Conference House\, 298 Satterlee St\, Staten Island\, NY 10307
-DESCRIPTION:🏛️ 参观节日装饰的老宅\,免费。\n费用:免费\n
- https://www.nycgovparks.org/events/holidays
-URL:https://www.nycgovparks.org/events/holidays
+UID:heights-holiday-1218-2026-12-18@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261218T210000Z
+DTEND:20261219T000000Z
+SUMMARY:Highbridge 康乐中心 Holiday in the Heights(免费)
+LOCATION:Highbridge Recreation Center\, 2301 Amsterdam Ave\, New York\, NY 
+ 10033
+DESCRIPTION:🎄 比赛、手工、大型游戏和节日音乐。\n费用:
+ 免费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
-UID:bronx-museum-wonderland-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T180000Z
-DTEND:20261212T210000Z
-SUMMARY:布朗克斯博物馆冬季仙境(免费)
-LOCATION:The Bronx Museum of the Arts\, 1040 Grand Concourse\, Bronx\, NY 1
- 0456
-DESCRIPTION:🎨 做手工、读冬天的绘本\,喝加棉花糖的热可
- 可。\n费用:免费\nhttps://www.newyorkfamily.com/things-to-do-in-nyc-t
- his-weekend-with-kids/
-URL:https://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-with-kid
- s/
+UID:greenbelt-brunch-santa-1219-2026-12-19@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T160000Z
+DTEND:20261219T190000Z
+SUMMARY:史坦顿岛和圣诞老人吃早午餐(免费)
+LOCATION:Greenbelt Recreation Center\, 501 Brielle Ave\, Staten Island\, NY
+  10314
+DESCRIPTION:🥞 免费。\n费用:免费\nhttps://www.nycgovparks.org/even
+ ts/kids
+URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
-UID:nmai-drums-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:美洲印第安人博物馆:跟艺术家做小鼓(免费)
-LOCATION:National Museum of the American Indian\, 1 Bowling Green\, New Yor
- k\, NY 10004
-DESCRIPTION:🥁 跟艺术家 Lance Cardinal 做迷你手鼓\,免费。\n
- 费用:免费\nhttps://mommypoppins.com/new-york-city-kids/weekend-events/
- things-to-do-in-new-york-city-this-weekend-kids-families
-URL:https://mommypoppins.com/new-york-city-kids/weekend-events/things-to-do
- -in-new-york-city-this-weekend-kids-families
+UID:hamilton-fish-holiday-1219-2026-12-19@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+SUMMARY:Hamilton Fish 康乐中心节日派对(和圣诞老人拍照\,免
+ 费)
+LOCATION:Hamilton Fish Recreation Center\, 128 Pitt St\, New York\, NY 1000
+ 2
+DESCRIPTION:🎅 和圣诞老人拍照\,免费。\n费用:免费\nhttps://w
+ ww.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
-UID:greenbelt-crafts-1213-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T160000Z
-DTEND:20261213T173000Z
-SUMMARY:史坦顿岛 Greenbelt 自然中心冬季手工(免费)
+UID:skate-with-santa-1219-2026-12-19@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:展望公园 LeFrak 和圣诞老人一起溜冰(免费)
+LOCATION:LeFrak Center at Lakeside\, 171 East Dr\, Brooklyn\, NY 11225
+DESCRIPTION:⛸️ 12/19–20\,圣诞老人上冰场\,短时段活动免费
+ \;溜冰本身是否收费以官网为准。\n费用:免费\nhttps://www.n
+ ycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:greenbelt-story-craft-1220-2026-12-20@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T153000Z
+DTEND:20261220T170000Z
+SUMMARY:Greenbelt 自然中心冬日故事 + 手工(免费)
 LOCATION:Greenbelt Nature Center\, 700 Rockland Ave\, Staten Island\, NY 10
  314
-DESCRIPTION:🌲 免费冬季手工。\n费用:免费\nhttps://www.newyorkf
- amily.com/things-to-do-in-nyc-this-weekend-with-kids/
-URL:https://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-with-kid
- s/
+DESCRIPTION:📖 免费。\n费用:免费\nhttps://www.nycgovparks.org/even
+ ts/kids
+URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
-UID:everybody-sings-1213-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T163000Z
-DTEND:20261213T180000Z
-SUMMARY:14th Street Y 节日大合唱(3–12 岁\,免费)
-LOCATION:14th Street Y\, 344 E 14th St\, New York\, NY 10003
-DESCRIPTION:🎶 3–12 岁的节日合唱\,免费。\n费用:免费\nhttps
- ://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-holiday-e
- vents-for-families-and-kids-in-nyc
-URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
- oliday-events-for-families-and-kids-in-nyc
-END:VEVENT
-BEGIN:VEVENT
-UID:fifth-ave-open-streets-2026-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T170000Z
-DTEND:20261213T230000Z
-SUMMARY:第五大道节日无车日(免费)
-LOCATION:Fifth Avenue\, Fifth Ave & W 52nd St\, New York\, NY 10019
-DESCRIPTION:🎄 48–57 街封路\,音乐、美食和橱窗\,免费。\n
- 费用:免费\nhttps://mommypoppins.com/new-york-city-kids/christmashanukk
- ah/25-free-holiday-events-for-families-and-kids-in-nyc
-URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
- oliday-events-for-families-and-kids-in-nyc
-END:VEVENT
-BEGIN:VEVENT
-UID:bkcm-holiday-fest-1213-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T200000Z
-DTEND:20261213T220000Z
-SUMMARY:布鲁克林音乐学院节日音乐会
-LOCATION:Brooklyn Conservatory of Music\, 963 President St\, Brooklyn\, NY 
- 11225
-DESCRIPTION:🎶 音乐学院的节日演出。\n费用:以官网为准\nht
- tps://mommypoppins.com/new-york-city-kids/event/events/bkcms-holiday-fest-
- 2026
-URL:https://mommypoppins.com/new-york-city-kids/event/events/bkcms-holiday-
- fest-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:tuba-christmas-rock-1213-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T203000Z
-DTEND:20261213T210000Z
-SUMMARY:洛克菲勒中心大号圣诞音乐会
-LOCATION:The Rink at Rockefeller Center\, 30 Rockefeller Plaza\, New York\,
-  NY 10112
-DESCRIPTION:🎺 一群大号在溜冰场边吹圣诞歌。\n费用:以官
- 网为准\nhttps://mommypoppins.com/new-york-city-kids/event/events/merry-
- tuba-christmas-at-rockefeller
-URL:https://mommypoppins.com/new-york-city-kids/event/events/merry-tuba-chr
- istmas-at-rockefeller
-END:VEVENT
-BEGIN:VEVENT
-UID:unsilent-night-2026-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T224500Z
-DTEND:20261214T004500Z
-SUMMARY:Unsilent Night 手提音响大合奏游行(免费)
-LOCATION:Washington Square Park\, Washington Square Park\, New York\, NY 10
- 012
-DESCRIPTION:📻 一群人拿着音响同时播放\,从西村走到东村\,
- 免费。\n费用:免费\nhttps://mommypoppins.com/new-york-city-kids/chri
- stmashanukkah/25-free-holiday-events-for-families-and-kids-in-nyc
-URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
- oliday-events-for-families-and-kids-in-nyc
+UID:cunningham-prehistoric-1220-2026-12-20@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T180000Z
+DTEND:20261220T193000Z
+SUMMARY:Cunningham 公园:史前纽约自然讲座(免费)
+LOCATION:Cunningham Park\, Cunningham Park\, Fresh Meadows\, NY 11365
+DESCRIPTION:🦣 讲纽约远古巨兽和冰川历史。\n费用:免费\nht
+ tps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 END:VCALENDAR
