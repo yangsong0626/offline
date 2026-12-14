@@ -8,173 +8,79 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:millburn-winter-villages-2026-2026-12-11@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261211T220000Z
-DTEND:20261212T000000Z
-SUMMARY:Millburn–Short Hills 冬季村庄
-LOCATION:Millburn Town Hall Plaza\, 375 Millburn Ave\, Millburn\, NJ 07041
-DESCRIPTION:🏘️ 小镇冬季村庄。\n费用:以官网为准\nhttps://
- mommypoppins.com/new-jersey-kids/event/events/explore-millburn-short-hills
- -winter-villa
-URL:https://mommypoppins.com/new-jersey-kids/event/events/explore-millburn-
- short-hills-winter-villa
-END:VEVENT
-BEGIN:VEVENT
-UID:turtle-back-lights-1211-2026-12-11@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261211T220000Z
-DTEND:20261212T020000Z
-SUMMARY:Turtle Back 动物园节日灯光(免费入园看灯)
+UID:turtle-back-lights-1214-2026-12-14@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261214T220000Z
+DTEND:20261215T020000Z
+SUMMARY:Turtle Back 动物园节日灯光(到 12/31)
 LOCATION:Turtle Back Zoo\, 560 Northfield Ave\, West Orange\, NJ 07052
-DESCRIPTION:🦒 50 多个冬季和动物灯光造型\,每晚 5–9 点到 
- 12/31\;本周来源列为免费入园\,以官网为准。\n费用:免费\n
- https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13-20
- 26/
+DESCRIPTION:🦒 每晚 5–9 点\;上周来源列为免费入园\,以官
+ 网为准。\n费用:免费\nhttps://www.njfamily.com/things-to-do-this-we
+ ekend-in-nj-december-11-13-2026/
 URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13
  -2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:lighting-up-nature-2026-2026-12-11@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261211T230000Z
-DTEND:20261212T010000Z
-SUMMARY:Jakes Branch 公园开车看灯
-LOCATION:Jakes Branch County Park\, 1100 Double Trouble Rd\, Beachwood\, NJ
-  08722
-DESCRIPTION:🚗 自然中心的开车看灯。\n费用:以官网为准\nht
- tps://mommypoppins.com/new-jersey-kids/event/events/lighting-up-nature-dri
- ve-thru
-URL:https://mommypoppins.com/new-jersey-kids/event/events/lighting-up-natur
- e-drive-thru
+UID:nj-state-museum-story-1219-2026-12-19@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:新泽西州立博物馆故事会 + 手工
+LOCATION:New Jersey State Museum\, 205 W State St\, Trenton\, NJ 08608
+DESCRIPTION:📚 博物馆故事会和手工。\n费用:以官网为准\nht
+ tps://mommypoppins.com/new-jersey-kids/event/events/storytime-craft-at-new
+ -jersey-state-mu
+URL:https://mommypoppins.com/new-jersey-kids/event/events/storytime-craft-a
+ t-new-jersey-state-mu
 END:VEVENT
 BEGIN:VEVENT
-UID:wildwood-holiday-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T140000Z
-DTEND:20261212T160000Z
-SUMMARY:Wildwood 家庭节日 + 点灯
-LOCATION:Wildwoods Convention Center\, 4501 Boardwalk\, Wildwood\, NJ 08260
-DESCRIPTION:🎄 海边会展中心的节日活动和点灯。\n费用:以
- 官网为准\nhttps://mommypoppins.com/new-jersey-kids/event/events/wildwo
- od-family-holiday-celebration-tree-
-URL:https://mommypoppins.com/new-jersey-kids/event/events/wildwood-family-h
- oliday-celebration-tree-
+UID:kringle-market-1219-2026-12-19@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Hillsborough Flounder's 圣诞市集
+LOCATION:Carriage Farm\, 2 Clerico Ln\, Hillsborough\, NJ 08844
+DESCRIPTION:🎄 农场圣诞市集。\n费用:以官网为准\nhttps://mom
+ mypoppins.com/new-jersey-kids/event/events/flounders-annual-kringle-market
+URL:https://mommypoppins.com/new-jersey-kids/event/events/flounders-annual-
+ kringle-market
 END:VEVENT
 BEGIN:VEVENT
-UID:speedwell-christmas-2026-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T150000Z
-DTEND:20261212T170000Z
-SUMMARY:Historic Speedwell 老式圣诞
-LOCATION:Historic Speedwell\, 333 Speedwell Ave\, Morristown\, NJ 07960
-DESCRIPTION:🕯️ 历史村落里的老式圣诞。\n费用:以官网为
- 准\nhttps://mommypoppins.com/new-jersey-kids/event/events/jolly-old-chris
- tmas-at-historic-speedwell
-URL:https://mommypoppins.com/new-jersey-kids/event/events/jolly-old-christm
- as-at-historic-speedwell
+UID:mill-race-village-1219-2026-12-19@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Mount Holly Mill Race 节日村
+LOCATION:Mill Race Village\, White St\, Mount Holly\, NJ 08060
+DESCRIPTION:🏘️ 老街区节日村。\n费用:以官网为准\nhttps://
+ mommypoppins.com/new-jersey-kids/event/events/mill-race-holiday-village
+URL:https://mommypoppins.com/new-jersey-kids/event/events/mill-race-holiday
+ -village
 END:VEVENT
 BEGIN:VEVENT
-UID:montgomery-kids-craft-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T153000Z
-DTEND:20261212T173000Z
-SUMMARY:Montgomery 图书馆儿童手工
-LOCATION:Somerset County Library – Montgomery\, 100 Community Dr\, Skillm
- an\, NJ 08558
-DESCRIPTION:🎨 免费手工。\n费用:免费\nhttps://sclsnj.libnet.info
- /event/17778779
-URL:https://sclsnj.libnet.info/event/17778779
+UID:njpac-kwanzaa-1219-2026-12-19@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:NJPAC 宽扎节庆典和市集
+LOCATION:NJPAC\, 1 Center St\, Newark\, NJ 07102
+DESCRIPTION:🕯️ 宽扎节演出和市集。\n费用:以官网为准\nht
+ tps://mommypoppins.com/new-jersey-kids/event/events/kwanzaa-festival-and-m
+ arketplace
+URL:https://mommypoppins.com/new-jersey-kids/event/events/kwanzaa-festival-
+ and-marketplace
 END:VEVENT
 BEGIN:VEVENT
-UID:jc-handmade-market-2026-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T160000Z
-DTEND:20261212T180000Z
-SUMMARY:泽西城手作市集
-LOCATION:Grove Street PATH Plaza\, Newark Ave\, Jersey City\, NJ 07302
-DESCRIPTION:🧶 Grove St 广场的手作市集。\n费用:以官网为准\
- nhttps://mommypoppins.com/new-jersey-kids/event/events/jersey-city-handmad
- e-markets
-URL:https://mommypoppins.com/new-jersey-kids/event/events/jersey-city-handm
- ade-markets
-END:VEVENT
-BEGIN:VEVENT
-UID:terhune-holiday-workshop-2026-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T170000Z
-DTEND:20261212T190000Z
-SUMMARY:Terhune 果园儿童节日手工坊
-LOCATION:Terhune Orchards\, 330 Cold Soil Rd\, Princeton\, NJ 08540
-DESCRIPTION:🍎 免费儿童节日工作坊:讲故事、做手工\,有暖
- 气的谷仓里喝热可可。\n费用:免费\nhttps://mommypoppins.com/ne
- w-jersey-kids/event/events/holiday-childrens-workshop-at-terhune-orc
-URL:https://mommypoppins.com/new-jersey-kids/event/events/holiday-childrens
- -workshop-at-terhune-orc
-END:VEVENT
-BEGIN:VEVENT
-UID:south-orange-lighting-2026-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T190000Z
-DTEND:20261212T230000Z
-SUMMARY:South Orange 圣诞点灯
-LOCATION:Downtown South Orange\, 101 S Orange Ave\, South Orange\, NJ 07079
-DESCRIPTION:🎄 Hometown Holiday 小镇节日和点灯\,下午 2–6 点\,
- 有免费专业圣诞老人合影。\n费用:免费\nhttps://mommypoppins.
- com/new-jersey-kids/event/events/south-orange-tree-lighting
-URL:https://mommypoppins.com/new-jersey-kids/event/events/south-orange-tree
- -lighting
-END:VEVENT
-BEGIN:VEVENT
-UID:milltown-grinch-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261212T220000Z
-DTEND:20261213T010000Z
-SUMMARY:Milltown 见格林奇(免费)
-LOCATION:Milltown\, Milltown\, NJ 08850
-DESCRIPTION:💚 免费和格林奇见面。\n费用:免费\nhttps://www.nj
- family.com/things-to-do-this-weekend-in-nj-december-11-13-2026/
-URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13
- -2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:sensory-santa-1212-2026-12-12@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:Piscataway 感统友好圣诞老人(免费拍照)
-LOCATION:Piscataway\, Piscataway\, NJ 08854
-DESCRIPTION:🤫 给自闭症孩子的安静版见圣诞老人\,免费拍
- 照\;可能要预约。\n费用:免费\nhttps://www.njfamily.com/things-to
- -do-this-weekend-in-nj-december-11-13-2026/
-URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13
- -2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:allaire-christmas-2026-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T160000Z
-DTEND:20261213T180000Z
-SUMMARY:Allaire 历史村圣诞
-LOCATION:Historic Village at Allaire\, 4263 Atlantic Ave\, Farmingdale\, NJ
-  07727
-DESCRIPTION:🕯️ 19 世纪村庄里的圣诞。\n费用:以官网为准\
- nhttps://mommypoppins.com/new-jersey-kids/event/events/christmas-at-allair
- e-0
-URL:https://mommypoppins.com/new-jersey-kids/event/events/christmas-at-alla
- ire-0
-END:VEVENT
-BEGIN:VEVENT
-UID:wicoff-santa-grinch-1213-2026-12-13@noboringweekends
-DTSTAMP:20261211T000000Z
-DTSTART:20261213T190000Z
-DTEND:20261213T210000Z
-SUMMARY:Plainsboro Wicoff 故居见圣诞老人和格林奇(免费)
-LOCATION:Wicoff House Museum\, 641 Plainsboro Rd\, Plainsboro\, NJ 08536
-DESCRIPTION:🎅 见圣诞老人和格林奇、做手工、玩游戏、装
- 饰饼干\,免费。\n费用:免费\nhttps://www.njfamily.com/things-to-do
- -this-weekend-in-nj-december-11-13-2026/
-URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13
- -2026/
+UID:montclair-santa-photos-1219-2026-12-19@noboringweekends
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Montclair Lackawanna 车站免费圣诞老人合影
+LOCATION:Lackawanna Station\, 1 Lackawanna Plaza\, Montclair\, NJ 07042
+DESCRIPTION:🎅 免费和圣诞老人拍照。\n费用:免费\nhttps://mom
+ mypoppins.com/new-jersey-kids/event/events/free-santa-photos-at-lackawanna
+ -statio
+URL:https://mommypoppins.com/new-jersey-kids/event/events/free-santa-photos
+ -at-lackawanna-statio
 END:VEVENT
 END:VCALENDAR

@@ -520,6 +520,10 @@
 38.91372,
 -77.0642
 ],
+"dc|1799 New York Ave NW, Washington, DC 20006": [
+38.89605,
+-77.04165
+],
 "dc|1847 14th St NW, Washington, DC 20009": [
 38.91507,
 -77.03188
@@ -571,6 +575,10 @@
 "dc|4th St SW & Independence Ave SW, Washington, DC 20560": [
 38.88744,
 -77.01756
+],
+"dc|50 Massachusetts Ave NE, Washington, DC 20002": [
+38.89771,
+-77.00709
 ],
 "dc|511 10th St NW, Washington, DC 20004": [
 38.8963,
@@ -651,6 +659,10 @@
 "hou|11200 Broadway St, Pearland, TX 77584": [
 29.55563,
 -95.39263
+],
+"hou|13016 University Blvd, Sugar Land, TX 77479": [
+29.59312,
+-95.64879
 ],
 "hou|13210 Katy Fwy, Houston, TX 77079": [
 29.78639,
@@ -769,6 +781,10 @@
 "hou|The Woodlands Waterway, The Woodlands, TX 77380": [
 30.16025,
 -95.45932
+],
+"hou|Trebly Park, Houston, TX 77002": [
+29.75894,
+-95.3677
 ],
 "la|100 Aquarium Way, Long Beach, CA 90802": [
 33.763,
@@ -924,9 +940,17 @@
 40.80886,
 -74.07156
 ],
+"nj|1 Center St, Newark, NJ 07102": [
+40.73898,
+-74.16532
+],
 "nj|1 Garden State Plaza Blvd, Paramus, NJ 07652": [
 40.91969,
 -74.0754
+],
+"nj|1 Lackawanna Plaza, Montclair, NJ 07042": [
+40.81096,
+-74.21378
 ],
 "nj|1 N New York Rd, Galloway, NJ 08205": [
 39.49669,
@@ -992,9 +1016,17 @@
 40.69621,
 -74.26856
 ],
+"nj|2 Clerico Ln, Hillsborough, NJ 08844": [
+40.49861,
+-74.62701
+],
 "nj|2 Morris Rd, Ringwood, NJ 07456": [
 41.1313,
 -74.25919
+],
+"nj|205 W State St, Trenton, NJ 08608": [
+40.22172,
+-74.77278
 ],
 "nj|212 Raritan Ave, Highland Park, NJ 08904": [
 40.4985,
@@ -1157,9 +1189,17 @@
 40.84621,
 -74.20126
 ],
+"nj|White St, Mount Holly, NJ 08060": [
+39.99193,
+-74.78802
+],
 "nyc|1 Bowling Green, New York, NY 10004": [
 40.70406,
 -74.01375
+],
+"nyc|10 Columbus Cir, New York, NY 10019": [
+40.76843,
+-73.98219
 ],
 "nyc|1000 Richmond Terrace, Staten Island, NY 10301": [
 40.64483,
@@ -1180,6 +1220,10 @@
 "nyc|1109 Fifth Ave, New York, NY 10128": [
 40.78537,
 -73.95753
+],
+"nyc|128 Pitt St, New York, NY 10002": [
+40.7198,
+-73.98168
 ],
 "nyc|14 United Nations Ave S, Corona, NY 11368": [
 40.74419,
@@ -1204,6 +1248,10 @@
 "nyc|170 Central Park West, New York, NY 10024": [
 40.77898,
 -73.97402
+],
+"nyc|171 East Dr, Brooklyn, NY 11225": [
+40.65702,
+-73.9642
 ],
 "nyc|20 Hudson Yards, New York, NY 10001": [
 40.75591,
@@ -1232,6 +1280,10 @@
 "nyc|2300 Southern Blvd, Bronx, NY 10460": [
 40.85162,
 -73.88209
+],
+"nyc|2301 Amsterdam Ave, New York, NY 10033": [
+40.84298,
+-73.93457
 ],
 "nyc|2900 Southern Blvd, Bronx, NY 10458": [
 40.85972,
@@ -1276,6 +1328,10 @@
 "nyc|5-25 46th Ave, Long Island City, NY 11101": [
 40.74735,
 -73.95485
+],
+"nyc|501 Brielle Ave, Staten Island, NY 10314": [
+40.59368,
+-74.13564
 ],
 "nyc|58 Park Ave, New York, NY 10016": [
 40.74932,
@@ -1360,6 +1416,10 @@
 "nyc|Chelsea, New York, NY 10011": [
 40.74649,
 -74.00153
+],
+"nyc|Cunningham Park, Fresh Meadows, NY 11365": [
+40.74197,
+-73.77681
 ],
 "nyc|Fifth Ave & W 52nd St, New York, NY 10019": [
 40.75979,
@@ -1801,6 +1861,10 @@
 37.78608,
 -122.4017
 ],
+"sf|1801 Green St, San Francisco, CA 94123": [
+37.79693,
+-122.42879
+],
 "sf|199 Museum Way, San Francisco, CA 94114": [
 37.76349,
 -122.43899
@@ -1957,6 +2021,10 @@
 43.6536,
 -79.38401
 ],
+"tor|100 Queens Park, Toronto, ON M5S 2C6": [
+43.65348,
+-79.38393
+],
 "tor|111 Queens Park, Toronto, ON M5S 2C7": [
 43.65348,
 -79.38393
@@ -2020,6 +2088,10 @@
 "tor|777 Lawrence Ave E, North York, ON M3C 1P2": [
 43.73434,
 -79.35866
+],
+"tor|978 Queen St W, Toronto, ON M6J 1H1": [
+43.64454,
+-79.41789
 ],
 "tor|Bloor St W & Bellair St, Toronto, ON M5R": null,
 "tor|Carlton St & Parliament St, Toronto, ON M5A 2L1": [
