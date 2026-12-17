@@ -97,11 +97,26 @@ def seo_block(lang, title, desc, cid, image, ld):
             '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
             "<!--/seo-->")
 
-def city_links(cities, lang):
+def city_links(cities, lang, guides=()):
+    """City links for every page; a city page also gets plain links to its own guides,
+    so crawlers that do not run the page's JavaScript still find them."""
     pre = "en/" if lang == "en" else ""
-    return ('<!--citylinks--><nav class="citylinks" aria-label="Cities">'
+    g = ('<nav class="citylinks" aria-label="Guides">'
+         + "".join(f'<a href="{pre}{href}">{esc(label)}</a>' for href, label in guides[lang]) + "</nav>") if guides else ""
+    return ('<!--citylinks-->' + g + '<nav class="citylinks" aria-label="Cities">'
             + "".join(f'<a href="{pre}{cid}/">{esc(L[lang]["links"].format(c=cname(c, lang)))}</a>' for cid, c in cities.items())
             + "</nav><!--/citylinks-->")
+
+def guide_links(cid, c, has_free, season):
+    """(relative href, label) per language for the guides a city has."""
+    out = {"zh": [], "en": []}
+    if has_free:
+        out["zh"].append((f"{cid}/guides/free/", f'{c["zh"]}免费博物馆日 & 优惠'))
+        out["en"].append((f"{cid}/guides/free/", f'Free museum days & deals in {c["en"]}'))
+    if season:
+        out["zh"].append((f'{cid}/guides/{season["slug"]}/', f'{c["zh"]}{season["zh"]}灯光、市集、溜冰攻略'))
+        out["en"].append((f'{cid}/guides/{season["slug"]}/', f'{c["en"]} {season["en"].lower()} lights, markets & skating'))
+    return out if (out["zh"] or out["en"]) else ()
 
 def pick_html(e, lang):
     why, tips = tx(e, "why", lang), tx(e, "tips", lang)
@@ -191,11 +206,11 @@ def city_meta(c, evs, wk, lang):
                 + (f': {"; ".join(picks)}' if picks else '') + '. Updated weekly.')
     return title, desc
 
-def build_page(tpl, lang, cid, data):
+def build_page(tpl, lang, cid, data, guides=()):
     """Turn the home-page template into the page for (lang, city); cid None means a home page."""
     cities, wk = data["cities"], data["weekend"]
     depth = (1 if lang == "en" else 0) + (1 if cid else 0)
-    out = replace_block(tpl, "citylinks", city_links(cities, lang))
+    out = replace_block(tpl, "citylinks", city_links(cities, lang, guides))
     if cid:
         c = cities[cid]; evs = sorted(c["events"], key=lambda e: sort_key(e, lang))
         page, image = page_url(cid, lang), f"{URL}/og/{cid}.png"
@@ -283,16 +298,20 @@ def main():
     write(os.path.join(DOCS, "index.html"), build_page(tpl, "zh", None, data))
     tpl = open(os.path.join(DOCS, "index.html"), encoding="utf-8").read()
     write(os.path.join(DOCS, "en", "index.html"), build_page(tpl, "en", None, data))
+    deals_path = os.path.join(DOCS, "deals.json")
+    deals = json.load(open(deals_path, encoding="utf-8")) if os.path.exists(deals_path) else {"deals": [], "updated": data["updated"]}
+    sz_path = os.path.join(DOCS, "seasonal.json")
+    sz = json.load(open(sz_path, encoding="utf-8")) if os.path.exists(sz_path) else None
     urls = [(None)]
     for cid, c in cities.items():
-        write(os.path.join(DOCS, cid, "index.html"), build_page(tpl, "zh", cid, data))
-        write(os.path.join(DOCS, "en", cid, "index.html"), build_page(tpl, "en", cid, data))
+        links = guide_links(cid, c, bool(D.for_city(deals["deals"], cid)),
+                            sz["season"] if sz and SZ.for_city(sz["items"], cid, data["updated"]) else None)
+        write(os.path.join(DOCS, cid, "index.html"), build_page(tpl, "zh", cid, data, links))
+        write(os.path.join(DOCS, "en", cid, "index.html"), build_page(tpl, "en", cid, data, links))
         write(os.path.join(DOCS, "cal", cid + ".ics"), ics(cid, c, sorted(c["events"], key=sort_key), stamp), newline="")
         urls.append(cid)
 
     # Free / discount guides for cities that have rules in deals.json.
-    deals_path = os.path.join(DOCS, "deals.json")
-    deals = json.load(open(deals_path, encoding="utf-8")) if os.path.exists(deals_path) else {"deals": [], "updated": data["updated"]}
     deals_updated, guides = deals["updated"], []
     for cid, c in cities.items():
         mine = D.for_city(deals["deals"], cid)
@@ -304,8 +323,6 @@ def main():
         guides.append(cid)
 
     # Seasonal guides (docs/seasonal.json): one page per city for the current season.
-    sz_path = os.path.join(DOCS, "seasonal.json")
-    sz = json.load(open(sz_path, encoding="utf-8")) if os.path.exists(sz_path) else None
     season_guides = []
     if sz:
         slug = sz["season"]["slug"]
