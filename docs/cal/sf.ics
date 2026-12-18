@@ -8,15 +8,74 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:unsilent-night-sf-1216-2026-12-16@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART:20261217T020000Z
-DTEND:20261217T030000Z
-SUMMARY:Marina 区 Unsilent Night 手提音响游行(免费)
-LOCATION:Golden Gate Valley Branch Library\, 1801 Green St\, San Francisco\
- , CA 94123
-DESCRIPTION:📻 一群人拿着音响同步播放走街\,免费。\n费用
- :免费\nhttps://sf.funcheap.com/unsilent-night-parade-sf-marina/
-URL:https://sf.funcheap.com/unsilent-night-parade-sf-marina/
+UID:millbrae-storytime-1220-2026-12-20@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T183000Z
+DTEND:20261220T203000Z
+SUMMARY:Millbrae 图书馆国语/粤语故事会
+LOCATION:Millbrae Library\, 1 Library Ave\, Millbrae\, CA 94030
+DESCRIPTION:📖 免费双语故事会。\n费用:免费\nhttps://smcl.bibl
+ iocommons.com/events/6b17d29da2cc91003a54dced
+URL:https://smcl.bibliocommons.com/events/6b17d29da2cc91003a54dced
+END:VEVENT
+BEGIN:VEVENT
+UID:los-altos-bilingual-1222-2026-12-22@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261222T210000Z
+DTEND:20261222T230000Z
+SUMMARY:Los Altos 图书馆中英双语亲子故事会
+LOCATION:Los Altos Library\, 13 S San Antonio Rd\, Los Altos\, CA 94022
+DESCRIPTION:📖 免费。\n费用:免费\nhttps://sccl.bibliocommons.com/e
+ vents/6a56d18488e9bf280030f057
+URL:https://sccl.bibliocommons.com/events/6a56d18488e9bf280030f057
+END:VEVENT
+BEGIN:VEVENT
+UID:calabazas-orchestra-1222-2026-12-22@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261222T213000Z
+DTEND:20261222T233000Z
+SUMMARY:Calabazas 图书馆中乐团(50+ 社区活动)
+LOCATION:San José Public Library – Calabazas\, 1230 S Blaney Ave\, San J
+ ose\, CA 95129
+DESCRIPTION:🎻 大朋友中乐团\,免费。\n费用:免费\nhttps://sjpl
+ .bibliocommons.com/events/6b18b8eb14ad16002cb97b36
+URL:https://sjpl.bibliocommons.com/events/6b18b8eb14ad16002cb97b36
+END:VEVENT
+BEGIN:VEVENT
+UID:presidio-card-making-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T210000Z
+DTEND:20261219T000000Z
+SUMMARY:Presidio 做节日贺卡(免费)
+LOCATION:Presidio Field Station\, Presidio\, San Francisco\, CA 94129
+DESCRIPTION:💌 免费。\n费用:免费\nhttps://sf.funcheap.com/category
+ /event/event-types/holidays/
+URL:https://sf.funcheap.com/category/event/event-types/holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:fort-mason-night-market-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T010000Z
+DTEND:20261219T060000Z
+SUMMARY:Fort Mason 节日夜市(免费入场)
+LOCATION:Fort Mason Center\, 2 Marina Blvd\, San Francisco\, CA 94123
+DESCRIPTION:🛍️ 90 多个美食和手作摊位\,免费入场。\n费用
+ :免费\nhttps://sf.funcheap.com/category/event/event-types/holidays/
+URL:https://sf.funcheap.com/category/event/event-types/holidays/
+END:VEVENT
+BEGIN:VEVENT
+UID:nights-of-wonder-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T050000Z
+SUMMARY:Transamerica 红木公园 Nights of Wonder(免费)
+LOCATION:Transamerica Redwood Park\, 600 Montgomery St\, San Francisco\, CA
+  94111
+DESCRIPTION:🎄 红杉下的免费节日市集:12/18 爵士圣诞+圣诞
+ 老人夫妇\,12/19 露天《小鬼当家》。\n费用:免费\nhttps://sf
+ .funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redw
+ oods-dec-10-27/
+URL:https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-u
+ nder-the-redwoods-dec-10-27/
 END:VEVENT
 END:VCALENDAR

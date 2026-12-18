@@ -8,38 +8,64 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:seattle-winterfest-1214-2026-12-14@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART:20261214T180000Z
-DTEND:20261215T020000Z
-SUMMARY:西雅图中心 Winterfest(免费\,到 12/31)
-LOCATION:Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
-DESCRIPTION:🚂 模型火车和小村免费看。\n费用:免费\nhttps://
- www.parentmap.com/things-to-do/free-things-to-do-events-seattle/
-URL:https://www.parentmap.com/things-to-do/free-things-to-do-events-seattle
- /
+UID:newcastle-papercut-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:Newcastle 图书馆亲子剪纸手工
+LOCATION:KCLS Newcastle Library\, 12901 Newcastle Way\, Newcastle\, WA 9805
+ 6
+DESCRIPTION:✂️ 免费剪纸。\n费用:免费\nhttps://kcls.bibliocommo
+ ns.com/events/6ab2d34a001a4a0e055b37ea
+URL:https://kcls.bibliocommons.com/events/6ab2d34a001a4a0e055b37ea
 END:VEVENT
 BEGIN:VEVENT
-UID:occidental-skating-1214-2026-12-14@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART:20261214T200000Z
-DTEND:20261215T020000Z
-SUMMARY:Occidental 广场户外溜冰(免费\,到 12/20)
-LOCATION:Occidental Square\, Occidental Square\, Seattle\, WA 98104
-DESCRIPTION:⛸️ 每天中午到 6 点。\n费用:免费\nhttps://www.par
- entmap.com/things-to-do/seattle-eastside-holiday-magic-on-a-budget/
+UID:crossroads-community-night-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:Bellevue Crossroads 社区之夜(免费)
+LOCATION:Crossroads Bellevue\, 15600 NE 8th St\, Bellevue\, WA 98008
+DESCRIPTION:❄️ 节日手工、热饮和《冰雪奇缘》。\n费用:
+ 免费\nhttps://www.parentmap.com/things-to-do/seattle-eastside-holiday-ma
+ gic-on-a-budget/
 URL:https://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-o
  n-a-budget/
 END:VEVENT
 BEGIN:VEVENT
-UID:snowflake-lane-1214-2026-12-14@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART:20261215T030000Z
-DTEND:20261215T050000Z
+UID:winterfest-movie-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T023000Z
+DTEND:20261219T043000Z
+SUMMARY:西雅图中心 Winterfest 周五电影夜(免费)
+LOCATION:Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
+DESCRIPTION:🎬 免费节日电影。\n费用:免费\nhttps://www.parentma
+ p.com/things-to-do/seattle-eastside-holiday-magic-on-a-budget/
+URL:https://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-o
+ n-a-budget/
+END:VEVENT
+BEGIN:VEVENT
+UID:snowflake-lane-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T030000Z
+DTEND:20261219T050000Z
 SUMMARY:Bellevue Snowflake Lane(每晚 7 点\,免费)
 LOCATION:Bellevue Collection\, 575 Bellevue Square\, Bellevue\, WA 98004
 DESCRIPTION:❄️ 到 12/24。\n费用:免费\nhttps://www.parentmap.com/t
  hings-to-do/seattle-eastside-holiday-magic-on-a-budget/
+URL:https://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-o
+ n-a-budget/
+END:VEVENT
+BEGIN:VEVENT
+UID:tacoma-grand-free-movie-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:塔科马 Grand Cinema 免费亲子电影
+LOCATION:The Grand Cinema\, 606 S Fawcett Ave\, Tacoma\, WA 98402
+DESCRIPTION:🎬 每月第三个周六免费\,12 月放《圣诞怪杰》
+ 。\n费用:免费\nhttps://www.parentmap.com/things-to-do/seattle-eastsid
+ e-holiday-magic-on-a-budget/
 URL:https://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-o
  n-a-budget/
 END:VEVENT

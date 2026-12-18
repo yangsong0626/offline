@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ci-mandarin-meetup-1218-2026-12-18@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261218T230000Z
 DTEND:20261219T010000Z
 SUMMARY:华美协进社:书法、音乐和中文聚会(12 月)
@@ -20,8 +20,33 @@ DESCRIPTION:🖌️ 每月一次:写书法、听音乐、说中文\,认识
 URL:https://chinainstitute.org/upcoming-events/
 END:VEVENT
 BEGIN:VEVENT
+UID:moca-single-step-tour-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T163000Z
+DTEND:20261219T183000Z
+SUMMARY:MOCA 常设展《一步一步》公众导览
+LOCATION:Museum of Chinese in America\, 215 Centre St\, New York\, NY 10013
+DESCRIPTION:🧭 讲华裔美国人历史的常设展导览。\n费用:以
+ 官网为准\nhttps://www.mocanyc.org/event/public-tour-of-with-a-single-s
+ tep-stories-in-the-making-of-americ
+URL:https://www.mocanyc.org/event/public-tour-of-with-a-single-step-stories
+ -in-the-making-of-americ
+END:VEVENT
+BEGIN:VEVENT
+UID:moca-yu-rong-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:MOCACREATE:跟艺术家郁蓉做微缩山水(12/19)
+LOCATION:Museum of Chinese in America\, 215 Centre St\, New York\, NY 10013
+DESCRIPTION:🏔️ 跟绘本艺术家郁蓉做手掌大小的山水。\n
+ 费用:以官网为准\nhttps://www.mocanyc.org/event/landscapeinminiature
+ /
+URL:https://www.mocanyc.org/event/landscapeinminiature/
+END:VEVENT
+BEGIN:VEVENT
 UID:ci-ancient-ensemble-2026-12-19@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261219T200000Z
 DTEND:20261219T230000Z
 SUMMARY:华美协进社:古乐雅集音乐会
@@ -32,44 +57,21 @@ DESCRIPTION:🎶 中国古典雅乐演出\,圣诞前的一场中式音乐
 URL:https://chinainstitute.org/upcoming-events/
 END:VEVENT
 BEGIN:VEVENT
-UID:bowne-tiny-tots-1215-2026-12-15@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART:20261215T153000Z
-DTEND:20261215T163000Z
-SUMMARY:法拉盛 Bowne 公园幼儿游戏时间(免费)
-LOCATION:Bowne Park\, Bowne Park\, Flushing\, NY 11358
-DESCRIPTION:🧸 18 个月到 3 岁\,12/15 和 12/17\,免费。\n费用:免
- 费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
-END:VEVENT
-BEGIN:VEVENT
-UID:wave-hill-solstice-1217-2026-12-17@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART:20261217T210000Z
-DTEND:20261217T233000Z
-SUMMARY:Wave Hill 冬至许愿(做灯笼\,免费)
-LOCATION:Wave Hill\, W 249th St & Independence Ave\, Bronx\, NY 10471
-DESCRIPTION:🏮 做灯笼、冬至剪贴本\,写下新季节的愿望。\n
- 费用:免费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
-END:VEVENT
-BEGIN:VEVENT
-UID:broadway-under-stars-1217-2026-12-17@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-SUMMARY:Columbus Circle 百老汇星空音乐会(免费)
-LOCATION:The Shops at Columbus Circle\, 10 Columbus Cir\, New York\, NY 100
- 19
-DESCRIPTION:🎭 免费百老汇演出\,适合 5 岁以上。\n费用:免
- 费\nhttps://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free
- -holiday-events-for-families-and-kids-in-nyc
-URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
- oliday-events-for-families-and-kids-in-nyc
+UID:el-museo-puppets-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T150000Z
+DTEND:20261218T170000Z
+SUMMARY:El Museo del Barrio 游行木偶手工
+LOCATION:El Museo del Barrio\, 1230 Fifth Ave\, New York\, NY 10029
+DESCRIPTION:🎭 跟 Boxcutter Collective 做游行木偶。\n费用:以官
+ 网为准\nhttps://mommypoppins.com/new-york-city-kids/event/events/parade
+ -puppet-making-with-boxcutter
+URL:https://mommypoppins.com/new-york-city-kids/event/events/parade-puppet-
+ making-with-boxcutter
 END:VEVENT
 BEGIN:VEVENT
 UID:heights-holiday-1218-2026-12-18@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261218T210000Z
 DTEND:20261219T000000Z
 SUMMARY:Highbridge 康乐中心 Holiday in the Heights(免费)
@@ -80,8 +82,21 @@ DESCRIPTION:🎄 比赛、手工、大型游戏和节日音乐。\n费用:
 URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
+UID:book-of-kringle-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:联合广场 Book of Kringle 节日体验(免费)
+LOCATION:Union Square\, Union Square\, New York\, NY 10003
+DESCRIPTION:📖 互动讲故事、见小精灵\,免费\,一周。\n费用:
+ 免费\nhttps://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-wit
+ h-kids/
+URL:https://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-with-kid
+ s/
+END:VEVENT
+BEGIN:VEVENT
 UID:greenbelt-brunch-santa-1219-2026-12-19@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261219T160000Z
 DTEND:20261219T190000Z
 SUMMARY:史坦顿岛和圣诞老人吃早午餐(免费)
@@ -93,7 +108,7 @@ URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
 UID:hamilton-fish-holiday-1219-2026-12-19@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261219T170000Z
 DTEND:20261219T200000Z
 SUMMARY:Hamilton Fish 康乐中心节日派对(和圣诞老人拍照\,免
@@ -105,20 +120,64 @@ DESCRIPTION:🎅 和圣诞老人拍照\,免费。\n费用:免费\nhttps://w
 URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
+UID:bpl-cumbia-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T180000Z
+DTEND:20261219T200000Z
+SUMMARY:布鲁克林中央图书馆 Cumbia 音乐演出(免费)
+LOCATION:Brooklyn Public Library – Central\, 10 Grand Army Plaza\, Brookl
+ yn\, NY 11238
+DESCRIPTION:🎶 图书馆里的免费拉美音乐演出。\n费用:免费\
+ nhttps://mommypoppins.com/new-york-city-kids/event/events/ancestral-echoes
+ -cumbia-performance
+URL:https://mommypoppins.com/new-york-city-kids/event/events/ancestral-echo
+ es-cumbia-performance
+END:VEVENT
+BEGIN:VEVENT
+UID:idlewild-north-pole-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T190000Z
+DTEND:20261219T213000Z
+SUMMARY:Idlewild 自然中心「下一站北极」(免费爆米花、热可
+ 可、电影)
+LOCATION:Idlewild Park Environmental Center\, 222-02 149th Ave\, Springfiel
+ d Gardens\, NY 11413
+DESCRIPTION:🍿 免费爆米花和热可可\,放一部节日电影。\n费
+ 用:免费\nhttps://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend
+ -with-kids/
+URL:https://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-with-kid
+ s/
+END:VEVENT
+BEGIN:VEVENT
 UID:skate-with-santa-1219-2026-12-19@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:展望公园 LeFrak 和圣诞老人一起溜冰(免费)
 LOCATION:LeFrak Center at Lakeside\, 171 East Dr\, Brooklyn\, NY 11225
-DESCRIPTION:⛸️ 12/19–20\,圣诞老人上冰场\,短时段活动免费
- \;溜冰本身是否收费以官网为准。\n费用:免费\nhttps://www.n
- ycgovparks.org/events/kids
+DESCRIPTION:⛸️ 12/19–20\,圣诞老人上冰场\,12:30 和 2:30 左右
+ 各一场免费合影\;溜冰本身是否收费以官网为准。\n费用:
+ 免费\nhttps://www.nycgovparks.org/events/kids
 URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
+UID:gov-island-bird-count-1220-2026-12-20@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:总督岛圣诞数鸟(公民科学\,免费需报名)
+LOCATION:Governors Island\, Soissons Landing\, Governors Island\, New York\
+ , NY 10004
+DESCRIPTION:🐦 社区科学数鸟活动\,从 Soissons Landing 欢迎中
+ 心出发\;免费\,需提前报名\,建议带望远镜。\n费用:免费\n
+ https://mommypoppins.com/new-york-city-kids/event/events/christmas-bird-co
+ unt-in-nyc
+URL:https://mommypoppins.com/new-york-city-kids/event/events/christmas-bird
+ -count-in-nyc
+END:VEVENT
+BEGIN:VEVENT
 UID:greenbelt-story-craft-1220-2026-12-20@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261220T153000Z
 DTEND:20261220T170000Z
 SUMMARY:Greenbelt 自然中心冬日故事 + 手工(免费)
@@ -130,7 +189,7 @@ URL:https://www.nycgovparks.org/events/kids
 END:VEVENT
 BEGIN:VEVENT
 UID:cunningham-prehistoric-1220-2026-12-20@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261220T180000Z
 DTEND:20261220T193000Z
 SUMMARY:Cunningham 公园:史前纽约自然讲座(免费)
@@ -138,5 +197,19 @@ LOCATION:Cunningham Park\, Cunningham Park\, Fresh Meadows\, NY 11365
 DESCRIPTION:🦣 讲纽约远古巨兽和冰川历史。\n费用:免费\nht
  tps://www.nycgovparks.org/events/kids
 URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:tompkins-winter-1220-2026-12-20@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T180000Z
+DTEND:20261220T193000Z
+SUMMARY:Tompkins 广场公园护林员冬日自然课(免费)
+LOCATION:Tompkins Square Park\, Avenue A & St Marks Pl\, New York\, NY 1000
+ 9
+DESCRIPTION:🌿 跟护林员看大自然怎么过冬。\n费用:免费\nht
+ tps://mommypoppins.com/new-york-city-kids/event/events/the-wonders-of-wint
+ er-in-tompkins-s
+URL:https://mommypoppins.com/new-york-city-kids/event/events/the-wonders-of
+ -winter-in-tompkins-s
 END:VEVENT
 END:VCALENDAR

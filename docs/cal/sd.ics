@@ -8,28 +8,85 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:del-lights-1214-2026-12-14@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART:20261215T010000Z
-DTEND:20261215T050000Z
+UID:bernardo-winery-nights-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:Bernardo 酒庄节日夜(免费)
+LOCATION:Bernardo Winery\, 13330 Paseo Del Verano Norte\, San Diego\, CA 92
+ 128
+DESCRIPTION:✨ 12/16–20 下午 4 点起\,免费。\n费用:免费\nhttps
+ ://www.sandiegofamily.com/things-to-do/seasonal-happenings/december-holida
+ y-events-and-winter-camps
+URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/decembe
+ r-holiday-events-and-winter-camps
+END:VEVENT
+BEGIN:VEVENT
+UID:del-lights-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T010000Z
+DTEND:20261219T050000Z
 SUMMARY:科罗纳多酒店灯光秀(免费\,到 1/3)
 LOCATION:Hotel del Coronado\, 1500 Orange Ave\, Coronado\, CA 92118
 DESCRIPTION:✨ 每 30 分钟一场。\n费用:免费\nhttps://www.sandiego
- family.com/things-to-do/events-calendar/category/285-free
-URL:https://www.sandiegofamily.com/things-to-do/events-calendar/category/28
- 5-free
+ family.com/things-to-do/seasonal-happenings/december-holiday-events-and-wi
+ nter-camps
+URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/decembe
+ r-holiday-events-and-winter-camps
 END:VEVENT
 BEGIN:VEVENT
-UID:balboa-free-tuesday-1215-2026-12-15@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:巴尔博亚公园居民周二免费博物馆
-LOCATION:Balboa Park\, 1549 El Prado\, San Diego\, CA 92101
-DESCRIPTION:🏛️ 圣地亚哥市县居民和现役军人家庭\,周二
- 轮流免费参观园内博物馆。\n费用:免费\nhttps://www.sandiegof
- amily.com/things-to-do/events-calendar/category/285-free
-URL:https://www.sandiegofamily.com/things-to-do/events-calendar/category/28
- 5-free
+UID:eastlake-village-walk-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T020000Z
+DTEND:20261219T040000Z
+SUMMARY:EastLake Village Walk 下雪灯光秀(免费\,最后一个周末)
+LOCATION:EastLake Village Walk\, EastLake Village Walk\, Chula Vista\, CA 9
+ 1914
+DESCRIPTION:❄️ 周五到周日 6 点和 7 点\,孩子领免费观赏眼
+ 镜\,到 12/20。\n费用:免费\nhttps://www.sandiegofamily.com/things-to
+ -do/seasonal-happenings/december-holiday-events-and-winter-camps
+URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/decembe
+ r-holiday-events-and-winter-camps
+END:VEVENT
+BEGIN:VEVENT
+UID:mission-valley-market-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T200000Z
+SUMMARY:Mission Valley 亲子节日市集(免费\,和圣诞老人、格林
+ 奇拍照)
+LOCATION:Nese Kids Care\, 967 Camino Del Rio S\, San Diego\, CA 92108
+DESCRIPTION:🎅 比赛、和圣诞老人和格林奇拍照\,免费。\n费
+ 用:免费\nhttps://timesofsandiego.com/san-diego-events/2026/12/17/san-di
+ ego-weekend-guide-dec-18-20-holiday-home-stretch/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/17/san-diego-weeke
+ nd-guide-dec-18-20-holiday-home-stretch/
+END:VEVENT
+BEGIN:VEVENT
+UID:old-town-posadas-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T010000Z
+DTEND:20261220T030000Z
+SUMMARY:Old Town 州立历史公园 Las Posadas(免费)
+LOCATION:Old Town San Diego State Historic Park\, 4002 Wallace St\, San Die
+ go\, CA 92110
+DESCRIPTION:🕯️ 重现约瑟和玛利亚寻找住处的传统游行\,
+ 免费。\n费用:免费\nhttps://timesofsandiego.com/san-diego-events/202
+ 6/12/17/san-diego-weekend-guide-dec-18-20-holiday-home-stretch/
+URL:https://timesofsandiego.com/san-diego-events/2026/12/17/san-diego-weeke
+ nd-guide-dec-18-20-holiday-home-stretch/
+END:VEVENT
+BEGIN:VEVENT
+UID:sd-bay-parade-lights-1220-2026-12-20@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261221T013000Z
+DTEND:20261221T033000Z
+SUMMARY:圣地亚哥湾灯船游行(免费)
+LOCATION:San Diego Bay\, Shelter Island Dr\, San Diego\, CA 92106
+DESCRIPTION:⛵ 免费观看。\n费用:免费\nhttps://www.sandiegofamily.
+ com/things-to-do/seasonal-happenings/december-holiday-events-and-winter-ca
+ mps
+URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/decembe
+ r-holiday-events-and-winter-camps
 END:VEVENT
 END:VCALENDAR
