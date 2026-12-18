@@ -8,21 +8,55 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:turtle-back-lights-1214-2026-12-14@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART:20261214T220000Z
-DTEND:20261215T020000Z
-SUMMARY:Turtle Back 动物园节日灯光(到 12/31)
+UID:turtle-back-lights-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T220000Z
+DTEND:20261219T020000Z
+SUMMARY:Turtle Back 动物园节日灯光(免费\,到 12/31)
 LOCATION:Turtle Back Zoo\, 560 Northfield Ave\, West Orange\, NJ 07052
-DESCRIPTION:🦒 每晚 5–9 点\;上周来源列为免费入园\,以官
- 网为准。\n费用:免费\nhttps://www.njfamily.com/things-to-do-this-we
- ekend-in-nj-december-11-13-2026/
-URL:https://www.njfamily.com/things-to-do-this-weekend-in-nj-december-11-13
- -2026/
+DESCRIPTION:🦒 每晚 5–9 点\,免费入园看灯。\n费用:免费\nht
+ tps://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
+URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
+END:VEVENT
+BEGIN:VEVENT
+UID:smithville-lights-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T223000Z
+DTEND:20261219T013000Z
+SUMMARY:Smithville 湖上圣诞树灯光秀(免费)
+LOCATION:Historic Smithville\, 1 N New York Rd\, Galloway\, NJ 08205
+DESCRIPTION:🎄 120 多棵圣诞树、5 万盏灯漂在湖上。\n费用:
+ 免费\nhttps://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
+URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
+END:VEVENT
+BEGIN:VEVENT
+UID:lsc-pajama-party-2026-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:自由科学中心节日睡衣派对
+LOCATION:Liberty Science Center\, 222 Jersey City Blvd\, Jersey City\, NJ 0
+ 7305
+DESCRIPTION:🛌 节日睡衣派对\,来源列为免费\,到 12/23\;以官
+ 网为准。\n费用:免费\nhttps://www.njfamily.com/the-best-free-things
+ -to-do-in-new-jersey/
+URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
+END:VEVENT
+BEGIN:VEVENT
+UID:morristown-green-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Morristown Green 圣诞节(免费\,到 12/20)
+LOCATION:Morristown Green\, Morristown Green\, Morristown\, NJ 07960
+DESCRIPTION:🚂 免费亲子活动\,见圣诞老人另收费\;最后一个
+ 周末。\n费用:免费\nhttps://www.njfamily.com/the-best-free-things-to
+ -do-in-new-jersey/
+URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
 END:VEVENT
 BEGIN:VEVENT
 UID:nj-state-museum-story-1219-2026-12-19@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261219T150000Z
 DTEND:20261219T170000Z
 SUMMARY:新泽西州立博物馆故事会 + 手工
@@ -35,7 +69,7 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/storytime-craft-a
 END:VEVENT
 BEGIN:VEVENT
 UID:kringle-market-1219-2026-12-19@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261219T160000Z
 DTEND:20261219T180000Z
 SUMMARY:Hillsborough Flounder's 圣诞市集
@@ -47,7 +81,7 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/flounders-annual-
 END:VEVENT
 BEGIN:VEVENT
 UID:mill-race-village-1219-2026-12-19@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261219T160000Z
 DTEND:20261219T180000Z
 SUMMARY:Mount Holly Mill Race 节日村
@@ -58,8 +92,32 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/mill-race-holiday
  -village
 END:VEVENT
 BEGIN:VEVENT
+UID:gfs-holiday-popup-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:Grounds For Sculpture 节日快闪(免费苹果酒热可可)
+LOCATION:Grounds For Sculpture\, 80 Sculptors Way\, Hamilton Township\, NJ 
+ 08619
+DESCRIPTION:☕ 免费苹果酒和热可可。\n费用:免费\nhttps://www.
+ njfamily.com/the-best-free-things-to-do-in-new-jersey/
+URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
+END:VEVENT
+BEGIN:VEVENT
+UID:terhune-workshop-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T170000Z
+DTEND:20261219T190000Z
+SUMMARY:Terhune 果园儿童节日手工(免费)
+LOCATION:Terhune Orchards\, 330 Cold Soil Rd\, Princeton\, NJ 08540
+DESCRIPTION:🍎 讲故事、手工\,有暖气的谷仓里喝热可可。\n
+ 费用:免费\nhttps://www.njfamily.com/the-best-free-things-to-do-in-new-
+ jersey/
+URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
+END:VEVENT
+BEGIN:VEVENT
 UID:njpac-kwanzaa-1219-2026-12-19@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART:20261219T180000Z
 DTEND:20261219T200000Z
 SUMMARY:NJPAC 宽扎节庆典和市集
@@ -71,8 +129,20 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/kwanzaa-festival-
  and-marketplace
 END:VEVENT
 BEGIN:VEVENT
+UID:little-local-wonderland-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Caldwell 小小冬季仙境(0–5 岁\,免费)
+LOCATION:Caldwell\, Caldwell\, NJ 07006
+DESCRIPTION:🧸 给 0–5 岁的节日活动\,哥哥姐姐也欢迎。\n
+ 费用:免费\nhttps://www.njfamily.com/the-best-free-things-to-do-in-new-
+ jersey/
+URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
+END:VEVENT
+BEGIN:VEVENT
 UID:montclair-santa-photos-1219-2026-12-19@noboringweekends
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Montclair Lackawanna 车站免费圣诞老人合影

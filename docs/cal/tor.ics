@@ -8,36 +8,71 @@ X-WR-TIMEZONE:America/Toronto
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:holiday-fair-square-1214-2026-12-14@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:tpl-brush-painting-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:多伦多图书馆中国水墨画
+LOCATION:Toronto Public Library – Albert Campbell\, 496 Birchmount Rd\, S
+ carborough\, ON M1K 1N8
+DESCRIPTION:🖌️ 免费水墨画。\n费用:免费\nhttps://tpl.biblioco
+ mmons.com/events/6ab4155819094f0c69396400
+URL:https://tpl.bibliocommons.com/events/6ab4155819094f0c69396400
+END:VEVENT
+BEGIN:VEVENT
+UID:tbg-ecomarket-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:多伦多植物园节日环保市集(免费)
+LOCATION:Toronto Botanical Garden\, 777 Lawrence Ave E\, North York\, ON M3
+ C 1P2
+DESCRIPTION:🌲 12/18–20\,免费。\n费用:免费\nhttps://www.todocana
+ da.ca/things-to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:holiday-fair-square-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:Sankofa 广场节日集市(免费\,到 12/20)
 LOCATION:Sankofa Square\, 1 Dundas St E\, Toronto\, ON M5B 2R8
-DESCRIPTION:🎡 免费。\n费用:免费\nhttps://www.todocanada.ca/20-fre
- e-things-toronto-december/
-URL:https://www.todocanada.ca/20-free-things-toronto-december/
+DESCRIPTION:🎡 免费。\n费用:免费\nhttps://www.todocanada.ca/things
+ -to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
 END:VEVENT
 BEGIN:VEVENT
-UID:rom-free-tuesday-1215-2026-12-15@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART:20261215T213000Z
-DTEND:20261216T013000Z
-SUMMARY:皇家安大略博物馆第三个周二晚免费
-LOCATION:Royal Ontario Museum\, 100 Queens Park\, Toronto\, ON M5S 2C6
-DESCRIPTION:🦕 每月第三个周二晚上免费。\n费用:免费\nhttps
- ://www.todocanada.ca/20-free-things-toronto-december/
-URL:https://www.todocanada.ca/20-free-things-toronto-december/
+UID:cavalcade-skate-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Nathan Phillips 广场灯光 + 公共溜冰(免费)
+LOCATION:Nathan Phillips Square\, 100 Queen St W\, Toronto\, ON M5H 2N2
+DESCRIPTION:⛸️ 免费\,到 1/7。\n费用:免费\nhttps://www.todocanad
+ a.ca/things-to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
 END:VEVENT
 BEGIN:VEVENT
-UID:show-gallery-holiday-1215-2026-12-15@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:Show Gallery 节日展(免费)
-LOCATION:Show Gallery\, 978 Queen St W\, Toronto\, ON M6J 1H1
-DESCRIPTION:🎨 12/15–1/3\,免费。\n费用:免费\nhttps://www.todocan
- ada.ca/20-free-things-toronto-december/
-URL:https://www.todocanada.ca/20-free-things-toronto-december/
+UID:brick-works-skating-1219-2026-12-19@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Evergreen Brick Works 免费溜冰
+LOCATION:Evergreen Brick Works\, 550 Bayview Ave\, Toronto\, ON M4W 3X8
+DESCRIPTION:⛸️ 12/19 起免费公共溜冰。\n费用:免费\nhttps://w
+ ww.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+END:VEVENT
+BEGIN:VEVENT
+UID:kensington-solstice-1221-2026-12-21@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Kensington Market 冬至节(免费)
+LOCATION:Kensington Market\, Kensington Ave\, Toronto\, ON M5T 2K2
+DESCRIPTION:🔥 冬至夜的社区节日\,免费。\n费用:免费\nhttps:
+ //www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
 END:VEVENT
 END:VCALENDAR

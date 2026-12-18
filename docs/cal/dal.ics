@@ -8,10 +8,22 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:vitruvian-lights-1214-2026-12-14@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:galleria-tree-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T180000Z
+DTEND:20261218T200000Z
+SUMMARY:Galleria Dallas 每日圣诞树点灯秀(免费观看)
+LOCATION:Galleria Dallas\, 13350 Dallas Pkwy\, Dallas\, TX 75240
+DESCRIPTION:🎄 每天 12、2、4、6 点\,冰场边免费看\,到 12/24
+ 。\n费用:免费\nhttps://dfwchild.com/things-to-do-with-kids-in-dfw-thi
+ s-december/
+URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
+END:VEVENT
+BEGIN:VEVENT
+UID:vitruvian-lights-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:Addison Vitruvian 灯光(免费)
 LOCATION:Vitruvian Park\, 3966 Vitruvian Way\, Addison\, TX 75001
 DESCRIPTION:✨ 每晚免费。\n费用:免费\nhttps://dfwchild.com/things
@@ -19,14 +31,36 @@ DESCRIPTION:✨ 每晚免费。\n费用:免费\nhttps://dfwchild.com/things
 URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
 END:VEVENT
 BEGIN:VEVENT
-UID:interlochen-lights-1214-2026-12-14@noboringweekends
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
+UID:interlochen-lights-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
 SUMMARY:阿灵顿 Interlochen 社区圣诞灯(免费\,到 12/25)
 LOCATION:Interlochen neighborhood\, Interlochen\, Arlington\, TX 76012
 DESCRIPTION:🏡 免费。\n费用:免费\nhttps://dfwchild.com/things-to-d
  o-with-kids-in-dfw-this-december/
+URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
+END:VEVENT
+BEGIN:VEVENT
+UID:deerfield-lights-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Plano Deerfield 社区圣诞灯(免费)
+LOCATION:Deerfield subdivision\, Deerfield\, Plano\, TX 75093
+DESCRIPTION:🏡 免费开车看\,到 12/30。\n费用:免费\nhttps://dfwc
+ hild.com/things-to-do-with-kids-in-dfw-this-december/
+URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
+END:VEVENT
+BEGIN:VEVENT
+UID:northpark-holiday-1218-2026-12-18@noboringweekends
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:NorthPark 商场节日季(免费)
+LOCATION:NorthPark Center\, 8687 N Central Expy\, Dallas\, TX 75225
+DESCRIPTION:🎸 木偶剧和圣诞老人演出\,免费。\n费用:免费\n
+ https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
 URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
 END:VEVENT
 END:VCALENDAR
