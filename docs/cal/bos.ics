@@ -57,7 +57,7 @@ BEGIN:VEVENT
 UID:snowport-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261228
 SUMMARY:Seaport Snowport 节日市集(免费\,到 12/27)
 LOCATION:Seaport\, Seaport Blvd\, Boston\, MA 02210
 DESCRIPTION:🛍️ 免费入场。\n费用:免费\nhttps://www.thebostonca
@@ -69,7 +69,7 @@ BEGIN:VEVENT
 UID:holiday-kingdom-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270103
 SUMMARY:Downtown Crossing 动物胡桃夹子装置(免费)
 LOCATION:Downtown Crossing\, Downtown Crossing\, Boston\, MA 02111
 DESCRIPTION:🐻 免费\,到 1/2。\n费用:免费\nhttps://www.thebostonca

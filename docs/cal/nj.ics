@@ -33,7 +33,7 @@ BEGIN:VEVENT
 UID:lsc-pajama-party-2026-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261224
 SUMMARY:自由科学中心节日睡衣派对
 LOCATION:Liberty Science Center\, 222 Jersey City Blvd\, Jersey City\, NJ 0
  7305
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 UID:morristown-green-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
 SUMMARY:Morristown Green 圣诞节(免费\,到 12/20)
 LOCATION:Morristown Green\, Morristown Green\, Morristown\, NJ 07960
 DESCRIPTION:🚂 免费亲子活动\,见圣诞老人另收费\;最后一个

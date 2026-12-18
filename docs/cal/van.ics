@@ -72,7 +72,7 @@ BEGIN:VEVENT
 UID:wesbrook-market-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
 SUMMARY:Wesbrook Village 节日市集(免费\,到 12/20)
 LOCATION:Norman MacKenzie Square\, 3378 Wesbrook Mall\, Vancouver\, BC V6S 
  0B1
@@ -84,7 +84,7 @@ BEGIN:VEVENT
 UID:gingerbread-lane-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261229
 SUMMARY:凯悦酒店姜饼街(免费\,到 12/28)
 LOCATION:Hyatt Regency Vancouver\, 655 Burrard St\, Vancouver\, BC V6C 2R7
 DESCRIPTION:🍪 免费。\n费用:免费\nhttps://dailyhive.com/vancouver/
@@ -95,7 +95,7 @@ BEGIN:VEVENT
 UID:robson-rink-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270301
 SUMMARY:Robson 广场溜冰场(自带冰鞋免费)
 LOCATION:Robson Square\, 800 Robson St\, Vancouver\, BC V6Z 3B7
 DESCRIPTION:⛸️ 开到 2/28。\n费用:免费\nhttps://dailyhive.com/van
