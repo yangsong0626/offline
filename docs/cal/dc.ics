@@ -23,7 +23,7 @@ BEGIN:VEVENT
 UID:willard-caroling-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261224
 SUMMARY:Willard 酒店每晚圣诞颂歌(免费\,到 12/23)
 LOCATION:The Willard InterContinental\, 1401 Pennsylvania Ave NW\, Washingt
  on\, DC 20004
@@ -37,7 +37,7 @@ BEGIN:VEVENT
 UID:union-station-market-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
 SUMMARY:联合车站大厅节日市集(免费\,到 12/20)
 LOCATION:Union Station\, 50 Massachusetts Ave NE\, Washington\, DC 20002
 DESCRIPTION:🛍️ 40 多个摊位和现场音乐。\n费用:免费\nhttps
@@ -48,7 +48,7 @@ BEGIN:VEVENT
 UID:ellipse-holidays-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270101
 SUMMARY:白宫椭圆草坪节日(免费\,到 12/31)
 LOCATION:President's Park\, President's Park\, Washington\, DC 20500
 DESCRIPTION:🚂 国家圣诞树和 50 州小火车。\n费用:免费\nhttp

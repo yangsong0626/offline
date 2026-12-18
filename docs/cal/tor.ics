@@ -23,7 +23,7 @@ BEGIN:VEVENT
 UID:tbg-ecomarket-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
 SUMMARY:多伦多植物园节日环保市集(免费)
 LOCATION:Toronto Botanical Garden\, 777 Lawrence Ave E\, North York\, ON M3
  C 1P2
@@ -35,7 +35,7 @@ BEGIN:VEVENT
 UID:holiday-fair-square-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261221
 SUMMARY:Sankofa 广场节日集市(免费\,到 12/20)
 LOCATION:Sankofa Square\, 1 Dundas St E\, Toronto\, ON M5B 2R8
 DESCRIPTION:🎡 免费。\n费用:免费\nhttps://www.todocanada.ca/things
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 UID:cavalcade-skate-1218-2026-12-18@noboringweekends
 DTSTAMP:20261218T000000Z
 DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270108
 SUMMARY:Nathan Phillips 广场灯光 + 公共溜冰(免费)
 LOCATION:Nathan Phillips Square\, 100 Queen St W\, Toronto\, ON M5H 2N2
 DESCRIPTION:⛸️ 免费\,到 1/7。\n费用:免费\nhttps://www.todocanad

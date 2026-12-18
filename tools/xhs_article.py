@@ -15,7 +15,9 @@ def article(data, ids):
     wk = data["weekend"]
     cities = [data["cities"][k] for k in ids]
     name = "·".join(c["zh"] for c in cities)
-    evs = [e for c in cities for e in c["events"] if wk["start"] <= e["date"] <= wk["end"]]
+    first = max(wk["start"], date.today().isoformat())
+    evs = [dict(e, date=max(e["date"], first)) if e.get("end_date") else e  # multi-day: show from the first day left
+           for c in cities for e in c["events"] if e["date"] <= wk["end"] and (e.get("end_date") or e["date"]) >= first]
     evs.sort(key=lambda e: (e["date"], e["tier"] != "A", e.get("start") or "99"))
     free = sum(e["free"] for e in evs)
     zh = sum(e["tier"] == "A" for e in evs)

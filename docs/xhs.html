@@ -94,7 +94,8 @@ function forAud(x,a){return a==="all"||aud(x)==="all"||aud(x)===a}
 function events(id,a){
   var wk=D.weekend;
   return [].concat.apply([],ids(id).map(function(k){return D.cities[k].events}))
-   .filter(function(e){return e.date>=wk.start&&e.date<=wk.end&&forAud(e,a)})
+   .filter(function(e){return (e.end_date||e.date)>=wk.start&&e.date<=wk.end&&forAud(e,a)})
+   .map(function(e){return e.end_date&&e.date<wk.start?Object.assign({},e,{date:wk.start}):e})
    .sort(function(x,y){return (x.tier>y.tier?1:x.tier<y.tier?-1:0)||x.date.localeCompare(y.date)||x.start.localeCompare(y.start)})
 }
 function today(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
@@ -109,7 +110,7 @@ function seasonItems(id,a){
 function bookItems(id,a){
   var td=today(),cs=ids(id),wk=D.week||D.weekend;
   var sz=(SZ?SZ.items:[]).filter(function(x){return cs.indexOf(x.city)>-1&&x.signup&&x.tips_zh&&x.end>=td&&forAud(x,a)}).map(function(x){return Object.assign({_season:true},x)});
-  var ev=[].concat.apply([],cs.map(function(k){return D.cities[k].events})).filter(function(e){return e.signup&&e.tips_zh&&e.date>=td&&e.date<=wk.end&&forAud(e,a)});
+  var ev=[].concat.apply([],cs.map(function(k){return D.cities[k].events})).filter(function(e){return e.signup&&e.tips_zh&&(e.end_date||e.date)>=td&&e.date<=wk.end&&forAud(e,a)});
   return sz.concat(ev).sort(function(x,y){return (x.start||x.date||"").localeCompare(y.start||y.date||"")})
 }
 function runText(x){return x.start?md(x.start)+"–"+md(x.end):"至 "+md(x.end)}

@@ -112,6 +112,8 @@ def pick_html(e, lang):
 
 def card_html(e, lang):
     t = esc(e.get("start") or L[lang]["tbd"]) + (("<br>" + esc(e["end"])) if e.get("end") else "")
+    if e.get("end_date"):  # multi-day event
+        y, m, d = ymd(e["end_date"]); t += "<br>" + (f"到 {m}/{d}" if lang == "zh" else f"thru {MON[m-1]} {d}")
     cost = L[lang]["free"] if e.get("free") else tx(e, "cost", lang)
     return (f'<article class="card" id="e-{esc(e["id"])}"><div class="when"><span class="d">{md(e["date"])}</span>'
             f'<span class="w">{weekday(e["date"], lang)}</span><span class="t">{t}</span></div><div class="body">'
@@ -130,6 +132,8 @@ def event_ld(e, cid, tz, page, image, lang):
           "inLanguage": L[lang]["lang"], "sameAs": e["url"]}
     if e.get("start") and e.get("end"):
         ld["endDate"] = iso(e["date"], e["end"], tz)
+    if e.get("end_date"):
+        ld["endDate"] = iso(e["end_date"], e.get("end"), tz)
     if e.get("free"):
         ld["offers"] = {"@type": "Offer", "price": 0, "priceCurrency": CURRENCY.get(cid, "USD"),
                         "availability": "https://schema.org/InStock", "url": e["url"]}
@@ -163,7 +167,8 @@ def ics(cid, city, events, stamp):
             out += ["DTSTART:" + utc(s), "DTEND:" + utc(en)]
         else:
             d = datetime.strptime(e["date"], "%Y-%m-%d")
-            out += ["DTSTART;VALUE=DATE:" + d.strftime("%Y%m%d"), "DTEND;VALUE=DATE:" + (d + timedelta(days=1)).strftime("%Y%m%d")]
+            last = datetime.strptime(e.get("end_date") or e["date"], "%Y-%m-%d")  # all-day; multi-day events span to end_date
+            out += ["DTSTART;VALUE=DATE:" + d.strftime("%Y%m%d"), "DTEND;VALUE=DATE:" + (last + timedelta(days=1)).strftime("%Y%m%d")]
         cost = "免费" if e.get("free") else e.get("cost_zh", "")
         out += ["SUMMARY:" + ics_text(e["title_zh"]), "LOCATION:" + ics_text(e["venue"] + ", " + e["address"]),
                 "DESCRIPTION:" + ics_text(f'{e.get("desc_zh","")}\n费用:{cost}\n{e["url"]}'), "URL:" + e["url"], "END:VEVENT"]
