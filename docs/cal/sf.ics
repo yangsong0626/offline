@@ -8,19 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:millbrae-storytime-1220-2026-12-20@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261220T183000Z
-DTEND:20261220T203000Z
-SUMMARY:Millbrae 图书馆国语/粤语故事会
-LOCATION:Millbrae Library\, 1 Library Ave\, Millbrae\, CA 94030
-DESCRIPTION:📖 免费双语故事会。\n费用:免费\nhttps://smcl.bibl
- iocommons.com/events/6b17d29da2cc91003a54dced
-URL:https://smcl.bibliocommons.com/events/6b17d29da2cc91003a54dced
-END:VEVENT
-BEGIN:VEVENT
 UID:los-altos-bilingual-1222-2026-12-22@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261222T210000Z
 DTEND:20261222T230000Z
 SUMMARY:Los Altos 图书馆中英双语亲子故事会
@@ -31,7 +20,7 @@ URL:https://sccl.bibliocommons.com/events/6a56d18488e9bf280030f057
 END:VEVENT
 BEGIN:VEVENT
 UID:calabazas-orchestra-1222-2026-12-22@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261222T213000Z
 DTEND:20261222T233000Z
 SUMMARY:Calabazas 图书馆中乐团(50+ 社区活动)
@@ -42,30 +31,8 @@ DESCRIPTION:🎻 大朋友中乐团\,免费。\n费用:免费\nhttps://sjpl
 URL:https://sjpl.bibliocommons.com/events/6b18b8eb14ad16002cb97b36
 END:VEVENT
 BEGIN:VEVENT
-UID:presidio-card-making-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T210000Z
-DTEND:20261219T000000Z
-SUMMARY:Presidio 做节日贺卡(免费)
-LOCATION:Presidio Field Station\, Presidio\, San Francisco\, CA 94129
-DESCRIPTION:💌 免费。\n费用:免费\nhttps://sf.funcheap.com/category
- /event/event-types/holidays/
-URL:https://sf.funcheap.com/category/event/event-types/holidays/
-END:VEVENT
-BEGIN:VEVENT
-UID:fort-mason-night-market-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T010000Z
-DTEND:20261219T060000Z
-SUMMARY:Fort Mason 节日夜市(免费入场)
-LOCATION:Fort Mason Center\, 2 Marina Blvd\, San Francisco\, CA 94123
-DESCRIPTION:🛍️ 90 多个美食和手作摊位\,免费入场。\n费用
- :免费\nhttps://sf.funcheap.com/category/event/event-types/holidays/
-URL:https://sf.funcheap.com/category/event/event-types/holidays/
-END:VEVENT
-BEGIN:VEVENT
 UID:nights-of-wonder-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261219T020000Z
 DTEND:20261219T050000Z
 SUMMARY:Transamerica 红木公园 Nights of Wonder(免费)
@@ -77,5 +44,28 @@ DESCRIPTION:🎄 红杉下的免费节日市集:12/18 爵士圣诞+圣诞
  oods-dec-10-27/
 URL:https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-u
  nder-the-redwoods-dec-10-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:union-square-winter-walk-1221-2026-12-21@noboringweekends
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T190000Z
+DTEND:20261222T030000Z
+SUMMARY:联合广场 Maiden Lane 欧式圣诞市集(免费)
+LOCATION:Maiden Lane\, Maiden Ln\, San Francisco\, CA 94108
+DESCRIPTION:🛍️ 免费\,开到平安夜。\n费用:免费\nhttps://sf.f
+ uncheap.com/category/event/event-types/holidays/christmas/
+URL:https://sf.funcheap.com/category/event/event-types/holidays/christmas/
+END:VEVENT
+BEGIN:VEVENT
+UID:union-square-tree-eve-1224-2026-12-24@noboringweekends
+DTSTAMP:20261221T000000Z
+DTSTART:20261225T020000Z
+DTEND:20261225T060000Z
+SUMMARY:联合广场大圣诞树平安夜(免费)
+LOCATION:Union Square Park\, 333 Post St\, San Francisco\, CA 94108
+DESCRIPTION:🎄 免费。\n费用:免费\nhttps://sf.funcheap.com/sfs-2026
+ -union-squares-great-holiday-tree-dazzles-2/
+URL:https://sf.funcheap.com/sfs-2026-union-squares-great-holiday-tree-dazzl
+ es-2/
 END:VEVENT
 END:VCALENDAR

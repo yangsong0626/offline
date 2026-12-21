@@ -8,20 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ccc-taichi-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T150000Z
-DTEND:20261218T170000Z
-SUMMARY:华人文化中心:太极课
-LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
-DESCRIPTION:🥋 每周太极课。\n费用:以官网为准\nhttps://chines
- ecultureconnection.org/event/tai-chi-class-%e5%a4%aa%e6%9e%81%e8%af%be-52/
-URL:https://chinesecultureconnection.org/event/tai-chi-class-%e5%a4%aa%e6%9
- e%81%e8%af%be-52/
-END:VEVENT
-BEGIN:VEVENT
 UID:ccc-bookworms-1222-2026-12-22@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261222T150000Z
 DTEND:20261222T170000Z
 SUMMARY:华人文化中心:小书虫故事会
@@ -32,7 +20,7 @@ URL:https://chinesecultureconnection.org/event/busy-bookworms-7/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccc-ornaments-1223-2026-12-23@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261223T200000Z
 DTEND:20261223T220000Z
 SUMMARY:华人文化中心:毛根圣诞挂饰
@@ -42,20 +30,8 @@ DESCRIPTION:🎄 一起做毛根挂饰。\n费用:以官网为准\nhttps://
 URL:https://chinesecultureconnection.org/event/create-for-wellness-11/
 END:VEVENT
 BEGIN:VEVENT
-UID:bpl-taichi-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T143000Z
-DTEND:20261219T163000Z
-SUMMARY:波士顿图书馆 Adams Street 分馆太极气功
-LOCATION:Boston Public Library – Adams Street\, 690 Adams St\, Dorchester
- \, MA 02122
-DESCRIPTION:🥋 免费。\n费用:免费\nhttps://bpl.bibliocommons.com/ev
- ents/6aeba47c96ec3a003adf60c2
-URL:https://bpl.bibliocommons.com/events/6aeba47c96ec3a003adf60c2
-END:VEVENT
-BEGIN:VEVENT
 UID:snowport-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261228
 SUMMARY:Seaport Snowport 节日市集(免费\,到 12/27)
@@ -67,7 +43,7 @@ URL:https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-bo
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-kingdom-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270103
 SUMMARY:Downtown Crossing 动物胡桃夹子装置(免费)
@@ -76,29 +52,5 @@ DESCRIPTION:🐻 免费\,到 1/2。\n费用:免费\nhttps://www.thebostonca
  lendar.com/events/105-magical-things-to-do-in-boston-december-2026
 URL:https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-bo
  ston-december-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:lower-mills-crochet-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T160000Z
-DTEND:20261219T180000Z
-SUMMARY:Lower Mills 图书馆钩针俱乐部
-LOCATION:Boston Public Library – Lower Mills\, 27 Richmond St\, Dorcheste
- r\, MA 02124
-DESCRIPTION:🧶 免费\,认识手作同好。\n费用:免费\nhttps://bpl.
- bibliocommons.com/events/6984c0f93cc3e0c9ecb7498c
-URL:https://bpl.bibliocommons.com/events/6984c0f93cc3e0c9ecb7498c
-END:VEVENT
-BEGIN:VEVENT
-UID:fields-corner-gingerbread-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T190000Z
-DTEND:20261219T210000Z
-SUMMARY:Fields Corner 图书馆做姜饼屋
-LOCATION:Boston Public Library – Fields Corner\, 1520 Dorchester Ave\, Do
- rchester\, MA 02122
-DESCRIPTION:🏠 免费。\n费用:免费\nhttps://bpl.bibliocommons.com/ev
- ents/6b1c09716c2ff6003a144989
-URL:https://bpl.bibliocommons.com/events/6b1c09716c2ff6003a144989
 END:VEVENT
 END:VCALENDAR

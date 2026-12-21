@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:grove-trolley-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261218T190000Z
 DTEND:20261219T040000Z
 SUMMARY:The Grove 免费坐叮当小电车
@@ -21,7 +21,7 @@ URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
 END:VEVENT
 BEGIN:VEVENT
 UID:sparkle-dtla-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261219T010000Z
 DTEND:20261219T050000Z
 SUMMARY:Sparkle DTLA 灯光秀(免费\,到 12/31)
@@ -33,7 +33,7 @@ URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
 END:VEVENT
 BEGIN:VEVENT
 UID:las-posadas-olvera-2026-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261219T023000Z
 DTEND:20261219T043000Z
 SUMMARY:Olvera 街 Las Posadas(免费\,每晚到 12/24)
@@ -41,20 +41,6 @@ LOCATION:Olvera Street\, 125 Paseo de la Plaza\, Los Angeles\, CA 90012
 DESCRIPTION:🪅 墨西哥圣诞传统:6:30 儿童打皮纳塔\,7:15 烛光
  游行。\n费用:免费\nhttps://www.funwithkidsinla.com/post/free-christ
  mas-events-los-angeles-2026
-URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
- 2026
-END:VEVENT
-BEGIN:VEVENT
-UID:la-county-holiday-celebration-2026-2026-12-20@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261220T190000Z
-DTEND:20261220T210000Z
-SUMMARY:洛杉矶县节日庆典演出(免费\,需预约)
-LOCATION:Dorothy Chandler Pavilion\, 135 N Grand Ave\, Los Angeles\, CA 900
- 12
-DESCRIPTION:🎶 11 点和 3 点两场\,免费但要预约(12/8–10 开放
- \,可能已约满)。\n费用:免费\nhttps://www.funwithkidsinla.com/post
- /free-christmas-events-los-angeles-2026
 URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
 END:VEVENT

@@ -8,34 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:georgia-boy-choir-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T000000Z
-DTEND:20261219T020000Z
-SUMMARY:乔治亚男童合唱团圣诞音乐会
-LOCATION:Peachtree Road United Methodist Church\, 3180 Peachtree Rd NE\, At
- lanta\, GA 30305
-DESCRIPTION:🎶 男童合唱团圣诞音乐会。\n费用:以官网为准\
- nhttps://mommypoppins.com/atlanta-kids/event/events/christmas-with-the-geo
- rgia-boy-choir
-URL:https://mommypoppins.com/atlanta-kids/event/events/christmas-with-the-g
- eorgia-boy-choir
-END:VEVENT
-BEGIN:VEVENT
-UID:lawrenceville-lights-2026-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Lawrenceville 开车看灯(免费)
-LOCATION:Lawrenceville\, Lawrenceville\, GA 30046
-DESCRIPTION:🚗 两个周末的免费开车看灯。\n费用:免费\nhttps
- ://mommypoppins.com/atlanta-christmas-and-holiday-free-events-for-kids
-URL:https://mommypoppins.com/atlanta-christmas-and-holiday-free-events-for-
- kids
-END:VEVENT
-BEGIN:VEVENT
 UID:colony-square-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261226
 SUMMARY:Colony Square 每晚圣诞树灯光秀(免费\,到 12/25)
@@ -44,53 +18,5 @@ DESCRIPTION:🎄 每晚免费。\n费用:免费\nhttps://discoveratlanta.co
  m/stories/things-to-do/free-things-to-do-in-december-in-atlanta/
 URL:https://discoveratlanta.com/stories/things-to-do/free-things-to-do-in-d
  ecember-in-atlanta/
-END:VEVENT
-BEGIN:VEVENT
-UID:palmetto-lego-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T160000Z
-DTEND:20261219T180000Z
-SUMMARY:Palmetto 图书馆周六乐高
-LOCATION:Fulton County Library – Palmetto\, 9111 Cascade Palmetto Hwy\, P
- almetto\, GA 30268
-DESCRIPTION:🧱 免费。\n费用:免费\nhttps://fulcolibrary.bibliocommo
- ns.com/events/6a67be8df213992f00c77d4c
-URL:https://fulcolibrary.bibliocommons.com/events/6a67be8df213992f00c77d4c
-END:VEVENT
-BEGIN:VEVENT
-UID:peachtree-origami-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:Peachtree 图书馆折纸
-LOCATION:Fulton County Library – Peachtree\, 1315 Peachtree St NE\, Atlan
- ta\, GA 30309
-DESCRIPTION:🦢 免费。\n费用:免费\nhttps://fulcolibrary.bibliocommo
- ns.com/events/6b0dac7a6aa6bd003a315fa2
-URL:https://fulcolibrary.bibliocommons.com/events/6b0dac7a6aa6bd003a315fa2
-END:VEVENT
-BEGIN:VEVENT
-UID:grinch-mall-of-georgia-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Mall of Georgia 草坪上的格林奇(免费)
-LOCATION:Mall of Georgia\, 3333 Buford Dr\, Buford\, GA 30519
-DESCRIPTION:💚 免费。\n费用:免费\nhttps://mommypoppins.com/atlanta
- -christmas-and-holiday-free-events-for-kids
-URL:https://mommypoppins.com/atlanta-christmas-and-holiday-free-events-for-
- kids
-END:VEVENT
-BEGIN:VEVENT
-UID:brookhaven-holidays-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:Brookhaven 公园节日活动
-LOCATION:Brookhaven Park\, 4158 Peachtree Rd NE\, Brookhaven\, GA 30319
-DESCRIPTION:🎄 公园节日活动。\n费用:以官网为准\nhttps://mom
- mypoppins.com/atlanta-kids/event/events/holidays-in-the-haven
-URL:https://mommypoppins.com/atlanta-kids/event/events/holidays-in-the-have
- n
 END:VEVENT
 END:VCALENDAR

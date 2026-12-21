@@ -1537,6 +1537,10 @@
 40.76428,
 -73.97302
 ],
+"nyc|Fort Greene Park, Brooklyn, NY 11205": [
+40.69058,
+-73.97419
+],
 "nyc|Grand Army Plaza, Brooklyn, NY 11238": [
 40.67415,
 -73.97088
@@ -1581,9 +1585,17 @@
 40.75701,
 -73.98597
 ],
+"nyc|Tompkins Ave & Chestnut Ave, Staten Island, NY 10305": [
+40.58346,
+-74.1496
+],
 "nyc|Union Square, New York, NY 10003": [
 40.73607,
 -73.99019
+],
+"nyc|Van Cortlandt Park, Bronx, NY 10471": [
+40.88946,
+-73.89849
 ],
 "nyc|W 125th St & Marginal St, New York, NY 10027": [
 40.71273,
@@ -2128,6 +2140,10 @@
 "sf|Irving St & 22nd Ave, San Francisco, CA 94122": [
 37.76342,
 -122.48034
+],
+"sf|Maiden Ln, San Francisco, CA 94108": [
+37.78834,
+-122.40437
 ],
 "sf|Market St & Montgomery St, San Francisco, CA 94104": [
 37.78918,

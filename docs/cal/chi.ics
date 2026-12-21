@@ -8,20 +8,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:cpl-chinatown-film-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T203000Z
-DTEND:20261218T223000Z
-SUMMARY:芝加哥图书馆华埠分馆中文电影《和你在一起》
-LOCATION:Chicago Public Library – Chinatown\, 2100 S Wentworth Ave\, Chic
- ago\, IL 60616
-DESCRIPTION:🎬 陈凯歌《和你在一起》\,免费。\n费用:免费\n
- https://chipublib.bibliocommons.com/events/6af74c470ad4ed003a02f29a
-URL:https://chipublib.bibliocommons.com/events/6af74c470ad4ed003a02f29a
-END:VEVENT
-BEGIN:VEVENT
 UID:garfield-ridge-mahjong-1223-2026-12-23@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261223T183000Z
 DTEND:20261223T203000Z
 SUMMARY:Garfield Ridge 图书馆学打麻将
@@ -33,7 +21,7 @@ URL:https://chipublib.bibliocommons.com/events/6adb935e901b02002cc4a4f9
 END:VEVENT
 BEGIN:VEVENT
 UID:christkindlmarket-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261225
 SUMMARY:Daley 广场圣诞市集(免费入场\,到 12/24)
@@ -42,44 +30,5 @@ DESCRIPTION:🇩🇪 免费入场。\n费用:免费\nhttps://www.choosechic
  ago.com/blog/free-cheap/10-free-things-to-do-in-chicago/
 URL:https://www.choosechicago.com/blog/free-cheap/10-free-things-to-do-in-c
  hicago/
-END:VEVENT
-BEGIN:VEVENT
-UID:gallagher-winterland-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261219
-SUMMARY:Wrigleyville Winterland(免费入场)
-LOCATION:Gallagher Way\, 3637 N Clark St\, Chicago\, IL 60613
-DESCRIPTION:⛸️ 部分项目另收费。\n费用:免费\nhttps://blockcl
- ubchicago.org/2026/12/03/26-things-to-do-in-chicago-this-weekend-tree-ligh
- tings-winter-wonderlands-and-more/
-URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
- -weekend-tree-lightings-winter-wonderlands-and-more/
-END:VEVENT
-BEGIN:VEVENT
-UID:merit-wonderful-world-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T160000Z
-DTEND:20261219T180000Z
-SUMMARY:Merit 音乐学校多元文化节日庆典(免费)
-LOCATION:Merit School of Music\, 38 S Peoria St\, Chicago\, IL 60607
-DESCRIPTION:🌍 免费多元文化节日音乐会。\n费用:免费\nhttps
- ://mommypoppins.com/chicago-kids/event/events/wonderful-world-a-free-multi
- cultural-holi
-URL:https://mommypoppins.com/chicago-kids/event/events/wonderful-world-a-fr
- ee-multicultural-holi
-END:VEVENT
-BEGIN:VEVENT
-UID:navy-pier-fireworks-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261220
-SUMMARY:海军码头冬季烟花(免费\,周六)
-LOCATION:Navy Pier\, 600 E Grand Ave\, Chicago\, IL 60611
-DESCRIPTION:🎆 免费。\n费用:免费\nhttps://blockclubchicago.org/202
- 6/12/03/26-things-to-do-in-chicago-this-weekend-tree-lightings-winter-wond
- erlands-and-more/
-URL:https://blockclubchicago.org/2026/12/03/26-things-to-do-in-chicago-this
- -weekend-tree-lightings-winter-wonderlands-and-more/
 END:VEVENT
 END:VCALENDAR

@@ -8,33 +8,8 @@ X-WR-TIMEZONE:America/Vancouver
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ccm-winter-solstice-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T170000Z
-DTEND:20261219T230000Z
-SUMMARY:华人博物馆冬至家庭日(做汤圆)
-LOCATION:Chinese Canadian Museum\, 555 Columbia St\, Vancouver\, BC V6A 4H5
-DESCRIPTION:🥣 冬至故事、手工和汤圆。\n费用:以官网为准\
- nhttps://www.chinesecanadianmuseum.ca/program/winter-solstice-at-the-museu
- m/
-URL:https://www.chinesecanadianmuseum.ca/program/winter-solstice-at-the-mus
- eum/
-END:VEVENT
-BEGIN:VEVENT
-UID:vpl-lao-yu-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T180000Z
-DTEND:20261219T200000Z
-SUMMARY:温哥华图书馆中文对谈:对话老余
-LOCATION:Vancouver Public Library – Central\, 350 W Georgia St\, Vancouve
- r\, BC V6B 6B1
-DESCRIPTION:🗣️ 中文对谈:人生的另一种可能\,免费。\n费
- 用:免费\nhttps://vpl.bibliocommons.com/events/6afd072c4653e9002c38e460
-URL:https://vpl.bibliocommons.com/events/6afd072c4653e9002c38e460
-END:VEVENT
-BEGIN:VEVENT
 UID:richmond-calligraphy-1221-2026-12-21@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261221T210000Z
 DTEND:20261221T230000Z
 SUMMARY:列治文图书馆粤语书法俱乐部
@@ -46,7 +21,7 @@ URL:https://yourlibrary.bibliocommons.com/events/6a74ed00f4e5db3d00c6f3e0
 END:VEVENT
 BEGIN:VEVENT
 UID:vpl-life-salon-1222-2026-12-22@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261222T180000Z
 DTEND:20261222T200000Z
 SUMMARY:温哥华图书馆中文生活沙龙:圣诞吃什么
@@ -57,32 +32,8 @@ DESCRIPTION:🍗 中文生活沙龙\,认识新朋友。\n费用:免费\nhtt
 URL:https://vpl.bibliocommons.com/events/6b08c094bc2a2300335165f4
 END:VEVENT
 BEGIN:VEVENT
-UID:shipyards-skate-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261218T190000Z
-DTEND:20261219T030000Z
-SUMMARY:North Vancouver Shipyards 溜冰广场(免费入场)
-LOCATION:The Shipyards\, 125 Victory Ship Way\, North Vancouver\, BC V7L 0B
- 2
-DESCRIPTION:⛸️ 免费溜冰\,租鞋另收费。\n费用:免费\nhttps:/
- /dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
-URL:https://dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
-END:VEVENT
-BEGIN:VEVENT
-UID:wesbrook-market-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261221
-SUMMARY:Wesbrook Village 节日市集(免费\,到 12/20)
-LOCATION:Norman MacKenzie Square\, 3378 Wesbrook Mall\, Vancouver\, BC V6S 
- 0B1
-DESCRIPTION:🛍️ 免费。\n费用:免费\nhttps://dailyhive.com/vancouv
- er/vancouver-weekend-events-december-18-20
-URL:https://dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
-END:VEVENT
-BEGIN:VEVENT
 UID:gingerbread-lane-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261229
 SUMMARY:凯悦酒店姜饼街(免费\,到 12/28)
@@ -93,7 +44,7 @@ URL:https://dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
 END:VEVENT
 BEGIN:VEVENT
 UID:robson-rink-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270301
 SUMMARY:Robson 广场溜冰场(自带冰鞋免费)

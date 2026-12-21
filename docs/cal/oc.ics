@@ -8,21 +8,8 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:newport-boat-parade-2026-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T023000Z
-DTEND:20261219T043000Z
-SUMMARY:纽波特海滩圣诞灯船游行(12/16–20\,免费)
-LOCATION:Marina Park\, 1600 W Balboa Blvd\, Newport Beach\, CA 92663
-DESCRIPTION:⛵ 每晚 6:30 左右\,Marina Park 是最大的免费观看点
- 。\n费用:免费\nhttps://www.funwithkidsinla.com/post/free-christmas-ev
- ents-los-angeles-2026
-URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
- 2026
-END:VEVENT
-BEGIN:VEVENT
 UID:christmas-market-oc-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270104
 SUMMARY:亨廷顿海滩 Christmas Market OC(免费\,到 1/3)
@@ -33,7 +20,7 @@ URL:https://enjoyorangecounty.com/whats-happening/
 END:VEVENT
 BEGIN:VEVENT
 UID:irvine-park-santas-village-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261231
 SUMMARY:尔湾公园 Santa's Village(免费\,到 12/30)
@@ -42,17 +29,5 @@ DESCRIPTION:🎅 免费\,部分项目另收费。\n费用:免费\nhttps://w
  ww.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026
 URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
-END:VEVENT
-BEGIN:VEVENT
-UID:spectrum-santa-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T200000Z
-DTEND:20261220T000000Z
-SUMMARY:Irvine Spectrum 周末和圣诞老人自拍(免费)
-LOCATION:Irvine Spectrum Center\, 670 Spectrum Center Dr\, Irvine\, CA 9261
- 8
-DESCRIPTION:🤳 周末免费。\n费用:免费\nhttps://enjoyorangecounty.
- com/whats-happening/
-URL:https://enjoyorangecounty.com/whats-happening/
 END:VEVENT
 END:VCALENDAR
