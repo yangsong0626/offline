@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:lyric-jingle-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261218T170000Z
 DTEND:20261219T030000Z
 SUMMARY:Lyric Market Jingle & Mingle(免费\,到 12/31)
@@ -21,7 +21,7 @@ URL:https://www.houstononthecheap.com/houston-picks-december-14-december-17
 END:VEVENT
 BEGIN:VEVENT
 UID:market-street-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261218T233000Z
 DTEND:20261219T033000Z
 SUMMARY:The Woodlands Market Street 灯光秀(免费)
@@ -33,7 +33,7 @@ URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
 END:VEVENT
 BEGIN:VEVENT
 UID:river-oaks-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270101
 SUMMARY:River Oaks 圣诞灯(免费)
@@ -44,68 +44,26 @@ URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
  2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:hcpl-grinch-cookies-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T200000Z
-DTEND:20261219T220000Z
-SUMMARY:Harris 县图书馆 Northwest 分馆《圣诞怪杰》+ 饼干
-LOCATION:Harris County Public Library – Northwest\, 11355 Regency Green D
- r\, Cypress\, TX 77429
-DESCRIPTION:🎬 免费。\n费用:免费\nhttps://hcpl.bibliocommons.com/e
- vents/6af619b4f018c3003343ce56
-URL:https://hcpl.bibliocommons.com/events/6af619b4f018c3003343ce56
+UID:bayou-wellness-1223-2026-12-23@noboringweekends
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Buffalo Bayou 健康步行(免费)
+LOCATION:Buffalo Bayou Park\, Buffalo Bayou Park\, Houston\, TX 77007
+DESCRIPTION:🚶 免费导览步行。\n费用:免费\nhttps://www.houstono
+ nthecheap.com/houston-picks-december-21-december-24-2026/
+URL:https://www.houstononthecheap.com/houston-picks-december-21-december-24
+ -2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:dacamera-young-artists-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T210000Z
-DTEND:20261219T230000Z
-SUMMARY:Evelyn Meador 图书馆 DACAMERA 青年音乐家音乐会
-LOCATION:Harris County Public Library – Evelyn Meador\, 2400 N Meyer Ave\
- , Seabrook\, TX 77586
-DESCRIPTION:🎻 免费。\n费用:免费\nhttps://hcpl.bibliocommons.com/e
- vents/6aff1709d164f314d93cb122
-URL:https://hcpl.bibliocommons.com/events/6aff1709d164f314d93cb122
-END:VEVENT
-BEGIN:VEVENT
-UID:sugar-land-grinch-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261220T000000Z
-DTEND:20261220T020000Z
-SUMMARY:Sugar Land 广场露天《圣诞怪杰》
-LOCATION:Sugar Land Town Square\, Sugar Land Town Square\, Sugar Land\, TX 
- 77479
-DESCRIPTION:🎬 露天电影。\n费用:以官网为准\nhttps://mommypopp
- ins.com/houston-kids/event/events/movies-on-the-square-the-grinch-at-sugar
- -
-URL:https://mommypoppins.com/houston-kids/event/events/movies-on-the-square
- -the-grinch-at-sugar-
-END:VEVENT
-BEGIN:VEVENT
-UID:discovery-green-frozen-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261220T010000Z
-DTEND:20261220T030000Z
-SUMMARY:Discovery Green 露天《冰雪奇缘》
-LOCATION:Discovery Green\, 1500 McKinney St\, Houston\, TX 77010
-DESCRIPTION:🎬 露天电影。\n费用:以官网为准\nhttps://mommypopp
- ins.com/houston-kids/event/events/screen-on-the-green-featuring-frozen-at-
- d
-URL:https://mommypoppins.com/houston-kids/event/events/screen-on-the-green-
- featuring-frozen-at-d
-END:VEVENT
-BEGIN:VEVENT
-UID:hmns-snow-flurry-1220-2026-12-20@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261220T150000Z
-DTEND:20261220T170000Z
-SUMMARY:休斯顿自然科学博物馆人造雪
-LOCATION:Houston Museum of Natural Science\, 5555 Hermann Park Dr\, Houston
- \, TX 77030
-DESCRIPTION:❄️ 博物馆外下雪。\n费用:以官网为准\nhttps://m
- ommypoppins.com/houston-kids/event/events/snow-flurry-at-houston-museum-of
- -natural-
-URL:https://mommypoppins.com/houston-kids/event/events/snow-flurry-at-houst
- on-museum-of-natural-
+UID:cmh-free-christmas-eve-1224-2026-12-24@noboringweekends
+DTSTAMP:20261221T000000Z
+DTSTART:20261224T200000Z
+DTEND:20261224T230000Z
+SUMMARY:休斯顿儿童博物馆平安夜下午免费
+LOCATION:Children's Museum Houston\, 1500 Binz St\, Houston\, TX 77004
+DESCRIPTION:🧒 平安夜下午 2–5 点免费。\n费用:免费\nhttps:/
+ /www.houstononthecheap.com/christmas-eve-in-houston/
+URL:https://www.houstononthecheap.com/christmas-eve-in-houston/
 END:VEVENT
 END:VCALENDAR

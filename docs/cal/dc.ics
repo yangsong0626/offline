@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:usbg-greenings-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
 SUMMARY:美国植物园 Season's Greenings(免费\,到 1/3)
@@ -21,7 +21,7 @@ URL:https://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
 END:VEVENT
 BEGIN:VEVENT
 UID:willard-caroling-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261224
 SUMMARY:Willard 酒店每晚圣诞颂歌(免费\,到 12/23)
@@ -34,19 +34,8 @@ URL:https://mommypoppins.com/washington-dc-kids/christmashanukkah/free-holi
  day-and-christmas-activities-and-events-for-kids-in-dc
 END:VEVENT
 BEGIN:VEVENT
-UID:union-station-market-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261221
-SUMMARY:联合车站大厅节日市集(免费\,到 12/20)
-LOCATION:Union Station\, 50 Massachusetts Ave NE\, Washington\, DC 20002
-DESCRIPTION:🛍️ 40 多个摊位和现场音乐。\n费用:免费\nhttps
- ://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
-URL:https://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
-END:VEVENT
-BEGIN:VEVENT
 UID:ellipse-holidays-1218-2026-12-18@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270101
 SUMMARY:白宫椭圆草坪节日(免费\,到 12/31)
@@ -56,21 +45,8 @@ DESCRIPTION:🚂 国家圣诞树和 50 州小火车。\n费用:免费\nhttp
 URL:https://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
 END:VEVENT
 BEGIN:VEVENT
-UID:up-yuhself-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART:20261219T170000Z
-DTEND:20261219T210000Z
-SUMMARY:Silver Spring Up Yuhself 节日市集 + 玩具募捐(免费)
-LOCATION:Silver Spring\, Silver Spring\, MD 20910
-DESCRIPTION:🎁 本地摊位和玩具募捐\,免费。\n费用:免费\nhtt
- ps://www.kidfriendlydc.com/2026/12/17/the-weekend-round-up-december-18-20-
- 4/
-URL:https://www.kidfriendlydc.com/2026/12/17/the-weekend-round-up-december-
- 18-20-4/
-END:VEVENT
-BEGIN:VEVENT
 UID:national-harbor-tree-1219-2026-12-19@noboringweekends
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART:20261219T223000Z
 DTEND:20261220T003000Z
 SUMMARY:National Harbor 圣诞树灯光秀 + 周六烟花
@@ -81,18 +57,5 @@ DESCRIPTION:🎆 60 英尺圣诞树每晚灯光秀\,周六 5:30 后有烟
  vents-for-kids-in-dc
 URL:https://mommypoppins.com/washington-dc-kids/christmashanukkah/free-holi
  day-and-christmas-activities-and-events-for-kids-in-dc
-END:VEVENT
-BEGIN:VEVENT
-UID:wheaton-ice-show-1220-2026-12-20@noboringweekends
-DTSTAMP:20261218T000000Z
-DTSTART;VALUE=DATE:20261220
-DTEND;VALUE=DATE:20261221
-SUMMARY:Wheaton 冰场冬季花样滑冰表演(免费)
-LOCATION:Wheaton Ice Arena\, 11717 Orebaugh Ave\, Wheaton\, MD 20902
-DESCRIPTION:⛸️ 本地花滑选手表演\,免费。\n费用:免费\nhttp
- s://www.kidfriendlydc.com/2026/12/17/the-weekend-round-up-december-18-20-4
- /
-URL:https://www.kidfriendlydc.com/2026/12/17/the-weekend-round-up-december-
- 18-20-4/
 END:VEVENT
 END:VCALENDAR
