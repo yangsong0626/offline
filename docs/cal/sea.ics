@@ -8,27 +8,146 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:snowflake-lane-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261219T030000Z
-DTEND:20261219T050000Z
-SUMMARY:Bellevue Snowflake Lane(每晚 7 点\,免费)
-LOCATION:Bellevue Collection\, 575 Bellevue Square\, Bellevue\, WA 98004
-DESCRIPTION:❄️ 到 12/24。\n费用:免费\nhttps://www.parentmap.com/t
- hings-to-do/seattle-eastside-holiday-magic-on-a-budget/
-URL:https://www.parentmap.com/things-to-do/seattle-eastside-holiday-magic-o
- n-a-budget/
+UID:wing-luke-eng-0102-2027-01-02@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T201500Z
+SUMMARY:Wing Luke 博物馆:参观百年华人 Eng 家老宅
+LOCATION:Wing Luke Museum\, 719 S King St\, Seattle\, WA 98104
+DESCRIPTION:🏠 参观刚修复的 Eng 家老宅——国际区仅存的
+ 独栋老屋之一\,讲 1930 年代华人家庭如何在排华和红线政
+ 策下安家。票价以官网为准。\n费用:以官网为准\nhttps://w
+ ww.wingluke.org/eventscalendar
+URL:https://www.wingluke.org/eventscalendar
 END:VEVENT
 BEGIN:VEVENT
-UID:lake-wilderness-storywalk-1224-2026-12-24@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-SUMMARY:Lake Wilderness 植物园平安夜故事步道(免费)
-LOCATION:Lake Wilderness Arboretum\, 22520 SE 248th St\, Maple Valley\, WA 
- 98038
-DESCRIPTION:📖 边走边读的绘本步道\,免费。\n费用:免费\nhtt
- ps://www.parentmap.com/seattle-family-holiday-fun-2026/
-URL:https://www.parentmap.com/seattle-family-holiday-fun-2026/
+UID:sammamish-book-0107-2027-01-07@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270107T210000Z
+DTEND:20270107T223000Z
+SUMMARY:Sammamish 图书馆中文读书会(免费)
+LOCATION:Sammamish Library\, 825 228th Ave SE\, Sammamish\, WA 98075
+DESCRIPTION:📚 一起读、一起聊不同的观点\,本月读物可在
+ 图书馆免费借。\n费用:免费\nhttps://kcls.bibliocommons.com/event
+ s/6b11adb3bc2a23003352d433
+URL:https://kcls.bibliocommons.com/events/6b11adb3bc2a23003352d433
+END:VEVENT
+BEGIN:VEVENT
+UID:kidsquest-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T173000Z
+DTEND:20270101T010000Z
+SUMMARY:KidsQuest 儿童博物馆全天跨年
+LOCATION:KidsQuest Children's Museum\, 1116 108th Ave NE\, Bellevue\, WA 98
+ 004
+DESCRIPTION:⏰ 上午 10 点、中午、下午 2 点、4 点四次倒数\,
+ 每小时有活动\,$18。\n费用:$18\nhttps://www.parentmap.com/article/
+ best-events-new-years-with-kids-family-seattle
+URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
+ y-seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:scm-ball-bash-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T230000Z
+SUMMARY:西雅图儿童博物馆中午跨年「彩球派对」
+LOCATION:Seattle Children's Museum\, 305 Harrison St\, Seattle\, WA 98109
+DESCRIPTION:🌈 11 点、12 点、1 点三次落下 1 万个彩球\,DJ 舞
+ 会\,做许愿手链。非会员 $20–22。\n费用:$20–22\nhttps://www
+ .parentmap.com/article/best-events-new-years-with-kids-family-seattle
+URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
+ y-seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:burke-fossil-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T210000Z
+SUMMARY:Burke 博物馆恐龙主题中午跨年
+LOCATION:Burke Museum\, 4300 15th Ave NE\, Seattle\, WA 98105
+DESCRIPTION:🦕 做火山帽和菊石摇铃、挖化石坑\,中午倒数
+ 加恐龙舞会。含在门票内($24 成人 / $16 青少年)。\n费用:
+ 以官网为准\nhttps://www.parentmap.com/article/best-events-new-years-w
+ ith-kids-family-seattle
+URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
+ y-seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:vashon-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T183000Z
+DTEND:20261231T203000Z
+SUMMARY:Vashon 图书馆全年龄中午跨年(免费)
+LOCATION:Vashon Library\, 17210 Vashon Hwy SW\, Vashon\, WA 98070
+DESCRIPTION:🎨 手工和中午倒数\,全年龄。\n费用:免费\nhttps:
+ //kcls.bibliocommons.com/events/search/q=noon
+URL:https://kcls.bibliocommons.com/events/search/q=noon
+END:VEVENT
+BEGIN:VEVENT
+UID:bellevue-night-market-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T230000Z
+DTEND:20270101T050000Z
+SUMMARY:Bellevue 跨年夜市(免费入场)
+LOCATION:Old Main Street\, Main St & 103rd Ave NE\, Bellevue\, WA 98004
+DESCRIPTION:🏮 50 多家本地手作和美食摊位\,免费入场。\n费
+ 用:免费\nhttps://www.parentmap.com/article/best-events-new-years-with-k
+ ids-family-seattle
+URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
+ y-seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:tacoma-light-trail-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T060000Z
+SUMMARY:Tacoma 灯光步道开幕和喷火龙游行
+LOCATION:Tollefson Plaza\, 1501 Pacific Ave\, Tacoma\, WA 98402
+DESCRIPTION:🐉 喷火龙领头的灯光游行\,马戏、手工和舞蹈
+ 表演\;灯光展每晚 5–9 点到 1/17。\n费用:免费\nhttps://www.p
+ arentmap.com/article/best-events-new-years-with-kids-family-seattle
+URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
+ y-seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:des-moines-boat-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T050000Z
+SUMMARY:Des Moines 码头烧许愿船
+LOCATION:Des Moines Marina\, 22307 Dock Ave S\, Des Moines\, WA 98198
+DESCRIPTION:⛵ 把写满愿望的木船点燃送走旧年\,还有棉花糖
+ 和热可可\,$10–25\,5 岁以下免费。\n费用:$10–25\nhttps://www
+ .parentmap.com/article/best-events-new-years-with-kids-family-seattle
+URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
+ y-seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:space-needle-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T073000Z
+DTEND:20261231T082000Z
+SUMMARY:太空针塔跨年无人机和烟花(免费观看)
+LOCATION:Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
+DESCRIPTION:🎆 数百架无人机和烟花秀\,Seattle Center 现场免
+ 费观看\,也可在家看 KING 5 直播。\n费用:免费\nhttps://www.pa
+ rentmap.com/article/best-events-new-years-with-kids-family-seattle
+URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
+ y-seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:wa-parks-free-0101-2027-01-01@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:华盛顿州立公园元旦免费日和徒步(免费)
+LOCATION:Washington State Parks\, Lake Sammamish State Park\, 2000 NW Samma
+ mish Rd\, Issaquah\, WA 98027
+DESCRIPTION:🥾 1/1 免 Discover Pass\,多个州立公园有工作人员
+ 带的元旦徒步和雪鞋徒步。\n费用:免费\nhttps://www.parentmap
+ .com/article/best-events-new-years-with-kids-family-seattle
+URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
+ y-seattle
 END:VEVENT
 END:VCALENDAR

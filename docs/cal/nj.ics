@@ -8,8 +8,21 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:princeton-mandarin-0109-2027-01-09@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270109T163000Z
+DTEND:20270109T170000Z
+SUMMARY:普林斯顿图书馆中文故事时间(免费)
+LOCATION:Princeton Public Library\, 65 Witherspoon St\, Princeton\, NJ 0854
+ 2
+DESCRIPTION:🀄 用中文讲故事、唱儿歌、念童谣\,2 岁以上、
+ 会说中文的孩子\,须家长陪同。\n费用:免费\nhttps://princeto
+ nlibrary.libnet.info/event/17322868
+URL:https://princetonlibrary.libnet.info/event/17322868
+END:VEVENT
+BEGIN:VEVENT
 UID:turtle-back-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261218T220000Z
 DTEND:20261219T020000Z
 SUMMARY:Turtle Back 动物园节日灯光(免费\,到 12/31)
@@ -19,21 +32,8 @@ DESCRIPTION:🦒 每晚 5–9 点\,免费入园看灯。\n费用:免费\nht
 URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
 END:VEVENT
 BEGIN:VEVENT
-UID:lsc-pajama-party-2026-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261224
-SUMMARY:自由科学中心节日睡衣派对
-LOCATION:Liberty Science Center\, 222 Jersey City Blvd\, Jersey City\, NJ 0
- 7305
-DESCRIPTION:🛌 节日睡衣派对\,来源列为免费\,到 12/23\;以官
- 网为准。\n费用:免费\nhttps://www.njfamily.com/the-best-free-things
- -to-do-in-new-jersey/
-URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
-END:VEVENT
-BEGIN:VEVENT
 UID:fairy-tale-winter-1221-2026-12-21@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270103
 SUMMARY:Fairy Tale Forest 冬季仙境(到 1/2)
@@ -46,7 +46,7 @@ URL:https://mommypoppins.com/new-jersey-kids/holidays/30-things-to-do-in-nj
 END:VEVENT
 BEGIN:VEVENT
 UID:nj-state-museum-break-2026-2026-12-22@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261222T170000Z
 DTEND:20261222T200000Z
 SUMMARY:新泽西州立博物馆寒假手工(免费\,到 1/2)
@@ -60,7 +60,7 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/winter-break-drop
 END:VEVENT
 BEGIN:VEVENT
 UID:smithville-lights-1224-2026-12-24@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261224T223000Z
 DTEND:20261225T013000Z
 SUMMARY:Smithville 湖上圣诞树灯光秀(周四到周日\,免费\,到 1/
@@ -71,5 +71,201 @@ DESCRIPTION:🎄 周四到周日开放\,免费。\n费用:免费\nhttps://m
  j
 URL:https://mommypoppins.com/new-jersey-kids/christmashanukkah/30-free-holi
  day-events-nj
+END:VEVENT
+BEGIN:VEVENT
+UID:washington-crossing-1225-2026-12-25@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261225T170000Z
+DTEND:20261225T200000Z
+SUMMARY:华盛顿横渡特拉华河重演(圣诞节\,免费预约)
+LOCATION:Washington Crossing Historic Park\, 1112 River Rd\, Washington Cro
+ ssing\, PA 18977
+DESCRIPTION:🚣 下午 1 点左右渡河\,免费但建议提前登记\,有
+ 免费停车预约和接驳车。\n费用:免费\nhttps://www.washingtoncr
+ ossingpark.org/event/74th-annual-christmas-day-crossing-reenactment
+URL:https://www.washingtoncrossingpark.org/event/74th-annual-christmas-day-
+ crossing-reenactment
+END:VEVENT
+BEGIN:VEVENT
+UID:lsc-winterfest-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T140000Z
+DTEND:20261226T220000Z
+SUMMARY:自由科学中心冬季节(12/26–1/1)
+LOCATION:Liberty Science Center\, 222 Jersey City Blvd\, Jersey City\, NJ 0
+ 7305
+DESCRIPTION:🧦 袜子溜冰场、天文馆节目、每日动物秀\,含
+ 在门票内\,票价以官网为准。\n费用:以官网为准\nhttps://ww
+ w.njfamily.com/things-to-do-this-christmas-weekend-in-nj-2/
+URL:https://www.njfamily.com/things-to-do-this-christmas-weekend-in-nj-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:battle-trenton-250-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T210000Z
+SUMMARY:特伦顿战役 250 周年重演(免费)
+LOCATION:Battle Monument & Mill Hill Park\, 350 N Warren St\, Trenton\, NJ 
+ 08618
+DESCRIPTION:⚔️ 上午 11 点在战役纪念碑第一场、下午 3 点
+ 在 Mill Hill Park(Front St & Broad St)第二场\,近 900 名演员、马
+ 和大炮\,免费。Old Barracks 博物馆全天有特别活动。\n费用
+ :免费\nhttps://www.nj.gov/state/press-2026-1214.shtml
+URL:https://www.nj.gov/state/press-2026-1214.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:brookhollow-lights-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T210000Z
+DTEND:20261227T003000Z
+SUMMARY:Brookhollow 谷仓圣诞灯光秀(最后两晚)
+LOCATION:Brookhollow Barnyard\, Boonton\, NJ 07005
+DESCRIPTION:🐄 12/26、12/27 晚上 4–7:30\,门票 $8.50\,2 岁以下
+ 免费\,12/27 是本季最后一晚。\n费用:$8.50\nhttps://www.njfamily
+ .com/things-to-do-this-christmas-weekend-in-nj-2/
+URL:https://www.njfamily.com/things-to-do-this-christmas-weekend-in-nj-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:battle-princeton-1227-2026-12-27@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261227T140000Z
+DTEND:20261227T180000Z
+SUMMARY:普林斯顿战役重演(免费)
+LOCATION:Princeton Battlefield State Park\, 500 Mercer Rd\, Princeton\, NJ 
+ 08540
+DESCRIPTION:🎖️ 「十天关键战役」250 周年活动之一\,在原
+ 战场重演\,免费。\n费用:免费\nhttps://www.nj.gov/state/press-202
+ 6-1214.shtml
+URL:https://www.nj.gov/state/press-2026-1214.shtml
+END:VEVENT
+BEGIN:VEVENT
+UID:bergen-zoo-ice-1227-2026-12-27@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261227T230000Z
+DTEND:20261228T010000Z
+SUMMARY:卑尔根县动物园冰雕之夜
+LOCATION:Bergen County Zoo\, 216 Forest Ave\, Paramus\, NJ 07652
+DESCRIPTION:🧊 Zoo Lights 期间的冰雕之夜\,票价以官网为准。
+ \n费用:以官网为准\nhttps://www.njkidsonline.com/events
+URL:https://www.njkidsonline.com/events
+END:VEVENT
+BEGIN:VEVENT
+UID:bergen-kwanzaa-1227-2026-12-27@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:卑尔根县冬季仙境宽扎节点烛仪式
+LOCATION:Van Saun County Park\, 216 Forest Ave\, Paramus\, NJ 07652
+DESCRIPTION:🕯️ 冬季仙境里的宽扎节点烛仪式\,还有现场
+ 音乐、户外滑冰、碰碰车和旋转木马。时间和费用以官
+ 网为准。\n费用:以官网为准\nhttps://www.njfamily.com/things-to-d
+ o-this-christmas-weekend-in-nj-2/
+URL:https://www.njfamily.com/things-to-do-this-christmas-weekend-in-nj-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:edison-noon-1229-2026-12-29@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261229T160000Z
+DTEND:20261229T170000Z
+SUMMARY:Edison 图书馆中午跨年派对(免费)
+LOCATION:Edison Public Library\, 340 Plainfield Ave\, Edison\, NJ 08817
+DESCRIPTION:🎉 图书馆提前过中午跨年\,适合小朋友。\n费用
+ :免费\nhttps://edisonpl.libnet.info/events
+URL:https://edisonpl.libnet.info/events
+END:VEVENT
+BEGIN:VEVENT
+UID:hillsborough-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T160000Z
+DTEND:20261231T170000Z
+SUMMARY:Hillsborough 图书馆「Happy Noon Year」(免费)
+LOCATION:Somerset County Library – Hillsborough\, 379 S Branch Rd\, Hills
+ borough\, NJ 08844
+DESCRIPTION:🥂 手工、游戏和起泡苹果汁\,倒数到中午\,全年
+ 龄。\n费用:免费\nhttps://sclsnj.libnet.info/event/17506189
+URL:https://sclsnj.libnet.info/event/17506189
+END:VEVENT
+BEGIN:VEVENT
+UID:first-night-morris-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T213000Z
+DTEND:20261231T050000Z
+SUMMARY:莫里斯县 First Night 无酒精跨年
+LOCATION:Downtown Morristown\, Morristown Green\, Morristown\, NJ 07960
+DESCRIPTION:🎭 20 多个场地 80 多场演出:恐龙秀、乐高、魔
+ 术、喜剧和音乐\,零点倒数\,无酒精。门票(徽章)以官网
+ 为准。\n费用:以官网为准\nhttps://mommypoppins.com/new-jersey-kid
+ s/holidays/where-to-celebrate-new-years-eve-with-kids-in-new-jersey
+URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
+ w-years-eve-with-kids-in-new-jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:battleship-fireworks-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T230000Z
+DTEND:20270101T010000Z
+SUMMARY:新泽西号战舰早场跨年烟花
+LOCATION:Battleship New Jersey\, 100 Clinton St\, Camden\, NJ 08103
+DESCRIPTION:🚢 在历史战舰甲板上看特拉华河上的烟花\,6 点
+ 早场适合带孩子。票价以官网为准。\n费用:以官网为准\n
+ https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-new-y
+ ears-eve-with-kids-in-new-jersey
+URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
+ w-years-eve-with-kids-in-new-jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:hammonton-blueberry-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T033000Z
+DTEND:20261231T051500Z
+SUMMARY:Hammonton 大蓝莓落下跨年(免费)
+LOCATION:Downtown Hammonton\, Bellevue Ave\, Hammonton\, NJ 08037
+DESCRIPTION:🫐 热可可、音乐、跳舞\,零点落下巨型蓝莓再
+ 放烟花\,免费。\n费用:免费\nhttps://mommypoppins.com/new-jersey-k
+ ids/holidays/where-to-celebrate-new-years-eve-with-kids-in-new-jersey
+URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
+ w-years-eve-with-kids-in-new-jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:edelman-asteroid-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Edelman 化石公园「小行星落下」跨年
+LOCATION:Edelman Fossil Park & Museum\, 200 Mullica Hill Rd\, Mantua\, NJ 0
+ 8062
+DESCRIPTION:☄️ 不落球\,中午把一颗「小行星」砸进化石坑
+ \,3–10 岁。时间和票价以官网为准。\n费用:以官网为准\n
+ https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-new-y
+ ears-eve-with-kids-in-new-jersey
+URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
+ w-years-eve-with-kids-in-new-jersey
+END:VEVENT
+BEGIN:VEVENT
+UID:sopac-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:SOPAC 摇滚小剧场中午跨年
+LOCATION:SOPAC\, 1 SOPAC Way\, South Orange\, NJ 07079
+DESCRIPTION:🎸 1–7 岁的摇滚跨年派对\;早上 South Orange 公共
+ 图书馆还有免费故事时间。时间和票价以官网为准。\n费
+ 用:以官网为准\nhttps://www.njfamily.com/heres-where-to-spend-your-ne
+ w-years-eve-in-new-jersey/
+URL:https://www.njfamily.com/heres-where-to-spend-your-new-years-eve-in-new
+ -jersey/
+END:VEVENT
+BEGIN:VEVENT
+UID:casino-pier-first-night-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Seaside Heights 码头 First Night(免费)
+LOCATION:Casino Pier\, 800 Ocean Terrace\, Seaside Heights\, NJ 08751
+DESCRIPTION:🎆 下午 4:30 气球雨\,5 点烟花(视天气)\,免费。\n
+ 费用:免费\nhttps://mommypoppins.com/new-jersey-kids/holidays/where-to-
+ celebrate-new-years-eve-with-kids-in-new-jersey
+URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
+ w-years-eve-with-kids-in-new-jersey
 END:VEVENT
 END:VCALENDAR

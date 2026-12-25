@@ -8,31 +8,68 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:los-altos-bilingual-1222-2026-12-22@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261222T210000Z
-DTEND:20261222T230000Z
-SUMMARY:Los Altos 图书馆中英双语亲子故事会
+UID:los-altos-mandarin-1229-2026-12-29@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261229T210000Z
+DTEND:20261229T213000Z
+SUMMARY:Los Altos 图书馆中英双语亲子故事时间(免费)
 LOCATION:Los Altos Library\, 13 S San Antonio Rd\, Los Altos\, CA 94022
-DESCRIPTION:📖 免费。\n费用:免费\nhttps://sccl.bibliocommons.com/e
- vents/6a56d18488e9bf280030f057
-URL:https://sccl.bibliocommons.com/events/6a56d18488e9bf280030f057
+DESCRIPTION:📖 中英双语讲故事、唱歌和律动\,注重早期读
+ 写。\n费用:免费\nhttps://sccl.bibliocommons.com/events/6a56d18488e9b
+ f280030f058
+URL:https://sccl.bibliocommons.com/events/6a56d18488e9bf280030f058
 END:VEVENT
 BEGIN:VEVENT
-UID:calabazas-orchestra-1222-2026-12-22@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261222T213000Z
-DTEND:20261222T233000Z
-SUMMARY:Calabazas 图书馆中乐团(50+ 社区活动)
-LOCATION:San José Public Library – Calabazas\, 1230 S Blaney Ave\, San J
- ose\, CA 95129
-DESCRIPTION:🎻 大朋友中乐团\,免费。\n费用:免费\nhttps://sjpl
- .bibliocommons.com/events/6b18b8eb14ad16002cb97b36
-URL:https://sjpl.bibliocommons.com/events/6b18b8eb14ad16002cb97b36
+UID:milpitas-teacup-0102-2027-01-02@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270102T230000Z
+DTEND:20270103T003000Z
+SUMMARY:Milpitas 图书馆春节茶杯画(小羊和梅花)
+LOCATION:Milpitas Library\, 160 N Main St\, Milpitas\, CA 95035
+DESCRIPTION:🐑 学简单的国画技法\,在茶杯上画吉祥小羊和
+ 梅花\,迎接羊年。\n费用:免费\nhttps://sccl.bibliocommons.com/eve
+ nts/6b19ac31c3c08a00336ac969
+URL:https://sccl.bibliocommons.com/events/6b19ac31c3c08a00336ac969
+END:VEVENT
+BEGIN:VEVENT
+UID:aam-mahjong-1227-2026-12-27@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261227T183000Z
+DTEND:20261227T203000Z
+SUMMARY:亚洲艺术博物馆麻将日(Sundays at the Asian)
+LOCATION:Asian Art Museum\, 200 Larkin St\, San Francisco\, CA 94102
+DESCRIPTION:🀄 周日家庭活动\,一起学打麻将。是否含在门
+ 票内以官网为准。\n费用:以官网为准\nhttps://calendar.asianar
+ t.org/
+URL:https://calendar.asianart.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:aam-bell-ringing-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T210000Z
+DTEND:20261231T220000Z
+SUMMARY:亚洲艺术博物馆第 41 届日本新年敲钟仪式
+LOCATION:Asian Art Museum\, 200 Larkin St\, San Francisco\, CA 94102
+DESCRIPTION:🔔 日本除夕「除夜之钟」传统\,大家轮流敲响
+ 大钟送走旧年。费用以官网为准。\n费用:以官网为准\nhtt
+ ps://calendar.asianart.org/
+URL:https://calendar.asianart.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:aam-free-sunday-0103-2027-01-03@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270103T183000Z
+DTEND:20270103T203000Z
+SUMMARY:亚洲艺术博物馆每月第一个周日免费 + Ruth Asawa 日
+LOCATION:Asian Art Museum\, 200 Larkin St\, San Francisco\, CA 94102
+DESCRIPTION:🎨 每月第一个周日免费入馆\,下午 2 点有纪念
+ 日裔艺术家 Ruth Asawa 的活动。\n费用:免费\nhttps://calendar.a
+ sianart.org/
+URL:https://calendar.asianart.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:nights-of-wonder-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261219T020000Z
 DTEND:20261219T050000Z
 SUMMARY:Transamerica 红木公园 Nights of Wonder(免费)
@@ -46,26 +83,67 @@ URL:https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-u
  nder-the-redwoods-dec-10-27/
 END:VEVENT
 BEGIN:VEVENT
-UID:union-square-winter-walk-1221-2026-12-21@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261221T190000Z
-DTEND:20261222T030000Z
-SUMMARY:联合广场 Maiden Lane 欧式圣诞市集(免费)
-LOCATION:Maiden Lane\, Maiden Ln\, San Francisco\, CA 94108
-DESCRIPTION:🛍️ 免费\,开到平安夜。\n费用:免费\nhttps://sf.f
- uncheap.com/category/event/event-types/holidays/christmas/
-URL:https://sf.funcheap.com/category/event/event-types/holidays/christmas/
+UID:badm-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T220000Z
+SUMMARY:湾区探索博物馆中午跨年
+LOCATION:Bay Area Discovery Museum\, 557 McReynolds Rd\, Sausalito\, CA 949
+ 65
+DESCRIPTION:🎉 中午倒数、落球和 DJ 舞会\,门票约 $25–28\,
+ 以官网为准。\n费用:以官网为准\nhttps://mommypoppins.com/san-f
+ rancisco-bay-area-kids/event/events/noon-years-eve-at-bay-area-discovery-m
+ useum
+URL:https://mommypoppins.com/san-francisco-bay-area-kids/event/events/noon-
+ years-eve-at-bay-area-discovery-museum
 END:VEVENT
 BEGIN:VEVENT
-UID:union-square-tree-eve-1224-2026-12-24@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261225T020000Z
-DTEND:20261225T060000Z
-SUMMARY:联合广场大圣诞树平安夜(免费)
-LOCATION:Union Square Park\, 333 Post St\, San Francisco\, CA 94108
-DESCRIPTION:🎄 免费。\n费用:免费\nhttps://sf.funcheap.com/sfs-2026
- -union-squares-great-holiday-tree-dazzles-2/
-URL:https://sf.funcheap.com/sfs-2026-union-squares-great-holiday-tree-dazzl
- es-2/
+UID:thrive-city-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T173000Z
+DTEND:20261231T203000Z
+SUMMARY:Chase Center Thrive City 中午跨年摇滚音乐会(免费)
+LOCATION:Thrive City at Chase Center\, 1 Warriors Way\, San Francisco\, CA 
+ 94158
+DESCRIPTION:🎸 Rock & Roll Playhouse 亲子音乐会、手工、零食和
+ 中午倒数\,需登记。\n费用:免费\nhttps://sf.funcheap.com/2026/12
+ /31/
+URL:https://sf.funcheap.com/2026/12/31/
+END:VEVENT
+BEGIN:VEVENT
+UID:pleasant-hill-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T190000Z
+DTEND:20261231T210000Z
+SUMMARY:Pleasant Hill 市中心中午跨年(免费)
+LOCATION:Downtown Pleasant Hill\, 60 Crescent Dr\, Pleasant Hill\, CA 94523
+DESCRIPTION:🎈 气球雨、面部彩绘、气球造型和手工桌。\n
+ 费用:免费\nhttps://sf.funcheap.com/2026/12/31/
+URL:https://sf.funcheap.com/2026/12/31/
+END:VEVENT
+BEGIN:VEVENT
+UID:sf-nye-fireworks-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T073000Z
+DTEND:20261231T082000Z
+SUMMARY:旧金山湾跨年烟花(免费观看)
+LOCATION:Embarcadero\, Embarcadero & Market St\, San Francisco\, CA 94105
+DESCRIPTION:🎆 零点在湾上放烟花\,Embarcadero 沿岸免费观看\;
+ 跨年夜 SF Bay Ferry 免费。\n费用:免费\nhttps://sf.funcheap.com/2
+ 026/12/31/
+URL:https://sf.funcheap.com/2026/12/31/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-first-day-hike-sf-0101-2027-01-01@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:加州州立公园元旦徒步(湾区\,免费)
+LOCATION:California State Parks (Bay Area)\, Mount Diablo State Park\, 96 M
+ itchell Canyon Rd\, Clayton\, CA 94517
+DESCRIPTION:🥾 元旦全州 80 多场免费导览徒步\,在官网按地
+ 区找湾区的公园\;停车费照常。\n费用:免费\nhttps://www.park
+ s.ca.gov/?page_id=30737
+URL:https://www.parks.ca.gov/?page_id=30737
 END:VEVENT
 END:VCALENDAR

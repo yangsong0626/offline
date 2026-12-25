@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:del-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261219T010000Z
 DTEND:20261219T050000Z
 SUMMARY:科罗纳多酒店灯光秀(免费\,到 1/3)
@@ -19,5 +19,100 @@ DESCRIPTION:✨ 每 30 分钟一场。\n费用:免费\nhttps://www.sandiego
  nter-camps
 URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/decembe
  r-holiday-events-and-winter-camps
+END:VEVENT
+BEGIN:VEVENT
+UID:history-center-light-1225-2026-12-25@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270104
+SUMMARY:圣地亚哥历史中心「Let There Be Light」(建议捐款)
+LOCATION:San Diego History Center\, 1649 El Prado\, San Diego\, CA 92101
+DESCRIPTION:💡 全年龄免费活动\,建议捐款入场\,到 1/3。\n费
+ 用:免费\nhttps://www.sandiego.org/plan-your-trip/plan-by-season/holiday
+ s/free-holiday-activities
+URL:https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-ho
+ liday-activities
+END:VEVENT
+BEGIN:VEVENT
+UID:malcolm-x-kwanzaa-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T220000Z
+DTEND:20261227T000000Z
+SUMMARY:Malcolm X 图书馆宽扎节庆祝(免费)
+LOCATION:Valencia Park/Malcolm X Library\, 5148 Market St\, San Diego\, CA 
+ 92114
+DESCRIPTION:🥁 诗歌朗诵、现场音乐、舞蹈和茶点\,宽扎节
+ 「团结」日。\n费用:免费\nhttps://www.sandiego.org/plan-your-trip
+ /plan-by-season/holidays/free-holiday-activities
+URL:https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-ho
+ liday-activities
+END:VEVENT
+BEGIN:VEVENT
+UID:spreckels-organ-1227-2026-12-27@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261227T220000Z
+DTEND:20261227T230000Z
+SUMMARY:巴尔博亚公园 Spreckels 管风琴音乐会(免费)
+LOCATION:Spreckels Organ Pavilion\, 1549 El Prado\, San Diego\, CA 92101
+DESCRIPTION:🎹 世界最大户外管风琴之一的周日免费音乐会
+ 。\n费用:免费\nhttps://www.sandiego.org/plan-your-trip/plan-by-season
+ /holidays/free-holiday-activities
+URL:https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-ho
+ liday-activities
+END:VEVENT
+BEGIN:VEVENT
+UID:new-childrens-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T173000Z
+DTEND:20261231T213000Z
+SUMMARY:新儿童博物馆中午跨年
+LOCATION:The New Children's Museum\, 200 W Island Ave\, San Diego\, CA 9210
+ 1
+DESCRIPTION:🫧 主题手工、面部彩绘和泡泡倒数\,10:30、12:00
+ 、1:30 三次\,含在门票内($17)。\n费用:$17\nhttps://www.sandiegof
+ amily.com/things-to-do/seasonal-happenings/7-ways-to-ring-in-the-new-year-
+ with-your-kids
+URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/7-ways-
+ to-ring-in-the-new-year-with-your-kids
+END:VEVENT
+BEGIN:VEVENT
+UID:alesmith-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T210000Z
+SUMMARY:AleSmith「Glow BIG」中午跨年
+LOCATION:AleSmith Brewing\, 9990 AleSmith Ct\, San Diego\, CA 92126
+DESCRIPTION:🎈 气球雨、手工和表演\,费用以官网为准。\n费
+ 用:以官网为准\nhttps://www.sandiegofamily.com/things-to-do/seasonal-
+ happenings/7-ways-to-ring-in-the-new-year-with-your-kids
+URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/7-ways-
+ to-ring-in-the-new-year-with-your-kids
+END:VEVENT
+BEGIN:VEVENT
+UID:plunge-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T183000Z
+DTEND:20261231T210000Z
+SUMMARY:Belmont Park 泳池中午跨年
+LOCATION:The Plunge at Belmont Park\, 3115 Ocean Front Walk\, San Diego\, C
+ A 92109
+DESCRIPTION:🏊 水上障碍赛、气球雨和面部彩绘\,$30。\n费用
+ :$30\nhttps://www.sandiegofamily.com/things-to-do/seasonal-happenings/7-wa
+ ys-to-ring-in-the-new-year-with-your-kids
+URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/7-ways-
+ to-ring-in-the-new-year-with-your-kids
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-first-day-hike-sd-0101-2027-01-01@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:加州州立公园元旦徒步(圣地亚哥\,免费)
+LOCATION:California State Parks (San Diego)\, Torrey Pines State Natural Re
+ serve\, 12600 N Torrey Pines Rd\, La Jolla\, CA 92037
+DESCRIPTION:🥾 元旦全州 80 多场免费导览徒步\,在官网按地
+ 区找圣地亚哥的公园\;停车费照常。\n费用:免费\nhttps://ww
+ w.parks.ca.gov/?page_id=30737
+URL:https://www.parks.ca.gov/?page_id=30737
 END:VEVENT
 END:VCALENDAR

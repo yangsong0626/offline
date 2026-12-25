@@ -1,44 +1,44 @@
 # 周末不无聊 No Boring Weekends
 
-> 北美华人周末活动指南：15 个城市的亲子和大人周末活动，华人与亚裔社区活动优先，中英双语，每周更新（本期 12/18–12/20，更新于 2026-12-21）。
+> 北美华人周末活动指南：15 个城市的亲子和大人周末活动，华人与亚裔社区活动优先，中英双语，每周更新（本期 12/25–12/27，更新于 2026-12-25）。
 > Weekend events for families and grown-ups in 15 North American cities (festivals, shows, family outings, Chinese/Asian community events), bilingual, updated weekly.
 
 每个城市有固定网址的「本周末」页面，内容每周替换；每个城市还有可订阅的日历（.ics）。活动信息以主办方官网为准。
 Each city has a fixed weekend page that is replaced weekly, plus a subscribable .ics calendar. Check organizers' sites before going.
 
 ## 城市页（中文）
-- [纽约本周末活动](https://noboringweekends.pages.dev/nyc/): 6 个活动，Hudson Yards 免费和圣诞老人拍照(到 12/23)、梅西百货 Santaland(到 12/24)、华盛顿广场平安夜铜管四重奏(免费)
-- [新泽西本周末活动](https://noboringweekends.pages.dev/nj/): 5 个活动，Turtle Back 动物园节日灯光(免费,到 12/31)、自由科学中心节日睡衣派对、Fairy Tale Forest 冬季仙境(到 1/2)
-- [洛杉矶本周末活动](https://noboringweekends.pages.dev/la/): 3 个活动，The Grove 免费坐叮当小电车、Sparkle DTLA 灯光秀(免费,到 12/31)、Olvera 街 Las Posadas(免费,每晚到 12/24)
-- [旧金山湾区本周末活动](https://noboringweekends.pages.dev/sf/): 5 个活动，Los Altos 图书馆中英双语亲子故事会、Calabazas 图书馆中乐团(50+ 社区活动)、Transamerica 红木公园 Nights of Wonder(免费)
-- [西雅图本周末活动](https://noboringweekends.pages.dev/sea/): 2 个活动，Bellevue Snowflake Lane(每晚 7 点,免费)、Lake Wilderness 植物园平安夜故事步道(免费)
-- [波士顿本周末活动](https://noboringweekends.pages.dev/bos/): 4 个活动，华人文化中心:小书虫故事会、华人文化中心:毛根圣诞挂饰、Seaport Snowport 节日市集(免费,到 12/27)
-- [芝加哥本周末活动](https://noboringweekends.pages.dev/chi/): 2 个活动，Garfield Ridge 图书馆学打麻将、Daley 广场圣诞市集(免费入场,到 12/24)
-- [休斯顿本周末活动](https://noboringweekends.pages.dev/hou/): 5 个活动，Lyric Market Jingle & Mingle(免费,到 12/31)、The Woodlands Market Street 灯光秀(免费)、River Oaks 圣诞灯(免费)
-- [达拉斯本周末活动](https://noboringweekends.pages.dev/dal/): 3 个活动，Galleria Dallas 每日圣诞树点灯秀(免费观看)、阿灵顿 Interlochen 社区圣诞灯(免费,到 12/25)、Plano Deerfield 社区圣诞灯(免费)
-- [华盛顿 DC本周末活动](https://noboringweekends.pages.dev/dc/): 4 个活动，美国植物园 Season's Greenings(免费,到 1/3)、Willard 酒店每晚圣诞颂歌(免费,到 12/23)、白宫椭圆草坪节日(免费,到 12/31)
-- [橙县 / 尔湾本周末活动](https://noboringweekends.pages.dev/oc/): 2 个活动，亨廷顿海滩 Christmas Market OC(免费,到 1/3)、尔湾公园 Santa's Village(免费,到 12/30)
-- [圣地亚哥本周末活动](https://noboringweekends.pages.dev/sd/): 1 个活动，科罗纳多酒店灯光秀(免费,到 1/3)
-- [亚特兰大本周末活动](https://noboringweekends.pages.dev/atl/): 1 个活动，Colony Square 每晚圣诞树灯光秀(免费,到 12/25)
-- [多伦多本周末活动](https://noboringweekends.pages.dev/tor/): 2 个活动，Nathan Phillips 广场灯光 + 公共溜冰(免费)、Kensington Market 冬至节(免费)
-- [温哥华本周末活动](https://noboringweekends.pages.dev/van/): 4 个活动，列治文图书馆粤语书法俱乐部、温哥华图书馆中文生活沙龙:圣诞吃什么、凯悦酒店姜饼街(免费,到 12/28)
+- [纽约本周末活动](https://noboringweekends.pages.dev/nyc/): 35 个活动，Ailey 舞团华裔编舞尹悦新作《A Matter of Time》(到 12/30)、《The War We Forgot: Garden of Memory》展(12/30–1/3,免费预约)、布鲁克林儿童博物馆宽扎节(12/26–12/30)
+- [新泽西本周末活动](https://noboringweekends.pages.dev/nj/): 20 个活动，普林斯顿图书馆中文故事时间(免费)、Turtle Back 动物园节日灯光(免费,到 12/31)、Fairy Tale Forest 冬季仙境(到 1/2)
+- [洛杉矶本周末活动](https://noboringweekends.pages.dev/la/): 11 个活动，美国华人历史学会 1 月讲座、The Grove 免费坐叮当小电车、Sparkle DTLA 灯光秀(免费,到 12/31)
+- [旧金山湾区本周末活动](https://noboringweekends.pages.dev/sf/): 11 个活动，Los Altos 图书馆中英双语亲子故事时间(免费)、Milpitas 图书馆春节茶杯画(小羊和梅花)、亚洲艺术博物馆麻将日(Sundays at the Asian)
+- [西雅图本周末活动](https://noboringweekends.pages.dev/sea/): 11 个活动，Wing Luke 博物馆:参观百年华人 Eng 家老宅、Sammamish 图书馆中文读书会(免费)、KidsQuest 儿童博物馆全天跨年
+- [波士顿本周末活动](https://noboringweekends.pages.dev/bos/): 8 个活动，Seaport Snowport 节日市集(免费,到 12/27)、Downtown Crossing 动物胡桃夹子装置(免费)、宪法号战舰寒假周(免费)
+- [芝加哥本周末活动](https://noboringweekends.pages.dev/chi/): 10 个活动，芝加哥华埠图书馆读书会:谭恩美《喜福会》(免费)、Gallagher Way 冬日乐园圣诞市集(免费入场)、North Austin 图书馆宽扎节亲子手工(免费)
+- [休斯顿本周末活动](https://noboringweekends.pages.dev/hou/): 12 个活动，Lyric Market Jingle & Mingle(免费,到 12/31)、The Woodlands Market Street 灯光秀(免费)、River Oaks 圣诞灯(免费)
+- [达拉斯本周末活动](https://noboringweekends.pages.dev/dal/): 10 个活动，阿灵顿 Interlochen 社区圣诞灯(免费,到 12/25)、Plano Deerfield 社区圣诞灯(免费)、达拉斯植物园儿童花园中午落球
+- [华盛顿 DC本周末活动](https://noboringweekends.pages.dev/dc/): 6 个活动，华盛顿美国华人博物馆新年麻将会、美国植物园 Season's Greenings(免费,到 1/3)、白宫椭圆草坪节日(免费,到 12/31)
+- [橙县 / 尔湾本周末活动](https://noboringweekends.pages.dev/oc/): 11 个活动，《盛宴》2027 羊年橙县华人春晚、亨廷顿海滩 Christmas Market OC(免费,到 1/3)、尔湾公园 Santa's Village(免费,到 12/30)
+- [圣地亚哥本周末活动](https://noboringweekends.pages.dev/sd/): 8 个活动，科罗纳多酒店灯光秀(免费,到 1/3)、圣地亚哥历史中心「Let There Be Light」(建议捐款)、Malcolm X 图书馆宽扎节庆祝(免费)
+- [亚特兰大本周末活动](https://noboringweekends.pages.dev/atl/): 11 个活动，Colony Square 每晚圣诞树灯光秀(免费,到 12/25)、Dunwoody Brook Run 公园灯光(免费)、ArtsXchange 宽扎节庆祝(免费)
+- [多伦多本周末活动](https://noboringweekends.pages.dev/tor/): 6 个活动，Thornhill 图书馆中文故事会(免费)、Nathan Phillips 广场灯光 + 公共溜冰(免费)、安大略科学中心 Harbourfront 快闪(到 1/3)
+- [温哥华本周末活动](https://noboringweekends.pages.dev/van/): 8 个活动，Richmond 图书馆华语家庭幼儿时间(免费)、凯悦酒店姜饼街(免费,到 12/28)、Robson 广场溜冰场(自带冰鞋免费)
 
 ## City pages (English)
-- [New York weekend events](https://noboringweekends.pages.dev/en/nyc/): 6 events, e.g. Free Santa photos at Hudson Yards; Macy's Santaland; Christmas Eve brass quartet under the Washington Square Arch
-- [New Jersey weekend events](https://noboringweekends.pages.dev/en/nj/): 5 events, e.g. Holiday Lights at Turtle Back Zoo; Holiday Pajama Party at Liberty Science Center; Winter Wonderland at Fairy Tale Forest
-- [Los Angeles weekend events](https://noboringweekends.pages.dev/en/la/): 3 events, e.g. Ride the Trolley at The Grove; Sparkle DTLA; Las Posadas on Olvera Street
-- [SF Bay Area weekend events](https://noboringweekends.pages.dev/en/sf/): 5 events, e.g. Nights of Wonder at Transamerica Redwood Park; Union Square Winter Walk holiday market; Bilingual Mandarin Family Storytime at Los Altos Library
-- [Seattle weekend events](https://noboringweekends.pages.dev/en/sea/): 2 events, e.g. Snowflake Lane; Christmas Eve StoryWalk at Lake Wilderness Arboretum
-- [Boston weekend events](https://noboringweekends.pages.dev/en/bos/): 4 events, e.g. Snowport Holiday Market; Downtown's Holiday Kingdom; Busy Bookworms at Chinese Culture Connection
-- [Chicago weekend events](https://noboringweekends.pages.dev/en/chi/): 2 events, e.g. Christkindlmarket Chicago; Learn to Play Mahjong at Garfield Ridge Library
-- [Houston weekend events](https://noboringweekends.pages.dev/en/hou/): 5 events, e.g. Jingle & Mingle at Lyric Market; Market Street in Lights; River Oaks Christmas Lights
-- [Dallas weekend events](https://noboringweekends.pages.dev/en/dal/): 3 events, e.g. Galleria Dallas daily tree lighting; Interlochen Lights; Deerfield Holiday Lights
-- [Washington DC weekend events](https://noboringweekends.pages.dev/en/dc/): 4 events, e.g. Season's Greenings at the U.S. Botanic Garden; Willard Holiday Caroling; Holidays on the Ellipse
-- [Orange County weekend events](https://noboringweekends.pages.dev/en/oc/): 2 events, e.g. Christmas Market OC; Santa's Village at Irvine Park
-- [San Diego weekend events](https://noboringweekends.pages.dev/en/sd/): 1 events, e.g. Hotel del Coronado light show
-- [Atlanta weekend events](https://noboringweekends.pages.dev/en/atl/): 1 events, e.g. Nightly tree shows at Colony Square
-- [Toronto weekend events](https://noboringweekends.pages.dev/en/tor/): 2 events, e.g. Cavalcade of Lights & skating; Kensington Market Winter Solstice Festival
-- [Vancouver weekend events](https://noboringweekends.pages.dev/en/van/): 4 events, e.g. Gingerbread Lane at Hyatt Regency; Robson Square Ice Rink; Chinese Calligraphy Club in Cantonese
+- [New York weekend events](https://noboringweekends.pages.dev/en/nyc/): 35 events, e.g. Ailey at City Center: Yue Yin's A Matter of Time; Kwanzaa celebration at Brooklyn Children's Museum; Gather Around the Holiday Campfire at Clove Lakes Park
+- [New Jersey weekend events](https://noboringweekends.pages.dev/en/nj/): 20 events, e.g. Holiday Lights at Turtle Back Zoo; Winter Wonderland at Fairy Tale Forest; Winter Break Drop-in Activities at NJ State Museum
+- [Los Angeles weekend events](https://noboringweekends.pages.dev/en/la/): 11 events, e.g. Ride the Trolley at The Grove; Sparkle DTLA; Kwanzaa Gwaride (Parade) and Festival in Leimert Park
+- [SF Bay Area weekend events](https://noboringweekends.pages.dev/en/sf/): 11 events, e.g. Nights of Wonder at Transamerica Redwood Park; Mahjong Madness at the Asian Art Museum; Bilingual Mandarin Family Storytime at Los Altos Library
+- [Seattle weekend events](https://noboringweekends.pages.dev/en/sea/): 11 events, e.g. New Year's Eve Countdown at KidsQuest; Noon Year's Eve: Ball Bash at Seattle Children's Museum; Fossil Finders New Year's Party at the Burke Museum
+- [Boston weekend events](https://noboringweekends.pages.dev/en/bos/): 8 events, e.g. Snowport Holiday Market; Downtown's Holiday Kingdom; USS Constitution School Vacation Week
+- [Chicago weekend events](https://noboringweekends.pages.dev/en/chi/): 10 events, e.g. Winterland at Gallagher Way; Family Craft Time: Kwanzaa Crafts at North Austin Library; Chinatown Cultural Reads: The Joy Luck Club
+- [Houston weekend events](https://noboringweekends.pages.dev/en/hou/): 12 events, e.g. Jingle & Mingle at Lyric Market; Market Street in Lights; River Oaks Christmas Lights
+- [Dallas weekend events](https://noboringweekends.pages.dev/en/dal/): 10 events, e.g. Interlochen Lights; Deerfield Holiday Lights; Noon Year's Eve at the Dallas Arboretum
+- [Washington DC weekend events](https://noboringweekends.pages.dev/en/dc/): 6 events, e.g. Season's Greenings at the U.S. Botanic Garden; Holidays on the Ellipse; National Harbor tree light show
+- [Orange County weekend events](https://noboringweekends.pages.dev/en/oc/): 11 events, e.g. Christmas Market OC; Santa's Village at Irvine Park; New Year's Eve Around the World at Pretend City
+- [San Diego weekend events](https://noboringweekends.pages.dev/en/sd/): 8 events, e.g. Hotel del Coronado light show; Let There Be Light at San Diego History Center; Kwanzaa Celebration (Umoja) at Malcolm X Library
+- [Atlanta weekend events](https://noboringweekends.pages.dev/en/atl/): 11 events, e.g. Nightly tree shows at Colony Square; Holiday Lights at Brook Run Park; Kwanzaa celebration at ArtsXchange
+- [Toronto weekend events](https://noboringweekends.pages.dev/en/tor/): 6 events, e.g. Cavalcade of Lights & skating; Ontario Science Centre pop-ups at Harbourfront Centre; The Bentway Skate Trail
+- [Vancouver weekend events](https://noboringweekends.pages.dev/en/van/): 8 events, e.g. Gingerbread Lane at Hyatt Regency; Robson Square Ice Rink; Lights at Lafarge
 
 ## 免费 / 优惠攻略 Free-day guides
 - [纽约免费博物馆日 & 优惠 / Free museum days in New York](https://noboringweekends.pages.dev/nyc/guides/free/)

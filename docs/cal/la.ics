@@ -8,8 +8,21 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:chssc-jan-program-0113-2027-01-13@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270114T030000Z
+DTEND:20270114T050000Z
+SUMMARY:美国华人历史学会 1 月讲座
+LOCATION:Chinese Historical Society of Southern California\, 411 Bernard St
+ \, Los Angeles\, CA 90012
+DESCRIPTION:📜 南加州华人历史学会每月例会讲座\,主题和
+ 是否收费以官网为准。\n费用:免费\nhttps://chssc.org/event/jan
+ uary-2027-program/
+URL:https://chssc.org/event/january-2027-program/
+END:VEVENT
+BEGIN:VEVENT
 UID:grove-trolley-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261218T190000Z
 DTEND:20261219T040000Z
 SUMMARY:The Grove 免费坐叮当小电车
@@ -21,7 +34,7 @@ URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
 END:VEVENT
 BEGIN:VEVENT
 UID:sparkle-dtla-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261219T010000Z
 DTEND:20261219T050000Z
 SUMMARY:Sparkle DTLA 灯光秀(免费\,到 12/31)
@@ -32,16 +45,113 @@ URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
 END:VEVENT
 BEGIN:VEVENT
-UID:las-posadas-olvera-2026-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261219T023000Z
-DTEND:20261219T043000Z
-SUMMARY:Olvera 街 Las Posadas(免费\,每晚到 12/24)
-LOCATION:Olvera Street\, 125 Paseo de la Plaza\, Los Angeles\, CA 90012
-DESCRIPTION:🪅 墨西哥圣诞传统:6:30 儿童打皮纳塔\,7:15 烛光
- 游行。\n费用:免费\nhttps://www.funwithkidsinla.com/post/free-christ
- mas-events-los-angeles-2026
-URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
- 2026
+UID:kwanzaa-gwaride-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Leimert Park 宽扎节大游行和节日(免费)
+LOCATION:Leimert Park\, 4395 Leimert Blvd\, Los Angeles\, CA 90008
+DESCRIPTION:🥁 号称世界最古老的宽扎节游行\,沿 Crenshaw 大
+ 道有老爷车、花车、鼓手和舞者\,终点 Leimert Park 有音乐
+ 和市集。2026 时间以官网为准(往年 11 点起)。\n费用:免费
+ \nhttps://www.funwithkidsinla.com/post/kwanzaa-2026-los-angeles-family-eve
+ nts
+URL:https://www.funwithkidsinla.com/post/kwanzaa-2026-los-angeles-family-ev
+ ents
+END:VEVENT
+BEGIN:VEVENT
+UID:kidspace-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T230000Z
+SUMMARY:Kidspace 儿童博物馆 Happy Noon Year
+LOCATION:Kidspace Children's Museum\, 480 N Arroyo Blvd\, Pasadena\, CA 911
+ 03
+DESCRIPTION:🎊 做派对帽、在许愿藤上挂心愿、彩纸舞会。
+ 票价以官网为准。\n费用:以官网为准\nhttps://www.funwithkidsi
+ nla.com/post/fun-things-to-do-in-la-on-new-year-s-eve-2021
+URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
+ -s-eve-2021
+END:VEVENT
+BEGIN:VEVENT
+UID:monrovia-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T210000Z
+SUMMARY:Monrovia 图书馆公园中午跨年(免费)
+LOCATION:Library Park\, 321 S Myrtle Ave\, Monrovia\, CA 91016
+DESCRIPTION:🎈 全年龄家庭活动\,中午 12 点气球雨\,免费。\n
+ 费用:免费\nhttps://mommypoppins.com/los-angeles-kids/things-to-do-new-
+ years-eve-with-kids-los-angeles
+URL:https://mommypoppins.com/los-angeles-kids/things-to-do-new-years-eve-wi
+ th-kids-los-angeles
+END:VEVENT
+BEGIN:VEVENT
+UID:marina-glow-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T030000Z
+DTEND:20261231T080000Z
+SUMMARY:Marina del Rey 跨年荧光派对和早场烟花(免费)
+LOCATION:Burton Chace Park\, 13650 Mindanao Way\, Marina del Rey\, CA 90292
+DESCRIPTION:🎆 DJ、餐车、面部彩绘\,8:59 和 11:59 两场烟花\,
+ 早场适合小朋友。免费。\n费用:免费\nhttps://www.funwithkidsi
+ nla.com/post/fun-things-to-do-in-la-on-new-year-s-eve-2021
+URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
+ -s-eve-2021
+END:VEVENT
+BEGIN:VEVENT
+UID:grand-park-nyela-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T040000Z
+DTEND:20261231T090000Z
+SUMMARY:Grand Park 洛杉矶跨年 NYELA(免费 RSVP)
+LOCATION:Grand Park\, 200 N Grand Ave\, Los Angeles\, CA 90012
+DESCRIPTION:🎶 西海岸最大的免费跨年\,音乐舞台和市政厅
+ 投影秀\,需 RSVP\,适合大孩子。\n费用:免费\nhttps://www.funwit
+ hkidsinla.com/post/fun-things-to-do-in-la-on-new-year-s-eve-2021
+URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
+ -s-eve-2021
+END:VEVENT
+BEGIN:VEVENT
+UID:discovery-cube-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Discovery Cube LA 中午跨年
+LOCATION:Discovery Cube Los Angeles\, 11800 Foothill Blvd\, Los Angeles\, C
+ A 91342
+DESCRIPTION:🎈 中午和下午 3 点两场大型气球雨\,苹果汁干
+ 杯\,容易售罄。票价以官网为准。\n费用:以官网为准\nhttp
+ s://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year-s-eve-
+ 2021
+URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
+ -s-eve-2021
+END:VEVENT
+BEGIN:VEVENT
+UID:rose-parade-0101-2027-01-01@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T160000Z
+DTEND:20270101T183000Z
+SUMMARY:第 138 届玫瑰花车游行(路边观看免费)
+LOCATION:Colorado Blvd\, Colorado Blvd & Orange Grove Blvd\, Pasadena\, CA 
+ 91103
+DESCRIPTION:🌹 元旦早上 8 点开始\,花车全部用鲜花装饰。
+ 路边观看免费\,看台座位收费。\n费用:免费\nhttps://www.funw
+ ithkidsinla.com/post/fun-things-to-do-in-la-on-new-year-s-eve-2021
+URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
+ -s-eve-2021
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-first-day-hike-la-0101-2027-01-01@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:加州州立公园元旦徒步 First Day Hikes(免费)
+LOCATION:California State Parks (LA area)\, Malibu Creek State Park\, 1925 
+ Las Virgenes Rd\, Calabasas\, CA 91302
+DESCRIPTION:🥾 元旦全州 66 个公园 80 多场免费导览徒步\,按
+ 地区在官网查找\;导览免费\,停车费照常。\n费用:免费\nht
+ tps://www.parks.ca.gov/?page_id=30737
+URL:https://www.parks.ca.gov/?page_id=30737
 END:VEVENT
 END:VCALENDAR
