@@ -8,20 +8,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:galleria-tree-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261218T180000Z
-DTEND:20261218T200000Z
-SUMMARY:Galleria Dallas 每日圣诞树点灯秀(免费观看)
-LOCATION:Galleria Dallas\, 13350 Dallas Pkwy\, Dallas\, TX 75240
-DESCRIPTION:🎄 每天 12、2、4、6 点\,冰场边免费看\,到 12/24
- 。\n费用:免费\nhttps://dfwchild.com/things-to-do-with-kids-in-dfw-thi
- s-december/
-URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
-END:VEVENT
-BEGIN:VEVENT
 UID:interlochen-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261226
 SUMMARY:阿灵顿 Interlochen 社区圣诞灯(免费\,到 12/25)
@@ -32,7 +20,7 @@ URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
 END:VEVENT
 BEGIN:VEVENT
 UID:deerfield-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261231
 SUMMARY:Plano Deerfield 社区圣诞灯(免费)
@@ -40,5 +28,103 @@ LOCATION:Deerfield subdivision\, Deerfield\, Plano\, TX 75093
 DESCRIPTION:🏡 免费开车看\,到 12/30。\n费用:免费\nhttps://dfwc
  hild.com/things-to-do-with-kids-in-dfw-this-december/
 URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
+END:VEVENT
+BEGIN:VEVENT
+UID:arboretum-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T160000Z
+DTEND:20261231T190000Z
+SUMMARY:达拉斯植物园儿童花园中午落球
+LOCATION:Rory Meyers Children's Adventure Garden\, 8525 Garland Rd\, Dallas
+ \, TX 75218
+DESCRIPTION:🫧 泡泡舞会和 STEM 活动\,中午落球\,含在入园票
+ 内(成人 $25.95、儿童 $21.95)\,需预约时段。\n费用:以官网
+ 为准\nhttps://dfwchild.com/new-years-eve-for-the-kiddos/
+URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
+END:VEVENT
+BEGIN:VEVENT
+UID:fwmsh-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T160000Z
+DTEND:20261231T180000Z
+SUMMARY:沃斯堡科学历史博物馆中午跨年
+LOCATION:Fort Worth Museum of Science and History\, 1600 Gendy St\, Fort Wo
+ rth\, TX 76107
+DESCRIPTION:🎊 做派对拉炮\,中午彩纸雨\,含在门票内($16 成
+ 人、$12 儿童)。\n费用:以官网为准\nhttps://dfwchild.com/new-yea
+ rs-eve-for-the-kiddos/
+URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
+END:VEVENT
+BEGIN:VEVENT
+UID:scitech-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T160000Z
+DTEND:20261231T200000Z
+SUMMARY:Frisco Sci-Tech 科学中心中午跨年
+LOCATION:Sci-Tech Discovery Center\, 8004 N Dallas Pkwy\, Frisco\, TX 75034
+DESCRIPTION:🔬 11 点、12 点、1 点三次电子落球\,做史莱姆和
+ 新年王冠\,$12–15\,需定时票。\n费用:以官网为准\nhttps://d
+ fwchild.com/new-years-eve-for-the-kiddos/
+URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
+END:VEVENT
+BEGIN:VEVENT
+UID:highland-village-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T190000Z
+SUMMARY:Highland Village 购物中心中午跨年(免费)
+LOCATION:The Shops at Highland Village\, 1701 Shoal Creek\, Highland Villag
+ e\, TX 75077
+DESCRIPTION:💃 儿童舞会和中午气球雨。\n费用:免费\nhttps://
+ dfwchild.com/new-years-eve-for-the-kiddos/
+URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T173000Z
+DTEND:20261231T181500Z
+SUMMARY:Plano 图书馆中午跨年(免费)
+LOCATION:Parr Library\, 6200 Windhaven Pkwy\, Plano\, TX 75093
+DESCRIPTION:⏰ 给婴幼儿和学龄前孩子的中午倒数\,Haggard 和 
+ Harrington 分馆也有。\n费用:免费\nhttps://dfwchild.com/new-years-
+ eve-for-the-kiddos/
+URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
+END:VEVENT
+BEGIN:VEVENT
+UID:sundance-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T220000Z
+DTEND:20261231T080000Z
+SUMMARY:沃斯堡 Sundance Square 跨年
+LOCATION:Sundance Square Plaza\, 420 Main St\, Fort Worth\, TX 76102
+DESCRIPTION:🎆 市中心屋顶放烟花\,适合能熬夜的大孩子。
+ 费用以官网为准。\n费用:免费\nhttps://dfwchild.com/new-years-ev
+ e-for-the-kiddos/
+URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
+END:VEVENT
+BEGIN:VEVENT
+UID:pga-frisco-early-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T000000Z
+DTEND:20270101T030000Z
+SUMMARY:PGA Frisco 提前跨年(免费)
+LOCATION:PGA District at PGA Frisco\, 3255 PGA Pkwy\, Frisco\, TX 75033
+DESCRIPTION:🌙 给带小孩家庭的早场跨年\,免费入场\,在 Panth
+ er Creek 高中免费停车。\n费用:免费\nhttps://dfwchild.com/new-ye
+ ars-eve-for-the-kiddos/
+URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
+END:VEVENT
+BEGIN:VEVENT
+UID:grandscape-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T020000Z
+DTEND:20261231T060000Z
+SUMMARY:Grandscape 跨年派对
+LOCATION:The Lawn at Grandscape\, 5752 Grandscape Blvd\, The Colony\, TX 75
+ 056
+DESCRIPTION:🎶 草坪上的跨年派对\,费用以官网为准。\n费用
+ :免费\nhttps://dfwchild.com/new-years-eve-for-the-kiddos/
+URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
 END:VEVENT
 END:VCALENDAR

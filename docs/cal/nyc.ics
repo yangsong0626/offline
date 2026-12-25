@@ -8,48 +8,103 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:hudson-yards-santa-1221-2026-12-21@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261221T220000Z
-DTEND:20261222T010000Z
-SUMMARY:Hudson Yards 免费和圣诞老人拍照(到 12/23)
-LOCATION:Hudson Yards\, 20 Hudson Yards\, New York\, NY 10001
-DESCRIPTION:📸 周一到周五 5–8 点\,免费。\n费用:免费\nhttps
- ://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-holiday-e
- vents-for-families-and-kids-in-nyc
-URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
- oliday-events-for-families-and-kids-in-nyc
+UID:ailey-yue-yin-1225-2026-12-25@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261231
+SUMMARY:Ailey 舞团华裔编舞尹悦新作《A Matter of Time》(到 12/3
+ 0)
+LOCATION:New York City Center\, 131 W 55th St\, New York\, NY 10019
+DESCRIPTION:💃 Alvin Ailey 舞团冬季演出季\,华裔编舞家尹悦(Y
+ ue Yin)的世界首演作品。场次和票价以官网为准。\n费用:
+ 以官网为准\nhttps://www.aaartsalliance.org/events
+URL:https://www.aaartsalliance.org/events
 END:VEVENT
 BEGIN:VEVENT
-UID:macys-santaland-1221-2026-12-21@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261221
-DTEND;VALUE=DATE:20261225
-SUMMARY:梅西百货 Santaland(到 12/24)
-LOCATION:Macy's Herald Square\, 151 W 34th St\, New York\, NY 10001
-DESCRIPTION:🎅 每天开放到平安夜\,入场免费\,拍照套餐另付
- 。\n费用:免费\nhttps://mommypoppins.com/new-york-city-kids/christmash
- anukkah/25-free-holiday-events-for-families-and-kids-in-nyc
-URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
- oliday-events-for-families-and-kids-in-nyc
+UID:war-we-forgot-1230-2026-12-30@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261230T180000Z
+DTEND:20261231T000000Z
+SUMMARY:《The War We Forgot: Garden of Memory》展(12/30–1/3\,免费预
+ 约)
+LOCATION:21 Spring Street\, 21 Spring St\, New York\, NY 10012
+DESCRIPTION:🌸 亚美艺术联盟活动日历收录的展览\,下午 1–
+ 7 点\,需 RSVP\,内容以官网为准。\n费用:免费\nhttps://www.aaar
+ tsalliance.org/events
+URL:https://www.aaartsalliance.org/events
 END:VEVENT
 BEGIN:VEVENT
-UID:wsp-christmas-eve-1224-2026-12-24@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261224T220000Z
-DTEND:20261224T230000Z
-SUMMARY:华盛顿广场平安夜铜管四重奏(免费)
-LOCATION:Washington Square Park\, Washington Square N & Fifth Ave\, New Yor
- k\, NY 10011
-DESCRIPTION:🎺 拱门下的平安夜音乐会\,免费。\n费用:免费\n
- https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-holi
- day-events-for-families-and-kids-in-nyc
-URL:https://mommypoppins.com/new-york-city-kids/christmashanukkah/25-free-h
- oliday-events-for-families-and-kids-in-nyc
+UID:bcm-kwanzaa-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T150000Z
+DTEND:20261226T170000Z
+SUMMARY:布鲁克林儿童博物馆宽扎节(12/26–12/30)
+LOCATION:Brooklyn Children's Museum\, 145 Brooklyn Ave\, Brooklyn\, NY 1121
+ 3
+DESCRIPTION:🕯️ 每天点烛仪式、青少年表演\,还有舞蹈、
+ 鼓乐和手工工作坊。门票以官网为准。\n费用:以官网为
+ 准\nhttps://mommypoppins.com/new-york-city-kids/holidays/family-friendly-
+ new-years-eve-celebrations-fireworks-nyc
+URL:https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-ne
+ w-years-eve-celebrations-fireworks-nyc
+END:VEVENT
+BEGIN:VEVENT
+UID:clove-lakes-campfire-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T173000Z
+SUMMARY:Clove Lakes 公园节日篝火故事会(免费)
+LOCATION:Clove Lakes Park\, Forest Ave & Clove Rd\, Staten Island\, NY 1030
+ 1
+DESCRIPTION:🔥 围着篝火取暖、听护林员讲故事\,全年龄\,免
+ 费。\n费用:免费\nhttps://www.newyorkfamily.com/free-family-activitie
+ s-nyc/
+URL:https://www.newyorkfamily.com/free-family-activities-nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:seaport-collage-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T213000Z
+SUMMARY:南街海港博物馆节日拼贴手工(周末)
+LOCATION:South Street Seaport Museum\, 12 Fulton St\, New York\, NY 10038
+DESCRIPTION:✂️ 用活字印章和老物件做节日拼贴或「告别 2
+ 026」作品\,最后一个周末。费用以官网为准。\n费用:以官
+ 网为准\nhttps://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-
+ with-kids/
+URL:https://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-with-kid
+ s/
+END:VEVENT
+BEGIN:VEVENT
+UID:met-magic-flute-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T180000Z
+DTEND:20261226T200000Z
+SUMMARY:大都会歌剧院亲子版《魔笛》12/26 轻松场
+LOCATION:The Metropolitan Opera House\, 30 Lincoln Center Plaza\, New York\
+ , NY 10023
+DESCRIPTION:🎭 Julie Taymor 导演的英文删节版\,不到 90 分钟\,
+ 彩色服装和大木偶。12/26 下午场是轻松场(relaxed performance
+ )\;整个演出季到 1/2。\n费用:以官网为准\nhttps://www.newyorkf
+ amily.com/things-to-do-in-nyc-this-weekend-with-kids/
+URL:https://www.newyorkfamily.com/things-to-do-in-nyc-this-weekend-with-kid
+ s/
+END:VEVENT
+BEGIN:VEVENT
+UID:jamaica-bay-kwanzaa-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T200000Z
+DTEND:20261226T203000Z
+SUMMARY:Jamaica Bay 图书馆宽扎节故事时间(免费)
+LOCATION:Jamaica Bay Library\, 9727 Seaview Ave\, Brooklyn\, NY 11236
+DESCRIPTION:📖 宽扎节第一天的故事、儿歌和律动\,5 岁以下
+ 。\n费用:免费\nhttps://www.newyorkfamily.com/free-family-activities-n
+ yc/
+URL:https://www.newyorkfamily.com/free-family-activities-nyc/
 END:VEVENT
 BEGIN:VEVENT
 UID:de-matti-winter-1227-2026-12-27@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261227T160000Z
 DTEND:20261227T173000Z
 SUMMARY:史坦顿岛 De Matti 游乐场冬日自然课(免费)
@@ -61,12 +116,25 @@ URL:https://mommypoppins.com/kids/things-to-do-over-holiday-break-with-nyc-
  kids-2012
 END:VEVENT
 BEGIN:VEVENT
+UID:inwood-critters-1228-2026-12-28@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261228T160000Z
+DTEND:20261228T170000Z
+SUMMARY:Inwood Hill 自然中心认识小动物(Kids Week\,免费)
+LOCATION:Inwood Hill Park Nature Center\, W 218th St & Indian Rd\, New York
+ \, NY 10034
+DESCRIPTION:🐍 竹节虫到小蛇\,认识自然中心的动物。\n费用
+ :免费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
 UID:fort-greene-fire-1228-2026-12-28@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
+DTSTAMP:20261225T000000Z
+DTSTART:20261228T170000Z
+DTEND:20261228T180000Z
 SUMMARY:Fort Greene 公园护林员学生火(Kids Week\,免费)
-LOCATION:Fort Greene Park\, Fort Greene Park\, Brooklyn\, NY 11205
+LOCATION:Fort Greene Park Visitor Center\, Fort Greene Park\, Brooklyn\, NY
+  11205
 DESCRIPTION:🔥 寒假 Kids Week 的护林员活动。\n费用:免费\nhtt
  ps://mommypoppins.com/kids/things-to-do-over-holiday-break-with-nyc-kids-2
  012
@@ -74,10 +142,231 @@ URL:https://mommypoppins.com/kids/things-to-do-over-holiday-break-with-nyc-
  kids-2012
 END:VEVENT
 BEGIN:VEVENT
+UID:queensbridge-stretch-1228-2026-12-28@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261228T180000Z
+DTEND:20261228T190000Z
+SUMMARY:Queensbridge 公园自然律动(Kids Week\,免费)
+LOCATION:Queensbridge Park House\, Vernon Blvd & 40th Ave\, Long Island Cit
+ y\, NY 11101
+DESCRIPTION:🌳 像树一样伸展、像青蛙一样跳的亲子律动课
+ 。\n费用:免费\nhttps://www.newyorkfamily.com/free-family-activities-n
+ yc/
+URL:https://www.newyorkfamily.com/free-family-activities-nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:crotona-fire-1228-2026-12-28@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261228T180000Z
+DTEND:20261228T190000Z
+SUMMARY:Crotona 公园学生火(Kids Week\,免费)
+LOCATION:Crotona Nature Center\, 1702 Crotona Ave\, Bronx\, NY 10457
+DESCRIPTION:🔥 护林员教防火常识和生火基础。\n费用:免费\
+ nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:dekalb-keats-1228-2026-12-28@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261228T190000Z
+DTEND:20261228T200000Z
+SUMMARY:DeKalb 图书馆 Ezra Jack Keats 绘本和手工(送书)
+LOCATION:DeKalb Library\, 790 Bushwick Ave\, Brooklyn\, NY 11221
+DESCRIPTION:📚 读《下雪天》作者的绘本、做手工\,每个孩
+ 子挑一本书带回家。\n费用:免费\nhttps://www.newyorkfamily.com/
+ free-family-activities-nyc/
+URL:https://www.newyorkfamily.com/free-family-activities-nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:sunset-park-birdfeeder-1229-2026-12-29@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261229T160000Z
+DTEND:20261229T170000Z
+SUMMARY:日落公园做鸟食器(Kids Week\,免费)
+LOCATION:Sunset Park Playground\, 41st St & 6th Ave\, Brooklyn\, NY 11232
+DESCRIPTION:🐦 认识社区里的冬季鸟类\,用天然和回收材料
+ 做鸟食器带回家。\n费用:免费\nhttps://www.nycgovparks.org/event
+ s/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:willowbrook-campfire-1229-2026-12-29@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261229T160000Z
+DTEND:20261229T170000Z
+SUMMARY:Willowbrook 公园篝火故事(Kids Week\,免费)
+LOCATION:Willowbrook Park\, Archery Field Parking Lot\, Willowbrook Park\, 
+ Staten Island\, NY 10314
+DESCRIPTION:🔥 篝火旁听野生动物故事\,穿暖和。\n费用:免
+ 费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:kissena-survival-1229-2026-12-29@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T190000Z
+SUMMARY:Kissena 公园冬季求生技能(Kids Week\,免费)
+LOCATION:Kissena Park\, Rose Ave & Oak Ave\, Flushing\, NY 11355
+DESCRIPTION:🧭 跟护林员学冬天野外生存小技能\,全家组队
+ 完成挑战。\n费用:免费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:inwood-tracking-1229-2026-12-29@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T190000Z
+SUMMARY:Inwood Hill 公园找动物足迹(Kids Week\,免费)
+LOCATION:Inwood Hill Park\, Seaman Ave & Isham St\, New York\, NY 10034
+DESCRIPTION:🐾 跟护林员在曼哈顿最后的原始森林里找动物
+ 留下的线索。\n费用:免费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:crotona-puppets-1229-2026-12-29@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T193000Z
+SUMMARY:Crotona 自然中心自然木偶剧(Kids Week\,免费)
+LOCATION:Crotona Nature Center\, 1702 Crotona Ave\, Bronx\, NY 10457
+DESCRIPTION:🎎 护林员演的动物木偶剧。\n费用:免费\nhttps://
+ www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:east-elmhurst-noisemaker-1229-2026-12-29@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261229T213000Z
+DTEND:20261229T223000Z
+SUMMARY:East Elmhurst 图书馆做新年摇铃许愿(免费)
+LOCATION:East Elmhurst Library\, 95-06 Astoria Blvd\, East Elmhurst\, NY 11
+ 369
+DESCRIPTION:🎉 做一个新年摇铃\,把愿望藏进去\,零点摇一摇
+ 。\n费用:免费\nhttps://www.newyorkfamily.com/free-family-activities-n
+ yc/
+URL:https://www.newyorkfamily.com/free-family-activities-nyc/
+END:VEVENT
+BEGIN:VEVENT
+UID:pelham-seals-1230-2026-12-30@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261230T160000Z
+DTEND:20261230T170000Z
+SUMMARY:Pelham Bay 果园海滩找海豹(Kids Week\,免费)
+LOCATION:Orchard Beach Section 2\, Orchard Beach\, Pelham Bay Park\, Bronx\
+ , NY 10464
+DESCRIPTION:🦭 用望远镜沿海滩找冬天来纽约的海豹。\n费
+ 用:免费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:riverside-birding-1230-2026-12-30@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261230T160000Z
+DTEND:20261230T173000Z
+SUMMARY:Riverside 公园冬季观鸟(Kids Week\,免费)
+LOCATION:Riverside Park\, W 116th St & Riverside Dr\, New York\, NY 10027
+DESCRIPTION:🐦 学几种辨认冬季鸟类的方法。\n费用:免费\nht
+ tps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:queens-decathlon-1230-2026-12-30@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261230T160000Z
+DTEND:20261230T200000Z
+SUMMARY:皇后区寒假十项挑战(6–13 岁\,免费)
+LOCATION:Lost Battalion Hall Recreation Center\, 93-29 Queens Blvd\, Rego P
+ ark\, NY 11374
+DESCRIPTION:🏅 一整天体育和体能挑战\,6–13 岁。\n费用:免
+ 费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:fyutch-snfl-1230-2026-12-30@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261230T160000Z
+DTEND:20261230T170000Z
+SUMMARY:Fyütch 新年倒数音乐会(SNFL 图书馆\,免费)
+LOCATION:Stavros Niarchos Foundation Library\, 455 Fifth Ave\, New York\, N
+ Y 10016
+DESCRIPTION:🎤 格莱美提名儿童音乐人 Fyütch 带来高能量歌
+ 曲和舞蹈\,0–12 岁。\n费用:免费\nhttps://mommypoppins.com/new-y
+ ork-city-kids/holidays/family-friendly-new-years-eve-celebrations-firework
+ s-nyc
+URL:https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-ne
+ w-years-eve-celebrations-fireworks-nyc
+END:VEVENT
+BEGIN:VEVENT
+UID:blue-heron-science-1230-2026-12-30@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261230T180000Z
+DTEND:20261230T190000Z
+SUMMARY:Blue Heron 自然中心儿童科学日(Kids Week\,免费)
+LOCATION:Blue Heron Nature Center\, 222 Poillon Ave\, Staten Island\, NY 10
+ 312
+DESCRIPTION:🔬 护林员带动手做实验。\n费用:免费\nhttps://www
+ .nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:travers-puppets-1230-2026-12-30@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261230T180000Z
+DTEND:20261230T193000Z
+SUMMARY:Travers 公园自然木偶剧(Kids Week\,免费)
+LOCATION:Travers Park\, 34th Ave between 77th & 78th St\, Jackson Heights\,
+  NY 11372
+DESCRIPTION:🎎 护林员演的动物木偶剧。\n费用:免费\nhttps://
+ www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:tremont-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T150000Z
+DTEND:20261231T170000Z
+SUMMARY:Tremont 图书馆中午跨年亲子派对(免费)
+LOCATION:Tremont Library\, 1866 Washington Ave\, Bronx\, NY 10457
+DESCRIPTION:🎊 游戏、点心、小礼物和彩纸倒数到中午 12 点
+ \,3–10 岁。\n费用:免费\nhttps://mommypoppins.com/new-york-city-kid
+ s/holidays/family-friendly-new-years-eve-celebrations-fireworks-nyc
+URL:https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-ne
+ w-years-eve-celebrations-fireworks-nyc
+END:VEVENT
+BEGIN:VEVENT
+UID:harlem-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T160000Z
+DTEND:20261231T170000Z
+SUMMARY:125 街图书馆中午跨年(免费)
+LOCATION:125th Street Library\, 224 E 125th St\, New York\, NY 10035
+DESCRIPTION:⏰ 故事、手工\,再一起倒数到中午 12 点。\n费用
+ :免费\nhttps://mommypoppins.com/new-york-city-kids/holidays/family-frien
+ dly-new-years-eve-celebrations-fireworks-nyc
+URL:https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-ne
+ w-years-eve-celebrations-fireworks-nyc
+END:VEVENT
+BEGIN:VEVENT
+UID:sicm-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T163000Z
+DTEND:20261231T193000Z
+SUMMARY:史坦顿岛儿童博物馆跨年舞会和气球雨
+LOCATION:Staten Island Children's Museum\, 1000 Richmond Terrace\, Staten I
+ sland\, NY 10301
+DESCRIPTION:🎈 Music with Patrick 演出、派对小礼物和气球雨\,
+ 需预约\,含在门票内。\n费用:以官网为准\nhttps://mommypoppin
+ s.com/new-york-city-kids/holidays/family-friendly-new-years-eve-celebratio
+ ns-fireworks-nyc
+URL:https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-ne
+ w-years-eve-celebrations-fireworks-nyc
+END:VEVENT
+BEGIN:VEVENT
 UID:van-cortlandt-campfire-1231-2026-12-31@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
 SUMMARY:Van Cortlandt 自然中心篝火故事会(免费)
 LOCATION:Van Cortlandt Nature Center\, Van Cortlandt Park\, Bronx\, NY 1047
  1
@@ -85,5 +374,84 @@ DESCRIPTION:🔥 跨年夜前的篝火故事会。\n费用:免费\nhttps://
  mommypoppins.com/kids/things-to-do-over-holiday-break-with-nyc-kids-2012
 URL:https://mommypoppins.com/kids/things-to-do-over-holiday-break-with-nyc-
  kids-2012
+END:VEVENT
+BEGIN:VEVENT
+UID:cmom-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T183000Z
+SUMMARY:曼哈顿儿童博物馆跨年舞会
+LOCATION:Children's Museum of Manhattan\, 212 W 83rd St\, New York\, NY 100
+ 24
+DESCRIPTION:💃 DJ 和舞会、彩纸\,年度白天倒数。3–10 岁\,
+ 票价以官网为准。\n费用:以官网为准\nhttps://mommypoppins.com
+ /new-york-city-kids/holidays/family-friendly-new-years-eve-celebrations-fi
+ reworks-nyc
+URL:https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-ne
+ w-years-eve-celebrations-fireworks-nyc
+END:VEVENT
+BEGIN:VEVENT
+UID:threes-balloon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T210000Z
+SUMMARY:Threes Brewing 下午气球雨跨年(免费)
+LOCATION:Threes Brewing\, 333 Douglass St\, Brooklyn\, NY 11217
+DESCRIPTION:🎈 下午 4 点无酒精苹果汽水倒数和气球雨\,Green
+ point 店也有。\n费用:免费\nhttps://mommypoppins.com/new-york-city-
+ kids/holidays/family-friendly-new-years-eve-celebrations-fireworks-nyc
+URL:https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-ne
+ w-years-eve-celebrations-fireworks-nyc
+END:VEVENT
+BEGIN:VEVENT
+UID:morningside-winter-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:Morningside 公园冬日庆祝(Kids Week\,免费)
+LOCATION:Morningside Park\, W 114th St & Morningside Dr\, New York\, NY 100
+ 26
+DESCRIPTION:❄️ 冬日游戏、篝火和认识冬天的野生动物。\n
+ 费用:免费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:hunters-point-games-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:Hunter's Point South 公园护林员游戏(免费)
+LOCATION:Hunter's Point South Park\, Center Blvd & Borden Ave\, Long Island
+  City\, NY 11101
+DESCRIPTION:🎯 跟护林员玩自然游戏\,江对面就是曼哈顿天
+ 际线。\n费用:免费\nhttps://www.nycgovparks.org/events/kids
+URL:https://www.nycgovparks.org/events/kids
+END:VEVENT
+BEGIN:VEVENT
+UID:times-square-ball-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T230000Z
+DTEND:20261231T053000Z
+SUMMARY:时代广场跨年落球(免费)
+LOCATION:Times Square\, Broadway & 7th Ave\, New York\, NY 10036
+DESCRIPTION:🌐 零点落球迎接 2027\,免费但要很早排队、不能
+ 离场\,适合大孩子。\n费用:免费\nhttps://mommypoppins.com/new-yo
+ rk-city-kids/holidays/family-friendly-new-years-eve-celebrations-fireworks
+ -nyc
+URL:https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-ne
+ w-years-eve-celebrations-fireworks-nyc
+END:VEVENT
+BEGIN:VEVENT
+UID:prospect-fireworks-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T030000Z
+DTEND:20261231T053000Z
+SUMMARY:展望公园跨年烟花(免费)
+LOCATION:Grand Army Plaza\, Grand Army Plaza\, Brooklyn\, NY 11238
+DESCRIPTION:🎆 晚 10 点现场演出\,零点烟花\,免费。\n费用:
+ 免费\nhttps://mommypoppins.com/new-york-city-kids/holidays/family-friend
+ ly-new-years-eve-celebrations-fireworks-nyc
+URL:https://mommypoppins.com/new-york-city-kids/holidays/family-friendly-ne
+ w-years-eve-celebrations-fireworks-nyc
 END:VEVENT
 END:VCALENDAR

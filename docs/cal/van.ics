@@ -8,32 +8,21 @@ X-WR-TIMEZONE:America/Vancouver
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:richmond-calligraphy-1221-2026-12-21@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261221T210000Z
-DTEND:20261221T230000Z
-SUMMARY:列治文图书馆粤语书法俱乐部
+UID:brighouse-toddler-0105-2027-01-05@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270105T163000Z
+DTEND:20270105T173000Z
+SUMMARY:Richmond 图书馆华语家庭幼儿时间(免费)
 LOCATION:Richmond Public Library – Brighouse\, 7700 Minoru Gate\, Richmon
- d\, BC V6Y 1R8
-DESCRIPTION:🖌️ 粤语书法俱乐部\,免费。\n费用:免费\nhttps:
- //yourlibrary.bibliocommons.com/events/6a74ed00f4e5db3d00c6f3e0
-URL:https://yourlibrary.bibliocommons.com/events/6a74ed00f4e5db3d00c6f3e0
-END:VEVENT
-BEGIN:VEVENT
-UID:vpl-life-salon-1222-2026-12-22@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261222T180000Z
-DTEND:20261222T200000Z
-SUMMARY:温哥华图书馆中文生活沙龙:圣诞吃什么
-LOCATION:Vancouver Public Library – Central\, 350 W Georgia St\, Vancouve
- r\, BC V6B 6B1
-DESCRIPTION:🍗 中文生活沙龙\,认识新朋友。\n费用:免费\nhtt
- ps://vpl.bibliocommons.com/events/6b08c094bc2a2300335165f4
-URL:https://vpl.bibliocommons.com/events/6b08c094bc2a2300335165f4
+ d\, BC V6Y 1R9
+DESCRIPTION:🧸 普通话/粤语的故事、游戏和社区资源\,10 个
+ 月到 2 岁。\n费用:免费\nhttps://yourlibrary.bibliocommons.com/even
+ ts/6b2adcf04f94b82ff053fdb7
+URL:https://yourlibrary.bibliocommons.com/events/6b2adcf04f94b82ff053fdb7
 END:VEVENT
 BEGIN:VEVENT
 UID:gingerbread-lane-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261229
 SUMMARY:凯悦酒店姜饼街(免费\,到 12/28)
@@ -44,7 +33,7 @@ URL:https://dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
 END:VEVENT
 BEGIN:VEVENT
 UID:robson-rink-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270301
 SUMMARY:Robson 广场溜冰场(自带冰鞋免费)
@@ -52,5 +41,73 @@ LOCATION:Robson Square\, 800 Robson St\, Vancouver\, BC V6Z 3B7
 DESCRIPTION:⛸️ 开到 2/28。\n费用:免费\nhttps://dailyhive.com/van
  couver/vancouver-weekend-events-december-18-20
 URL:https://dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
+END:VEVENT
+BEGIN:VEVENT
+UID:lafarge-lights-1225-2026-12-25@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270101
+SUMMARY:Coquitlam Lights at Lafarge 湖畔灯光(免费)
+LOCATION:Town Centre Park\, 1299 Pinetree Way\, Coquitlam\, BC V3B 7S4
+DESCRIPTION:✨ 大温地区最大的免费户外灯光展之一\,跨年夜
+ 延长开放。\n费用:免费\nhttps://www.todocanada.ca/new-years-eve-fa
+ mily-activities-events-fireworks-vancouver/
+URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
+ rks-vancouver/
+END:VEVENT
+BEGIN:VEVENT
+UID:vpl-south-hill-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T180000Z
+DTEND:20261231T190000Z
+SUMMARY:温哥华图书馆 South Hill 分馆 Happy Noon Year(免费)
+LOCATION:Vancouver Public Library – South Hill\, 6076 Fraser St\, Vancouv
+ er\, BC V5W 2Z7
+DESCRIPTION:🎉 小朋友不用熬夜也能迎接 2027。\n费用:免费\n
+ https://www.todocanada.ca/new-years-eve-family-activities-events-fireworks
+ -vancouver/
+URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
+ rks-vancouver/
+END:VEVENT
+BEGIN:VEVENT
+UID:burnaby-village-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T210000Z
+DTEND:20270101T040000Z
+SUMMARY:Burnaby 乡村博物馆节日村跨年(免费)
+LOCATION:Burnaby Village Museum\, 6501 Deer Lake Ave\, Burnaby\, BC V5G 3T6
+DESCRIPTION:🎠 百年老街节日装饰\,免费入场\,旋转木马另付
+ 。\n费用:免费\nhttps://www.todocanada.ca/new-years-eve-family-activit
+ ies-events-fireworks-vancouver/
+URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
+ rks-vancouver/
+END:VEVENT
+BEGIN:VEVENT
+UID:shipyards-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T230000Z
+DTEND:20270101T030000Z
+SUMMARY:North Vancouver Shipyards 跨年免费溜冰
+LOCATION:The Shipyards\, 125 Victory Ship Way\, North Vancouver\, BC V7L 0B
+ 2
+DESCRIPTION:⛸️ 免费公共溜冰、DJ 音乐和特别嘉宾。\n费用
+ :免费\nhttps://www.todocanada.ca/new-years-eve-family-activities-events-
+ fireworks-vancouver/
+URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
+ rks-vancouver/
+END:VEVENT
+BEGIN:VEVENT
+UID:grouse-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T020000Z
+DTEND:20270101T040000Z
+SUMMARY:Grouse 山跨年早场烟花
+LOCATION:Grouse Mountain\, 6400 Nancy Greene Way\, North Vancouver\, BC V7R
+  4K9
+DESCRIPTION:🎆 晚 7 点和零点两场烟花\,家庭可以看早场。
+ 票价以官网为准。\n费用:以官网为准\nhttps://www.todocanada.c
+ a/new-years-eve-family-activities-events-fireworks-vancouver/
+URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
+ rks-vancouver/
 END:VEVENT
 END:VCALENDAR

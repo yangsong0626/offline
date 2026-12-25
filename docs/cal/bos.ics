@@ -8,30 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:ccc-bookworms-1222-2026-12-22@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261222T150000Z
-DTEND:20261222T170000Z
-SUMMARY:华人文化中心:小书虫故事会
-LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
-DESCRIPTION:📚 幼儿故事会。\n费用:以官网为准\nhttps://chines
- ecultureconnection.org/event/busy-bookworms-7/
-URL:https://chinesecultureconnection.org/event/busy-bookworms-7/
-END:VEVENT
-BEGIN:VEVENT
-UID:ccc-ornaments-1223-2026-12-23@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261223T200000Z
-DTEND:20261223T220000Z
-SUMMARY:华人文化中心:毛根圣诞挂饰
-LOCATION:Chinese Culture Connection\, 75 Pleasant St\, Malden\, MA 02148
-DESCRIPTION:🎄 一起做毛根挂饰。\n费用:以官网为准\nhttps://
- chinesecultureconnection.org/event/create-for-wellness-11/
-URL:https://chinesecultureconnection.org/event/create-for-wellness-11/
-END:VEVENT
-BEGIN:VEVENT
 UID:snowport-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261228
 SUMMARY:Seaport Snowport 节日市集(免费\,到 12/27)
@@ -43,7 +21,7 @@ URL:https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-bo
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-kingdom-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270103
 SUMMARY:Downtown Crossing 动物胡桃夹子装置(免费)
@@ -52,5 +30,87 @@ DESCRIPTION:🐻 免费\,到 1/2。\n费用:免费\nhttps://www.thebostonca
  lendar.com/events/105-magical-things-to-do-in-boston-december-2026
 URL:https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-bo
  ston-december-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:uss-constitution-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20270101
+SUMMARY:宪法号战舰寒假周(免费)
+LOCATION:USS Constitution Museum\, Building 22\, Charlestown Navy Yard\, Bo
+ ston\, MA 02129
+DESCRIPTION:⚓ 每天有「海上生活」节目、船缝填补课\,做节
+ 日雪球和灯笼\,免费\,欢迎捐款。\n费用:免费\nhttps://mommyp
+ oppins.com/boston-kids/20-fun-things-for-boston-area-kids-to-do-over-holid
+ ay-break
+URL:https://mommypoppins.com/boston-kids/20-fun-things-for-boston-area-kids
+ -to-do-over-holiday-break
+END:VEVENT
+BEGIN:VEVENT
+UID:sowa-winter-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261228
+SUMMARY:SoWa 冬季市集(12 岁以下免费)
+LOCATION:SoWa Power Station\, 540 Harrison Ave\, Boston\, MA 02118
+DESCRIPTION:🎁 本地手作和美食市集\,12 岁以下免费\,成人 $1
+ 0。\n费用:成人 $10\,儿童免费\nhttps://mommypoppins.com/boston-kid
+ s/20-fun-things-for-boston-area-kids-to-do-over-holiday-break
+URL:https://mommypoppins.com/boston-kids/20-fun-things-for-boston-area-kids
+ -to-do-over-holiday-break
+END:VEVENT
+BEGIN:VEVENT
+UID:bpl-egleston-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T154500Z
+DTEND:20261231T170000Z
+SUMMARY:波士顿图书馆 Egleston Square 中午跨年(Little Groove)
+LOCATION:Boston Public Library – Egleston Square\, 2044 Columbus Ave\, Ro
+ xbury\, MA 02119
+DESCRIPTION:🎶 节日手工、装饰和 Little Groove 音乐表演\,适
+ 合 18 个月到 12 岁。\n费用:免费\nhttps://bpl.bibliocommons.com/e
+ vents/6aea33149d27a00045556fd7
+URL:https://bpl.bibliocommons.com/events/6aea33149d27a00045556fd7
+END:VEVENT
+BEGIN:VEVENT
+UID:first-night-boston-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T190000Z
+DTEND:20261231T051500Z
+SUMMARY:First Night 波士顿跨年(免费)
+LOCATION:Boston Common\, 139 Tremont St\, Boston\, MA 02111
+DESCRIPTION:🎆 下午起免费活动\,傍晚 6 点「人民游行」\,7 
+ 点 Boston Common 家庭烟花\,Frog Pond 冰上表演\,零点 Copley 广
+ 场烟花。2026 时间以官网为准。\n费用:免费\nhttps://www.theb
+ ostoncalendar.com/events/first-night-boston-2025-boston-common-new-year-s-
+ eve-fireworks
+URL:https://www.thebostoncalendar.com/events/first-night-boston-2025-boston
+ -common-new-year-s-eve-fireworks
+END:VEVENT
+BEGIN:VEVENT
+UID:patriot-place-first-night-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Patriot Place First Night(免费)
+LOCATION:Patriot Place\, 2 Patriot Pl\, Foxborough\, MA 02035
+DESCRIPTION:⛸️ 滑冰、冰雕、游戏和赠品\,晚上 7 点烟花。
+ \n费用:免费\nhttps://mommypoppins.com/boston-kids/20-fun-things-for-bo
+ ston-area-kids-to-do-over-holiday-break
+URL:https://mommypoppins.com/boston-kids/20-fun-things-for-boston-area-kids
+ -to-do-over-holiday-break
+END:VEVENT
+BEGIN:VEVENT
+UID:bessies-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Bessie's 下午跨年派对(Acton)
+LOCATION:Bessie's Barn\, Acton\, MA 01720
+DESCRIPTION:🎈 下午的儿童跨年派对和落球\,$19\,1 岁以下免
+ 费。时间以官网为准。\n费用:$19\nhttps://mommypoppins.com/bosto
+ n-kids/20-fun-things-for-boston-area-kids-to-do-over-holiday-break
+URL:https://mommypoppins.com/boston-kids/20-fun-things-for-boston-area-kids
+ -to-do-over-holiday-break
 END:VEVENT
 END:VCALENDAR

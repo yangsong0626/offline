@@ -8,8 +8,20 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:caaoc-chunwan-0109-2027-01-09@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270110T013000Z
+DTEND:20270110T053000Z
+SUMMARY:《盛宴》2027 羊年橙县华人春晚
+LOCATION:Irvine Barclay Theatre\, 4242 Campus Dr\, Irvine\, CA 92612
+DESCRIPTION:🧧 橙县华人协会主办:5:30–7 新春嘉年华展台游
+ 戏抽奖\,7–9:30 春晚演出。购票见官网。\n费用:以官网为
+ 准\nhttps://www.caaoc.org/
+URL:https://www.caaoc.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:christmas-market-oc-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270104
 SUMMARY:亨廷顿海滩 Christmas Market OC(免费\,到 1/3)
@@ -20,7 +32,7 @@ URL:https://enjoyorangecounty.com/whats-happening/
 END:VEVENT
 BEGIN:VEVENT
 UID:irvine-park-santas-village-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261231
 SUMMARY:尔湾公园 Santa's Village(免费\,到 12/30)
@@ -29,5 +41,104 @@ DESCRIPTION:🎅 免费\,部分项目另收费。\n费用:免费\nhttps://w
  ww.funwithkidsinla.com/post/free-christmas-events-los-angeles-2026
 URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
+END:VEVENT
+BEGIN:VEVENT
+UID:pretend-city-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T174000Z
+DTEND:20261231T220000Z
+SUMMARY:Pretend City「环游世界跨年」
+LOCATION:Pretend City Children's Museum\, 29 Hubble\, Irvine\, CA 92618
+DESCRIPTION:🌏 每次彩纸雨对应一个国家的午夜\,一边玩一
+ 边认识时区\,8 岁以下\,容易售罄。\n费用:以官网为准\nhtt
+ ps://mommypoppins.com/los-angeles-kids/event/events/pretend-city-new-years
+ -eve-around-the-world
+URL:https://mommypoppins.com/los-angeles-kids/event/events/pretend-city-new
+ -years-eve-around-the-world
+END:VEVENT
+BEGIN:VEVENT
+UID:costa-mesa-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T190000Z
+DTEND:20261231T203000Z
+SUMMARY:Costa Mesa Donald Dungan 图书馆中午跨年(免费)
+LOCATION:Costa Mesa – Donald Dungan Library\, 1855 Park Ave\, Costa Mesa\
+ , CA 92627
+DESCRIPTION:🎉 手工、音乐和倒数。\n费用:免费\nhttps://enjoyo
+ rangecounty.com/new-years-eve-events/
+URL:https://enjoyorangecounty.com/new-years-eve-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:garden-grove-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T190000Z
+DTEND:20261231T200000Z
+SUMMARY:Garden Grove Chapman 图书馆中午跨年(免费)
+LOCATION:Garden Grove Chapman Library\, 9182 Chapman Ave\, Garden Grove\, C
+ A 92841
+DESCRIPTION:🎈 免费中午跨年。\n费用:免费\nhttps://enjoyorangec
+ ounty.com/new-years-eve-events/
+URL:https://enjoyorangecounty.com/new-years-eve-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:tustin-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T191500Z
+DTEND:20261231T200000Z
+SUMMARY:Tustin 图书馆中午跨年舞会(免费)
+LOCATION:Tustin Library\, 345 E Main St\, Tustin\, CA 92780
+DESCRIPTION:🎶 OC 公共图书馆 18 个分馆都有免费中午跨年\,T
+ ustin 是舞会版。\n费用:免费\nhttps://enjoyorangecounty.com/new-ye
+ ars-eve-events/
+URL:https://enjoyorangecounty.com/new-years-eve-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:rsm-family-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270101T010000Z
+DTEND:20270101T050000Z
+SUMMARY:Rancho Santa Margarita 家庭跨年(免费)
+LOCATION:Central Park\, 30100 Avenida de las Banderas\, Rancho Santa Margar
+ ita\, CA 92688
+DESCRIPTION:🎶 现场音乐、游戏和充气城堡\,不用熬到午夜
+ 。\n费用:免费\nhttps://enjoyorangecounty.com/new-years-eve-events/
+URL:https://enjoyorangecounty.com/new-years-eve-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:la-habra-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:La Habra 儿童博物馆中午跨年和 50 周年
+LOCATION:Children's Museum at La Habra\, 301 S Euclid St\, La Habra\, CA 90
+ 631
+DESCRIPTION:🎈 中午气球雨\,也是博物馆 50 周年开幕。票价
+ 以官网为准。\n费用:以官网为准\nhttps://enjoyorangecounty.com/
+ new-years-eve-events/
+URL:https://enjoyorangecounty.com/new-years-eve-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:packing-house-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Anaheim Packing House 东岸时间倒数(免费)
+LOCATION:Anaheim Packing House\, 440 S Anaheim Blvd\, Anaheim\, CA 92805
+DESCRIPTION:🕘 按纽约时间晚 9 点倒数\,适合带孩子。\n费用
+ :免费\nhttps://enjoyorangecounty.com/new-years-eve-events/
+URL:https://enjoyorangecounty.com/new-years-eve-events/
+END:VEVENT
+BEGIN:VEVENT
+UID:ca-first-day-hike-oc-0101-2027-01-01@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:加州州立公园元旦徒步(橙县\,免费)
+LOCATION:California State Parks (OC)\, Crystal Cove State Park\, Newport Be
+ ach\, CA
+DESCRIPTION:🥾 元旦全州 80 多场免费导览徒步\,在官网按地
+ 区找橙县的公园\;停车费照常。\n费用:免费\nhttps://www.park
+ s.ca.gov/?page_id=30737
+URL:https://www.parks.ca.gov/?page_id=30737
 END:VEVENT
 END:VCALENDAR

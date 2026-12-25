@@ -8,27 +8,134 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:garfield-ridge-mahjong-1223-2026-12-23@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART:20261223T183000Z
-DTEND:20261223T203000Z
-SUMMARY:Garfield Ridge 图书馆学打麻将
-LOCATION:Chicago Public Library – Garfield Ridge\, 6348 S Archer Ave\, Ch
- icago\, IL 60638
-DESCRIPTION:🀄 免费。\n费用:免费\nhttps://chipublib.bibliocommons.
- com/events/6adb935e901b02002cc4a4f9
-URL:https://chipublib.bibliocommons.com/events/6adb935e901b02002cc4a4f9
+UID:chinatown-joy-luck-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T213000Z
+DTEND:20261226T223000Z
+SUMMARY:芝加哥华埠图书馆读书会:谭恩美《喜福会》(免费)
+LOCATION:Chicago Public Library – Chinatown\, 2100 S Wentworth Ave\, Chic
+ ago\, IL 60616
+DESCRIPTION:📚 每月一次的华人主题读书会\,本月读谭恩美
+ 《喜福会》\,青少年和成人都欢迎。\n费用:免费\nhttps://ch
+ ipublib.bibliocommons.com/events/6b047a9a290c832b02078d07
+URL:https://chipublib.bibliocommons.com/events/6b047a9a290c832b02078d07
 END:VEVENT
 BEGIN:VEVENT
-UID:christkindlmarket-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261225
-SUMMARY:Daley 广场圣诞市集(免费入场\,到 12/24)
-LOCATION:Daley Plaza\, 50 W Washington St\, Chicago\, IL 60602
-DESCRIPTION:🇩🇪 免费入场。\n费用:免费\nhttps://www.choosechic
- ago.com/blog/free-cheap/10-free-things-to-do-in-chicago/
-URL:https://www.choosechicago.com/blog/free-cheap/10-free-things-to-do-in-c
- hicago/
+UID:winterland-gallagher-1225-2026-12-25@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270101
+SUMMARY:Gallagher Way 冬日乐园圣诞市集(免费入场)
+LOCATION:Gallagher Way\, 3637 N Clark St\, Chicago\, IL 60613
+DESCRIPTION:🎄 Christkindlmarket 全家免费入场\,到 12/31。\n费用
+ :免费\nhttps://mommypoppins.com/chicago-kids/christmashanukkah/free-holi
+ day-events-for-chicago-kids
+URL:https://mommypoppins.com/chicago-kids/christmashanukkah/free-holiday-ev
+ ents-for-chicago-kids
+END:VEVENT
+BEGIN:VEVENT
+UID:cpl-kwanzaa-craft-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T200000Z
+DTEND:20261226T210000Z
+SUMMARY:North Austin 图书馆宽扎节亲子手工(免费)
+LOCATION:Chicago Public Library – North Austin\, 5724 W North Ave\, Chica
+ go\, IL 60639
+DESCRIPTION:🕯️ 宽扎节第一天的亲子手工\,本周各分馆还
+ 有宽扎节项链、肯特布装饰等活动\,见图书馆栏。\n费用:
+ 免费\nhttps://chipublib.bibliocommons.com/events/6b05cffcc0fd33003af427f
+ 6
+URL:https://chipublib.bibliocommons.com/events/6b05cffcc0fd33003af427f6
+END:VEVENT
+BEGIN:VEVENT
+UID:pullman-kwanzaa-1229-2026-12-29@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261229T200000Z
+DTEND:20261229T210000Z
+SUMMARY:Pullman 图书馆「宽扎节时间」(免费)
+LOCATION:Chicago Public Library – Pullman\, 11001 S Indiana Ave\, Chicago
+ \, IL 60628
+DESCRIPTION:🕯️ 全家一起认识宽扎节。\n费用:免费\nhttps://
+ chipublib.bibliocommons.com/events/6af33d0b4a0ad0ce70766dd7
+URL:https://chipublib.bibliocommons.com/events/6af33d0b4a0ad0ce70766dd7
+END:VEVENT
+BEGIN:VEVENT
+UID:northtown-noon-1230-2026-12-30@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261230T170000Z
+DTEND:20261230T180000Z
+SUMMARY:Northtown 图书馆「中午过新年」(免费)
+LOCATION:Chicago Public Library – Northtown\, 6800 N Western Ave\, Chicag
+ o\, IL 60645
+DESCRIPTION:⏰ 提前一天的中午倒数\,幼儿到 13 岁。\n费用:
+ 免费\nhttps://chipublib.bibliocommons.com/events/6b09d7e62c76170041cf4c5
+ 9
+URL:https://chipublib.bibliocommons.com/events/6b09d7e62c76170041cf4c59
+END:VEVENT
+BEGIN:VEVENT
+UID:kohl-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T143000Z
+DTEND:20261231T210000Z
+SUMMARY:Kohl 儿童博物馆跨年派对
+LOCATION:Kohl Children's Museum\, 2100 Patriot Blvd\, Glenview\, IL 60026
+DESCRIPTION:🎊 两场(8:30–11、12:30–3)\,现场音乐、手工和时
+ 代广场式彩纸倒数\,$36。\n费用:$36\nhttps://blockclubchicago.org
+ /2026/12/18/40-ways-to-celebrate-the-new-year-in-chicago-parties-fine-dini
+ ng-music-and-family-fun/
+URL:https://blockclubchicago.org/2026/12/18/40-ways-to-celebrate-the-new-ye
+ ar-in-chicago-parties-fine-dining-music-and-family-fun/
+END:VEVENT
+BEGIN:VEVENT
+UID:wonder-works-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T160000Z
+DTEND:20261231T180000Z
+SUMMARY:Wonder Works 儿童博物馆中午跨年
+LOCATION:Wonder Works Children's Museum\, 6445 W North Ave\, Oak Park\, IL 
+ 60302
+DESCRIPTION:🎉 上午 10 点和中午两场\,非会员 $30、会员 $15\,
+ Museums for All $10\,大人小孩都要票。\n费用:$15–30\nhttps://mo
+ mmypoppins.com/chicago-kids/new-years-eve-celebrations-for-chicago-kids
+URL:https://mommypoppins.com/chicago-kids/new-years-eve-celebrations-for-ch
+ icago-kids
+END:VEVENT
+BEGIN:VEVENT
+UID:warrenville-nye-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T163000Z
+DTEND:20261231T183000Z
+SUMMARY:Warrenville 公园区家庭跨年
+LOCATION:Warrenville Park District\, Warrenville\, IL 60555
+DESCRIPTION:🎈 DJ、充气城堡、小吃和中午气球雨\,2–10 岁\,
+ 需登记。费用以官网为准。\n费用:以官网为准\nhttps://myki
+ dlist.com/event/family-new-years-eve/2026-12-31/
+URL:https://mykidlist.com/event/family-new-years-eve/2026-12-31/
+END:VEVENT
+BEGIN:VEVENT
+UID:vodak-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T180000Z
+SUMMARY:Vodak-East Side 图书馆中午落球(免费)
+LOCATION:Chicago Public Library – Vodak-East Side\, 3710 E 106th St\, Chi
+ cago\, IL 60617
+DESCRIPTION:⏰ 游戏、手工\,中午落球\,免费。\n费用:免费\nht
+ tps://blockclubchicago.org/2026/12/18/40-ways-to-celebrate-the-new-year-in
+ -chicago-parties-fine-dining-music-and-family-fun/
+URL:https://blockclubchicago.org/2026/12/18/40-ways-to-celebrate-the-new-ye
+ ar-in-chicago-parties-fine-dining-music-and-family-fun/
+END:VEVENT
+BEGIN:VEVENT
+UID:near-north-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T173000Z
+DTEND:20261231T183000Z
+SUMMARY:Near North 图书馆中午跨年派对(免费)
+LOCATION:Chicago Public Library – Near North\, 310 W Division St\, Chicag
+ o\, IL 60610
+DESCRIPTION:🎉 图书馆中午跨年派对\,3–13 岁。\n费用:免费\
+ nhttps://chipublib.bibliocommons.com/events/6b1888e76aa6bd003a339e50
+URL:https://chipublib.bibliocommons.com/events/6b1888e76aa6bd003a339e50
 END:VEVENT
 END:VCALENDAR

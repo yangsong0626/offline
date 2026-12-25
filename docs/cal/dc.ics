@@ -8,8 +8,21 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:cam-dc-mahjong-0103-2027-01-03@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20270103T190000Z
+DTEND:20270103T230000Z
+SUMMARY:华盛顿美国华人博物馆新年麻将会
+LOCATION:Chinese American Museum DC\, 1218 16th St NW\, Washington\, DC 200
+ 36
+DESCRIPTION:🀄 港式麻将社新年特别场\,初学者和各水平都
+ 欢迎\,需购票。\n费用:以官网为准\nhttps://www.chineseamericanm
+ useum.org/upcomingevents
+URL:https://www.chineseamericanmuseum.org/upcomingevents
+END:VEVENT
+BEGIN:VEVENT
 UID:usbg-greenings-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
 SUMMARY:美国植物园 Season's Greenings(免费\,到 1/3)
@@ -20,22 +33,8 @@ DESCRIPTION:🚂 植物园小火车。\n费用:免费\nhttps://www.kidfrien
 URL:https://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
 END:VEVENT
 BEGIN:VEVENT
-UID:willard-caroling-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261224
-SUMMARY:Willard 酒店每晚圣诞颂歌(免费\,到 12/23)
-LOCATION:The Willard InterContinental\, 1401 Pennsylvania Ave NW\, Washingt
- on\, DC 20004
-DESCRIPTION:🎶 每晚合唱团演出\,免费。\n费用:免费\nhttps://m
- ommypoppins.com/washington-dc-kids/christmashanukkah/free-holiday-and-chri
- stmas-activities-and-events-for-kids-in-dc
-URL:https://mommypoppins.com/washington-dc-kids/christmashanukkah/free-holi
- day-and-christmas-activities-and-events-for-kids-in-dc
-END:VEVENT
-BEGIN:VEVENT
 UID:ellipse-holidays-1218-2026-12-18@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270101
 SUMMARY:白宫椭圆草坪节日(免费\,到 12/31)
@@ -46,7 +45,7 @@ URL:https://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
 END:VEVENT
 BEGIN:VEVENT
 UID:national-harbor-tree-1219-2026-12-19@noboringweekends
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261225T000000Z
 DTSTART:20261219T223000Z
 DTEND:20261220T003000Z
 SUMMARY:National Harbor 圣诞树灯光秀 + 周六烟花
@@ -57,5 +56,29 @@ DESCRIPTION:🎆 60 英尺圣诞树每晚灯光秀\,周六 5:30 后有烟
  vents-for-kids-in-dc
 URL:https://mommypoppins.com/washington-dc-kids/christmashanukkah/free-holi
  day-and-christmas-activities-and-events-for-kids-in-dc
+END:VEVENT
+BEGIN:VEVENT
+UID:noon-yards-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T150000Z
+DTEND:20261231T180000Z
+SUMMARY:Navy Yard「Noon Yards Eve」中午跨年(免费)
+LOCATION:The Yards Park\, 355 Water St SE\, Washington\, DC 20003
+DESCRIPTION:🚂 小火车、闪粉纹身、嘉年华游戏、DJ 和魔术\
+ ,中午大气球雨\,免费。\n费用:免费\nhttps://mommypoppins.com/wa
+ shington-dc-kids/event/events/noon-yards-eve
+URL:https://mommypoppins.com/washington-dc-kids/event/events/noon-yards-eve
+END:VEVENT
+BEGIN:VEVENT
+UID:shipgarten-1231-2026-12-31@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261231T170000Z
+DTEND:20261231T220000Z
+SUMMARY:Shipgarten 下午气球雨(免费入场)
+LOCATION:Shipgarten\, Tysons\, VA 22102
+DESCRIPTION:🎈 下午 2 点巨型气球雨\,免费入场\;具体地点以
+ 官网为准。\n费用:免费\nhttps://www.kidfriendlydc.com/2026/12/23/n
+ ewyearseve202627/
+URL:https://www.kidfriendlydc.com/2026/12/23/newyearseve202627/
 END:VEVENT
 END:VCALENDAR
