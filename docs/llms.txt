@@ -16,7 +16,7 @@ Each city has a fixed weekend page that is replaced weekly, plus a subscribable 
 - [芝加哥本周末活动](https://noboringweekends.pages.dev/chi/): 10 个活动，芝加哥华埠图书馆读书会:谭恩美《喜福会》(免费)、Gallagher Way 冬日乐园圣诞市集(免费入场)、North Austin 图书馆宽扎节亲子手工(免费)
 - [休斯顿本周末活动](https://noboringweekends.pages.dev/hou/): 12 个活动，Lyric Market Jingle & Mingle(免费,到 12/31)、The Woodlands Market Street 灯光秀(免费)、River Oaks 圣诞灯(免费)
 - [达拉斯本周末活动](https://noboringweekends.pages.dev/dal/): 10 个活动，阿灵顿 Interlochen 社区圣诞灯(免费,到 12/25)、Plano Deerfield 社区圣诞灯(免费)、达拉斯植物园儿童花园中午落球
-- [华盛顿 DC本周末活动](https://noboringweekends.pages.dev/dc/): 6 个活动，华盛顿美国华人博物馆新年麻将会、美国植物园 Season's Greenings(免费,到 1/3)、白宫椭圆草坪节日(免费,到 12/31)
+- [华盛顿 DC本周末活动](https://noboringweekends.pages.dev/dc/): 8 个活动，华盛顿美国华人博物馆新年麻将会、美国植物园 Season's Greenings(免费,到 1/3)、白宫椭圆草坪节日(免费,到 12/31)
 - [橙县 / 尔湾本周末活动](https://noboringweekends.pages.dev/oc/): 11 个活动，《盛宴》2027 羊年橙县华人春晚、亨廷顿海滩 Christmas Market OC(免费,到 1/3)、尔湾公园 Santa's Village(免费,到 12/30)
 - [圣地亚哥本周末活动](https://noboringweekends.pages.dev/sd/): 8 个活动，科罗纳多酒店灯光秀(免费,到 1/3)、圣地亚哥历史中心「Let There Be Light」(建议捐款)、Malcolm X 图书馆宽扎节庆祝(免费)
 - [亚特兰大本周末活动](https://noboringweekends.pages.dev/atl/): 11 个活动，Colony Square 每晚圣诞树灯光秀(免费,到 12/25)、Dunwoody Brook Run 公园灯光(免费)、ArtsXchange 宽扎节庆祝(免费)
@@ -33,7 +33,7 @@ Each city has a fixed weekend page that is replaced weekly, plus a subscribable 
 - [Chicago weekend events](https://noboringweekends.pages.dev/en/chi/): 10 events, e.g. Winterland at Gallagher Way; Family Craft Time: Kwanzaa Crafts at North Austin Library; Chinatown Cultural Reads: The Joy Luck Club
 - [Houston weekend events](https://noboringweekends.pages.dev/en/hou/): 12 events, e.g. Jingle & Mingle at Lyric Market; Market Street in Lights; River Oaks Christmas Lights
 - [Dallas weekend events](https://noboringweekends.pages.dev/en/dal/): 10 events, e.g. Interlochen Lights; Deerfield Holiday Lights; Noon Year's Eve at the Dallas Arboretum
-- [Washington DC weekend events](https://noboringweekends.pages.dev/en/dc/): 6 events, e.g. Season's Greenings at the U.S. Botanic Garden; Holidays on the Ellipse; National Harbor tree light show
+- [Washington DC weekend events](https://noboringweekends.pages.dev/en/dc/): 8 events, e.g. Season's Greenings at the U.S. Botanic Garden; Holidays on the Ellipse; National Harbor tree light show
 - [Orange County weekend events](https://noboringweekends.pages.dev/en/oc/): 11 events, e.g. Christmas Market OC; Santa's Village at Irvine Park; New Year's Eve Around the World at Pretend City
 - [San Diego weekend events](https://noboringweekends.pages.dev/en/sd/): 8 events, e.g. Hotel del Coronado light show; Let There Be Light at San Diego History Center; Kwanzaa Celebration (Umoja) at Malcolm X Library
 - [Atlanta weekend events](https://noboringweekends.pages.dev/en/atl/): 11 events, e.g. Nightly tree shows at Colony Square; Holiday Lights at Brook Run Park; Kwanzaa celebration at ArtsXchange

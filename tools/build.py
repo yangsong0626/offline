@@ -13,10 +13,7 @@ Site URL: tools/site.json "url", or the SITE_URL environment variable.
 """
 import html, json, os, re, sys
 from datetime import datetime, timedelta
-try:
-    from zoneinfo import ZoneInfo
-except ImportError:  # pragma: no cover
-    ZoneInfo = None
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -72,21 +69,18 @@ def local_dt(date, time, tz):
     extra = timedelta(0)
     if time.startswith("24:"):  # "24:00" means midnight at the end of the day
         time, extra = "00:" + time[3:], timedelta(days=1)
-    dt = datetime.strptime(date + " " + time, "%Y-%m-%d %H:%M") + extra
-    if ZoneInfo:
-        try: return dt.replace(tzinfo=ZoneInfo(tz))
-        except Exception: pass
-    return None
+    return (datetime.strptime(date + " " + time, "%Y-%m-%d %H:%M") + extra).replace(tzinfo=ZoneInfo(tz))
 
 def iso(date, time, tz):
-    if not time: return date
-    dt = local_dt(date, time, tz)
-    return dt.isoformat() if dt else date + "T" + time
+    return local_dt(date, time, tz).isoformat() if time else date
+
+def alternates(url_of):
+    """hreflang pairs for a page that exists in both languages; Chinese is the default."""
+    return [("zh-CN", url_of("zh")), ("en", url_of("en")), ("x-default", url_of("zh"))]
 
 def seo_block(lang, title, desc, cid, image, ld):
     canon = page_url(cid, lang)
-    alts = "".join(f'<link rel="alternate" hreflang="{h}" href="{esc(u)}">\n' for h, u in
-                   (("zh-CN", page_url(cid, "zh")), ("en", page_url(cid, "en")), ("x-default", page_url(cid, "zh"))))
+    alts = "".join(f'<link rel="alternate" hreflang="{h}" href="{esc(u)}">\n' for h, u in alternates(lambda l: page_url(cid, l)))
     return (f'<!--seo-->\n<title>{esc(title)}</title>\n<meta name="description" content="{esc(desc)}">\n'
             f'<link rel="canonical" href="{esc(canon)}">\n{alts}'
             f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="{esc(L[lang]["name"])}">\n'
@@ -245,6 +239,15 @@ def write(path, text, newline=None):
 
 def guide_url(cid, lang): return page_url(cid, lang) + "guides/free/"
 
+def sitemap(pages):
+    """pages: [(url_of(lang), lastmod, changefreq)] for pages that exist in both languages."""
+    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
+          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    for url_of, lastmod, freq in pages:
+        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>' for h, u in alternates(url_of))
+        sm += [f'  <url><loc>{url_of(lang)}</loc><lastmod>{lastmod}</lastmod><changefreq>{freq}</changefreq>{alts}</url>' for lang in ("zh", "en")]
+    return "\n".join(sm + ["</urlset>"]) + "\n"
+
 def llms_txt(data, guides=(), season_guides=(), season=None):
     cities, wk = data["cities"], data["weekend"]
     out = [f'# {SITE["name_zh"]} {SITE["name_en"]}', "",
@@ -288,67 +291,44 @@ def main():
     write(os.path.join(DOCS, "index.html"), build_page(tpl, "zh", None, data))
     tpl = open(os.path.join(DOCS, "index.html"), encoding="utf-8").read()
     write(os.path.join(DOCS, "en", "index.html"), build_page(tpl, "en", None, data))
-    urls = [(None)]
     for cid, c in cities.items():
         write(os.path.join(DOCS, cid, "index.html"), build_page(tpl, "zh", cid, data))
         write(os.path.join(DOCS, "en", cid, "index.html"), build_page(tpl, "en", cid, data))
         write(os.path.join(DOCS, "cal", cid + ".ics"), ics(cid, c, sorted(c["events"], key=sort_key), stamp), newline="")
-        urls.append(cid)
+    pages = [((lambda l, cid=cid: page_url(cid, l)), data["updated"], "weekly") for cid in [None, *cities]]
 
     # Free / discount guides for cities that have rules in deals.json.
-    deals_path = os.path.join(DOCS, "deals.json")
-    deals = json.load(open(deals_path, encoding="utf-8")) if os.path.exists(deals_path) else {"deals": [], "updated": data["updated"]}
-    deals_updated, guides = deals["updated"], []
+    deals = json.load(open(os.path.join(DOCS, "deals.json"), encoding="utf-8"))
+    guides = []
     for cid, c in cities.items():
         mine = D.for_city(deals["deals"], cid)
         if not mine: continue
-        alts = [("zh-CN", guide_url(cid, "zh")), ("en", guide_url(cid, "en")), ("x-default", guide_url(cid, "zh"))]
+        url_of = lambda l, cid=cid: guide_url(cid, l)
         for lang in ("zh", "en"):
-            out = D.guide_html(cid, c, mine, lang, data, guide_url, f"{URL}/og/{cid}.png", alts)
+            out = D.guide_html(cid, c, mine, lang, data, guide_url, f"{URL}/og/{cid}.png", alternates(url_of))
             write(os.path.join(DOCS, *(["en"] if lang == "en" else []), cid, "guides", "free", "index.html"), out)
         guides.append(cid)
+        pages.append((url_of, deals["updated"], "monthly"))
 
     # Seasonal guides (docs/seasonal.json): one page per city for the current season.
-    sz_path = os.path.join(DOCS, "seasonal.json")
-    sz = json.load(open(sz_path, encoding="utf-8")) if os.path.exists(sz_path) else None
-    season_guides = []
-    if sz:
-        slug = sz["season"]["slug"]
-        surl = lambda cid, lang: SZ.guide_url_for(page_url, cid, lang, slug)
-        for cid, c in cities.items():
-            mine = SZ.for_city(sz["items"], cid, data["updated"])
-            if not mine: continue
-            alts = [("zh-CN", surl(cid, "zh")), ("en", surl(cid, "en")), ("x-default", surl(cid, "zh"))]
-            for lang in ("zh", "en"):
-                out = SZ.guide_html(cid, c, mine, lang, sz, sz["season"], page_url, f"{URL}/og/{cid}.png", alts)
-                write(os.path.join(DOCS, *(["en"] if lang == "en" else []), cid, "guides", slug, "index.html"), out)
-            season_guides.append((cid, surl(cid, "zh"), surl(cid, "en")))
-
-    sm = ['<?xml version="1.0" encoding="UTF-8"?>',
-          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
-    for cid in urls:
-        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{page_url(cid, l)}"/>'
-                       for h, l in (("zh-CN", "zh"), ("en", "en"), ("x-default", "zh")))
+    sz = json.load(open(os.path.join(DOCS, "seasonal.json"), encoding="utf-8"))
+    slug, season_guides = sz["season"]["slug"], []
+    for cid, c in cities.items():
+        mine = SZ.for_city(sz["items"], cid, data["updated"])
+        if not mine: continue
+        url_of = lambda l, cid=cid: SZ.guide_url_for(page_url, cid, l, slug)
         for lang in ("zh", "en"):
-            sm.append(f'  <url><loc>{page_url(cid, lang)}</loc><lastmod>{data["updated"]}</lastmod>'
-                      f'<changefreq>weekly</changefreq>{alts}</url>')
-    for cid in guides:
-        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{guide_url(cid, l)}"/>'
-                       for h, l in (("zh-CN", "zh"), ("en", "en"), ("x-default", "zh")))
-        for lang in ("zh", "en"):
-            sm.append(f'  <url><loc>{guide_url(cid, lang)}</loc><lastmod>{deals_updated}</lastmod><changefreq>monthly</changefreq>{alts}</url>')
-    for cid, zh_url, en_url in season_guides:
-        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{h}" href="{u}"/>' for h, u in (("zh-CN", zh_url), ("en", en_url), ("x-default", zh_url)))
-        for u in (zh_url, en_url):
-            sm.append(f'  <url><loc>{u}</loc><lastmod>{sz["updated"]}</lastmod><changefreq>weekly</changefreq>{alts}</url>')
-    sm.append("</urlset>")
-    write(os.path.join(DOCS, "sitemap.xml"), "\n".join(sm) + "\n")
+            out = SZ.guide_html(cid, c, mine, lang, sz, sz["season"], page_url, f"{URL}/og/{cid}.png", alternates(url_of))
+            write(os.path.join(DOCS, *(["en"] if lang == "en" else []), cid, "guides", slug, "index.html"), out)
+        season_guides.append((cid, url_of("zh"), url_of("en")))
+        pages.append((url_of, sz["updated"], "weekly"))
+    write(os.path.join(DOCS, "sitemap.xml"), sitemap(pages))
     robots = ["# Search engines and AI assistants are welcome / 欢迎搜索引擎和 AI 搜索抓取",
               "User-agent: *", "Allow: /", "Disallow: /xhs.html", ""]
     for bot in AI_BOTS: robots += [f"User-agent: {bot}", "Allow: /", "Disallow: /xhs.html", ""]
     robots.append(f"Sitemap: {URL}/sitemap.xml")
     write(os.path.join(DOCS, "robots.txt"), "\n".join(robots) + "\n")
-    write(os.path.join(DOCS, "llms.txt"), llms_txt(data, guides, season_guides, sz and sz["season"]))
+    write(os.path.join(DOCS, "llms.txt"), llms_txt(data, guides, season_guides, sz["season"]))
     write(os.path.join(DOCS, "404.html"), not_found(cities))
     print(f"built {len(cities)} cities x 2 languages, {len(guides)} free-day guides, {len(season_guides)} seasonal guides, feeds, sitemap, robots and llms.txt for {URL}")
 
