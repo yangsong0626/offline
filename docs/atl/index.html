@@ -152,6 +152,8 @@ details.cal summary::-webkit-details-marker{display:none}
 .plan li.leg{color:var(--muted);font-size:12.5px;padding-left:4.2em}
 .plan .pick{margin:4px 0 0;font-size:13px}
 .plan .swap{border:0;background:none;color:var(--accent);font-size:12.5px;cursor:pointer;padding:0;margin-left:6px}
+.chip.go{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600}
+#plan-box>summary h3{color:var(--accent)}
 .planbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px;font-size:14px}
 .planbar select{font:inherit;padding:3px 6px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
 .deals .more{display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:var(--accent)}
@@ -676,6 +678,7 @@ function render(){
   if(!days.some(function(d){return d[0]===S.day}))S.day="all";
   $("filters").innerHTML=days.map(function(d){return '<button type="button" class="chip" data-day="'+d[0]+'" aria-pressed="'+(S.day===d[0])+'">'+esc(d[1])+'</button>'}).join("")+'<span class="gap"></span>'+
    [["asian",t("asian")],["free",t("free")],["indoor",t("indoor")]].map(function(f){return '<button type="button" class="chip" data-flag="'+f[0]+'" aria-pressed="'+S[f[0]]+'">'+esc(f[1])+'</button>'}).join("")+
+   (pl.length?'<button type="button" class="chip go" data-popen="1">'+esc(t("planTitle"))+'</button>':'')+
    (pl.some(function(e){return e.geo})?'<button type="button" class="chip" data-near="1" aria-pressed="'+(S.near&&!!S.me)+'">'+esc(S.me&&S.meZip?fmt(t("nearZip"),{z:S.meZip}):t("near"))+'</button>':'');
   $("aud").innerHTML=[["all","audAll"],["family","audFamily"],["adult","audAdult"]].map(function(a){return '<button type="button" data-aud="'+a[0]+'" aria-pressed="'+(S.aud===a[0])+'">'+esc(t(a[1]))+'</button>'}).join("");
   var all=c.events,base=pl.filter(function(e){return e.date<=winEnd()&&forAud(e)}),as=base.filter(function(e){return e.tier!=="C"}).length,list=visible(c);
@@ -720,11 +723,12 @@ function toast(msg){var el=$("toast");el.textContent=msg;el.classList.add("on");
 
 /* ---------- events ---------- */
 document.addEventListener("click",function(ev){
-  var b=ev.target.closest("[data-libf],[data-libmore],[data-near],[data-city],[data-aud],[data-day],[data-flag],[data-copy],[data-ics],[data-share],[data-subcopy],[data-pday],[data-pflag],[data-pswap],[data-pics],[data-pshare]"),open=document.querySelectorAll("details.cal[open]");
+  var b=ev.target.closest("[data-libf],[data-libmore],[data-near],[data-city],[data-aud],[data-day],[data-flag],[data-copy],[data-ics],[data-share],[data-subcopy],[data-popen],[data-pday],[data-pflag],[data-pswap],[data-pics],[data-pshare]"),open=document.querySelectorAll("details.cal[open]");
   if(!ev.target.closest("details.cal"))open.forEach(function(d){d.removeAttribute("open")});
   else open.forEach(function(d){if(!d.contains(ev.target))d.removeAttribute("open")});
   if(!b)return;
-  if(b.dataset.pday){S.plan.day=b.dataset.pday;S.plan.x=[];render()}
+  if(b.dataset.popen){var pb0=$("plan-box");if(pb0){pb0.open=true;pb0.scrollIntoView({behavior:"smooth",block:"start"})}}
+  else if(b.dataset.pday){S.plan.day=b.dataset.pday;S.plan.x=[];render()}
   else if(b.dataset.pflag){S.plan[b.dataset.pflag]=!S.plan[b.dataset.pflag];S.plan.x=[];render()}
   else if(b.dataset.pswap){S.plan.x.push(b.dataset.pswap);render()}
   else if(b.dataset.pshare){var pt=planText();if(navigator.share&&NARROW.matches)navigator.share({text:pt}).catch(function(){});else copyText(pt,t("planShared"))}
