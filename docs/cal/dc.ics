@@ -58,6 +58,30 @@ URL:https://mommypoppins.com/washington-dc-kids/christmashanukkah/free-holi
  day-and-christmas-activities-and-events-for-kids-in-dc
 END:VEVENT
 BEGIN:VEVENT
+UID:dar-kwanzaa-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T160000Z
+DTEND:20261226T200000Z
+SUMMARY:DAR 博物馆宽扎节「团结」日(免费)
+LOCATION:DAR Museum\, 1776 D St NW\, Washington\, DC 20006
+DESCRIPTION:🎨 宽扎节第一天的免费家庭活动\,可在官网登
+ 记。\n费用:免费\nhttps://www.dar.org/museum
+URL:https://www.dar.org/museum
+END:VEVENT
+BEGIN:VEVENT
+UID:acm-kwanzaa-1226-2026-12-26@noboringweekends
+DTSTAMP:20261225T000000Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:安娜考斯蒂亚社区博物馆宽扎节七日(免费\,到 1/1)
+LOCATION:Smithsonian Anacostia Community Museum\, 1901 Fort Pl SE\, Washing
+ ton\, DC 20020
+DESCRIPTION:🕯️ 每天中午一场\,对应宽扎节七原则之一\,12/
+ 26 是「团结」。免费\,建议网上登记\;安排以官网为准。\
+ n费用:免费\nhttps://anacostia.si.edu/kwanzaa
+URL:https://anacostia.si.edu/kwanzaa
+END:VEVENT
+BEGIN:VEVENT
 UID:noon-yards-1231-2026-12-31@noboringweekends
 DTSTAMP:20261225T000000Z
 DTSTART:20261231T150000Z
