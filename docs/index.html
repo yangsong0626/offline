@@ -149,6 +149,11 @@ details.cal summary::-webkit-details-marker{display:none}
 .deals li a{color:var(--ink);text-underline-offset:3px}
 .deals li .badge{font-size:11px;padding:1px 7px;margin-left:4px;vertical-align:1px}
 .deals .who{color:var(--muted);font-size:12.5px}
+.plan li.leg{color:var(--muted);font-size:12.5px;padding-left:4.2em}
+.plan .pick{margin:4px 0 0;font-size:13px}
+.plan .swap{border:0;background:none;color:var(--accent);font-size:12.5px;cursor:pointer;padding:0;margin-left:6px}
+.planbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px;font-size:14px}
+.planbar select{font:inherit;padding:3px 6px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
 .deals .more{display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:var(--accent)}
 .deals>.more:first-child{margin-top:0}
 .subcal summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;font-size:14px;color:var(--accent);font-weight:600}
@@ -213,6 +218,7 @@ button.link{border:0;background:none;padding:0;cursor:pointer;font:inherit;font-
   <div class="filters" id="filters"></div>
   <p class="count" id="count"></p>
   <details class="subcal" id="subcal"></details>
+  <section class="deals" id="plan" hidden></section>
   <section class="deals" id="deals" hidden></section>
   <section class="deals" id="seasonal" hidden></section>
   <section class="deals" id="library" hidden></section>
@@ -254,7 +260,8 @@ var T={
   eventsFail:"活动数据加载失败,请刷新页面重试。",
   docTitle:"{c}周末去哪儿 · 周末不无聊",dealsTitle:"💸 本周能用的免费 / 优惠({n})",dealsAny:"随时",dealsMore:"📖 {c}免费博物馆日 & 优惠全攻略 →",szTitle:"🎄 季节限定 · 本周开放({n})",szSoon:"{d} 开幕",szNew:"本周新开",szLast:"本周结束",szEnds:"{d} 结束",szUntil:"至 {d}",szMore:"📖 {c}{s}灯光、市集、溜冰全攻略 →",libTitle:"📚 图书馆免费活动({n})",libZh:"中文",libKids:"亲子",libMore:"{n} 个分馆",libLater:"之后的中文活动",libAll:"全部",libWeek:"本周",libWkend:"周末",libShow:"再显示 {n} 个",libOf:"按推荐排序 · 共 {n} 个",moreTitle:"🗂️ 更多活动({n})",moreNote:"来自各活动来源日历,还没整理成中文卡片;时间地点以官网为准。",libNote:"图书馆活动都免费,每周从各图书馆官网自动更新;名额和时间以官网为准。",share:"💌 约人一起去",shared:"邀请已复制,粘贴到微信发给 TA 吧",invite:"{w}，一起去「{t}」吗？",today:"今天",tomorrow:"明天",thisWk:"这",nextWk:"下",
   subTitle:"📅 订阅{c}活动到日历(每周自动更新)",subApple:"Apple 日历 / Outlook",subGoogle:"Google 日历",subCopy:"复制订阅链接",subCopied:"订阅链接已复制",
-  instTitle:"把「周末不无聊」装到手机上",instText:"像 App 一样从主屏幕打开,没网也能看。",instIos:"点 Safari 底部的分享按钮 ⬆️,再选「添加到主屏幕」。",instGo:"安装"},
+  instTitle:"把「周末不无聊」装到手机上",instText:"像 App 一样从主屏幕打开,没网也能看。",instIos:"点 Safari 底部的分享按钮 ⬆️,再选「添加到主屏幕」。",instGo:"安装",
+  planTitle:"🗓️ 帮我排一天",planFrom:"出发",planTo:"回家",planKids:"带小孩",planFree:"只要免费",planRain:"那天降水概率 {p}%,只排了室内活动。",planLoc:"点上面的「📍 离我最近」或输入邮编,路上时间会算得更准。",planLunch:"🍜 午饭 / 休息",planLeg:"🚗 路上约 {n} 分钟",planSwap:"换一个",planMap:"🗺️ 地图路线",planIcs:"📅 加入日历",planShare:"💬 发给家人朋友",planHead:"{d} 一起出去玩吧:",planShared:"行程已复制,发给想一起去的人吧",planEmpty:"这天在这个时间段里排不出合适的活动,换一天或放宽条件试试。",planNote:"路上时间按直线距离粗略估算,点「地图路线」看实际交通;时间和票价以官网为准。"},
  en:{eyebrow:"Updated Fridays, topped up Mondays",headline:"Where to go this weekend",why:"✨ The moment",tips:"📝 Tips",cityHead:"Things to Do in {c} This Weekend",citySub:"Family-friendly and grown-up events in {c} this weekend and next week: festivals, shows, food, outdoors, free days and Asian community events.",sub:"Weekend and weekday picks for families and grown-ups: festivals, shows, food, outdoors and Asian community events, in date order.",
   audAll:"Everything",audFamily:"Family",audAdult:"Grown-ups",badgeFamily:"Family",badgeAdult:"Grown-ups",badgeAll:"All ages",tbd:"See site for times",
   addrPh:"ZIP, address or city, e.g. 11354 or Edison, NJ",go:"Switch city",
@@ -273,7 +280,8 @@ var T={
   eventsFail:"Could not load events. Please refresh.",
   docTitle:"Things to do in {c} this weekend · No Boring Weekends",dealsTitle:"💸 Free & discount days this week ({n})",dealsAny:"Any day",dealsMore:"📖 Free museum days & discounts in {c} →",szTitle:"🎄 Seasonal · open this week ({n})",szSoon:"Opens {d}",szNew:"New this week",szLast:"Last week",szEnds:"Ends {d}",szUntil:"To {d}",szMore:"📖 {c} {s} guide: lights, markets & skating →",libTitle:"📚 Free library events ({n})",libZh:"Chinese",libKids:"Kids",libMore:"{n} branches",libLater:"Later, in Chinese",libAll:"All",libWeek:"This week",libWkend:"Weekend",libShow:"Show {n} more",libOf:"Best first · {n} in all",moreTitle:"🗂️ More events ({n})",moreNote:"From the source calendars, not yet written up; check times and places on the event site.",libNote:"Library programs are free and refreshed weekly from each library's site; check spots and times there.",share:"💌 Invite someone",shared:"Invite copied. Paste it into a message!",invite:"Want to go to {t} together {w}?",today:"today",tomorrow:"tomorrow",thisWk:"",nextWk:"",
   subTitle:"📅 Subscribe to {c} events (updates weekly)",subApple:"Apple Calendar / Outlook",subGoogle:"Google Calendar",subCopy:"Copy feed link",subCopied:"Feed link copied",
-  instTitle:"Get No Boring Weekends on your phone",instText:"Open it from your home screen like an app, even offline.",instIos:"Tap Safari's Share button ⬆️, then \"Add to Home Screen\".",instGo:"Install"}
+  instTitle:"Get No Boring Weekends on your phone",instText:"Open it from your home screen like an app, even offline.",instIos:"Tap Safari's Share button ⬆️, then \"Add to Home Screen\".",instGo:"Install",
+  planTitle:"🗓️ Plan my day",planFrom:"Leave",planTo:"Home by",planKids:"With kids",planFree:"Free only",planRain:"{p}% chance of rain that day, so only indoor stops.",planLoc:"Tap 📍 Nearest above or enter your ZIP for better travel times.",planLunch:"🍜 Lunch / break",planLeg:"🚗 About {n} min on the road",planSwap:"Swap",planMap:"🗺️ Route in Maps",planIcs:"📅 Add to calendar",planShare:"💬 Send to family & friends",planHead:"Let's go out on {d}:",planShared:"Plan copied. Send it to whoever is coming",planEmpty:"Nothing fits this day and time window. Try another day or loosen the filters.",planNote:"Travel times are rough straight-line estimates; open the route for real directions. Check official sites for times and prices."}
 };
 var WD={zh:["周日","周一","周二","周三","周四","周五","周六"],en:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]};
 var ICON={
@@ -310,7 +318,7 @@ var ZIP3=[ // [from,to,city]
 var FSA={v:"van",m:"tor",l:"tor"}; // Canadian postal code first letter
 var TZ_DEFAULT={"America/New_York":"nyc","America/Detroit":"nyc","America/Chicago":"chi","America/Los_Angeles":"la","America/Denver":"chi","America/Phoenix":"la","America/Toronto":"tor","America/Vancouver":"van"};
 
-var S={deals:[],season:null,lib:null,lang:"zh",city:"nyc",aud:"all",day:"all",asian:false,free:false,indoor:false,near:false,me:null,libc:{},libF:"all",libN:30,more:null,wx:{},meZip:"",zips:null,data:null,hint:["tz"]};
+var S={deals:[],season:null,lib:null,lang:"zh",city:"nyc",aud:"all",day:"all",asian:false,free:false,indoor:false,near:false,me:null,libc:{},libF:"all",libN:30,more:null,wx:{},meZip:"",zips:null,plan:{day:"",from:"10:00",to:"18:00",kids:null,free:false,x:[]},data:null,hint:["tz"]};
 var $=function(id){return document.getElementById(id)};
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function fmt(s,o){return s.replace(/\{(\w+)\}/g,function(_,k){return o[k]})}
@@ -376,7 +384,7 @@ function resolveCity(q){
     if(hit&&a.length>bl){best=id;bl=a.length}})});
   return best
 }
-function setCity(id,hint){S.city=id;S.libF="all";S.libN=30;S.hint=hint;store("kids.city",id);syncUrl();render()}
+function setCity(id,hint){S.city=id;S.plan.x=[];S.libF="all";S.libN=30;S.hint=hint;store("kids.city",id);syncUrl();render()}
 function cityPath(id){return (S.lang==="en"?"en/":"")+id+"/"}
 function syncUrl(){if(location.protocol.indexOf("http")!==0||!S.data)return;try{history.replaceState(null,"",new URL(cityPath(S.city),ROOT).href+location.hash)}catch(e){}}
 function onCityUrl(){return !!window.PAGE_CITY||(S.data&&new RegExp("/("+Object.keys(S.data.cities).join("|")+")/$").test(location.pathname))}
@@ -426,8 +434,9 @@ function onDay(e,k){if(k==="later")return e.date>winEnd();if(e.date>winEnd())ret
   for(var i=0;i<14&&d<=last;i++){var w=dow(d);if(k==="mid"?w>=1&&w<=4:w===({fri:5,sat:6,sun:0})[k])return true;d=addMinutes(d,"00:00",1440).date}
   return false}
 /* Straight-line distance from the visitor (only if they tapped 📍 and allowed location) to an event's "geo" (tools/geocode.py). */
-function distKm(g){if(!S.me||!g)return null;var r=Math.PI/180,a=Math.sin((g[0]-S.me[0])*r/2),b=Math.sin((g[1]-S.me[1])*r/2);
-  return 12742*Math.asin(Math.sqrt(a*a+Math.cos(S.me[0]*r)*Math.cos(g[0]*r)*b*b))}
+function km(p,g){var r=Math.PI/180,a=Math.sin((g[0]-p[0])*r/2),b=Math.sin((g[1]-p[1])*r/2);
+  return 12742*Math.asin(Math.sqrt(a*a+Math.cos(p[0]*r)*Math.cos(g[0]*r)*b*b))}
+function distKm(g){return S.me&&g?km(S.me,g):null}
 function distLabel(g){var k=distKm(g);if(k===null)return "";var metric=S.city==="tor"||S.city==="van",n=metric?k:k/1.609;
   return fmt(t(metric?"distKm":"distMi"),{n:n<1?"<1":n<10?n.toFixed(1):Math.round(n)})}
 function locate(){
@@ -573,6 +582,76 @@ function moreHtml(){
      '<br><span class="who">'+esc([x.start.length>10&&x.start.slice(11,16)!=="00:00"?timeLabel(x.start.slice(11,16)):"",x.place].filter(Boolean).join(" · "))+'</span></span></li>'}).join("")+
    '</ul><p class="who" style="margin-top:8px">'+esc(t("moreNote"))+'</p></details>'
 }
+/* ---------- 帮我排一天: a one-day plan from this week's events and seasonal items, worked out in the browser ----------
+   Stops are picked greedily: fixed-time events at their time, open-all-day ones in the gaps, scored by the page's own
+   ranking (Chinese/Asian tier, editor picks, free) minus travel and waiting. Travel is straight-line distance at ~30 km/h
+   plus 10 minutes; the Maps link gives real directions. Rain (>=50%) keeps only indoor stops; kids cap the day at 3 stops. */
+var WALK_IN=["lights","market","rink","exhibit"]; /* seasonal kinds you can drop in on; shows, trains and parades have set times */
+function mins(s){var x=hm(s);return x.h*60+x.m}
+function clock(n){return pad(Math.floor(n/60))+":"+pad(n%60)}
+function planDays(){var c=S.data.cities[S.city],td=todayIn(c.tz),wk=S.data.week||S.data.weekend,out=[],d=wk.start;
+  while(d<=wk.end){if(d>=td)out.push(d);d=nextDay(d)}return out}
+function rainPop(d){var w=S.wx[S.city],x=w&&w.days&&w.days.filter(function(v){return v.date===d})[0];return x?x.pop:0}
+function drive(a,b){return Math.ceil((km(a,b)/30*60+10)/5)*5}
+function planStops(d){
+  var P=S.plan,L=S.lang==="zh"?"zh":"en",wet=rainPop(d)>=50,out=[];
+  function ok(x){return !(P.kids&&x.audience==="adult")&&!(P.free&&!x.free)&&!(wet&&!x.indoor)}
+  function base(x){return (x.tier==="A"?30:x.tier==="B"?20:0)+(x.why_zh?25:0)+(x.free?5:0)}
+  S.data.cities[S.city].events.forEach(function(e){
+    if((e.from||e.date)>d||(e.end_date||e.date)<d||!ok(e))return;
+    var a=e.start?mins(e.start):null,b=e.end?mins(e.end):null;if(a!==null&&(b===null||b<=a))b=a+120;
+    var span=a!==null&&b-a>=180;  /* a long opening window (e.g. 9:00–17:00) is visited, not attended start to finish */
+    out.push({x:e,fixed:a!==null&&!span,open:a===null?600:a,close:a===null?1080:b,dur:a===null?90:span?120:b-a,score:base(e)})});
+  ((S.season&&S.season.items)||[]).forEach(function(x){
+    if(x.city!==S.city||!seasonOpen(x,d)||!ok(x)||WALK_IN.indexOf(x.cat)<0)return;
+    var night=x.cat==="lights";
+    out.push({x:x,fixed:false,open:night?1020:600,close:night?1260:1080,dur:night?60:90,score:base(x)+10})});
+  out.forEach(function(s){s.id=s.x.id;s.title=s.x["title_"+L]||s.x.title_zh;s.why=s.x["why_"+L]||s.x.why_zh||"";s.tips=s.x["tips_"+L]||s.x.tips_zh||"";
+    s.cost=s.x.free?t("freeL"):(s.x["cost_"+L]||s.x.cost_zh||"")});
+  return out}
+function planDay(d){
+  var P=S.plan,left=planStops(d).filter(function(s){return P.x.indexOf(s.id)<0}),now=mins(P.from),end=mins(P.to),pos=S.me,steps=[],n=0,lunch=false;
+  while(n<(P.kids?3:4)){
+    if(!lunch&&now>=690&&now<=840){steps.push({lunch:1,at:now,until:now+60});now+=60;lunch=true;continue}
+    var best=null;
+    left.forEach(function(s){
+      var tr=pos?(s.x.geo?drive(pos,s.x.geo):20):0,arr=now+tr,at=s.fixed?s.open:Math.max(arr,s.open),until=at+s.dur;
+      if(s.fixed&&arr>s.open||until>s.close&&!s.fixed||until>end)return;
+      var v=s.score-tr*0.3-(at-arr)*0.15;if(!best||v>best.v)best={s:s,v:v,tr:tr,at:at,until:until}});
+    if(!best)break;
+    steps.push({s:best.s,tr:pos?best.tr:0,at:best.at,until:best.until});left.splice(left.indexOf(best.s),1);
+    now=best.until;if(best.s.x.geo)pos=best.s.x.geo;n++}
+  while(steps.length&&steps[steps.length-1].lunch)steps.pop();
+  return steps}
+function planHtml(){
+  var days=planDays();if(!days.length)return "";var P=S.plan;
+  if(P.kids===null)P.kids=S.aud!=="adult";
+  if(days.indexOf(P.day)<0)P.day=days.filter(function(d){var w=dow(d);return w===6||w===0})[0]||days[0];
+  var steps=planDay(P.day),stops=steps.filter(function(x){return x.s}),pop=rainPop(P.day);
+  function sel(k,opts){return '<select data-pset="'+k+'">'+opts.map(function(o){return '<option'+(o===P[k]?' selected':'')+'>'+o+'</option>'}).join("")+'</select>'}
+  var bar='<div class="filters" style="margin:0 0 10px">'+days.map(function(d){return '<button type="button" class="chip" data-pday="'+d+'" aria-pressed="'+(d===P.day)+'">'+esc(WD[S.lang][dow(d)]+" "+shortDate(d))+'</button>'}).join("")+'</div>'+
+   '<div class="planbar"><label>'+esc(t("planFrom"))+' '+sel("from",["08:00","09:00","10:00","11:00","12:00","13:00","14:00"])+'</label><label>'+esc(t("planTo"))+' '+sel("to",["14:00","16:00","17:00","18:00","19:00","20:00","21:00"])+'</label>'+
+   [["kids","planKids"],["free","planFree"]].map(function(f){return '<button type="button" class="chip" data-pflag="'+f[0]+'" aria-pressed="'+P[f[0]]+'">'+esc(t(f[1]))+'</button>'}).join("")+'</div>'+
+   (pop>=50?'<p class="who" style="margin:0 0 8px">'+esc(fmt(t("planRain"),{p:pop}))+'</p>':'')+(S.me?'':'<p class="who" style="margin:0 0 8px">'+esc(t("planLoc"))+'</p>');
+  var body=!stops.length?'<p class="who">'+esc(t("planEmpty"))+'</p>':'<ul class="plan">'+steps.map(function(x){
+    if(x.lunch)return '<li><span class="dd">'+clock(x.at)+'</span><span>'+esc(t("planLunch"))+'</span></li>';
+    var s=x.s,dl=distLabel(s.x.geo);
+    return (x.tr?'<li class="leg">'+esc(fmt(t("planLeg"),{n:x.tr}))+'</li>':'')+'<li data-stop="'+esc(s.id)+'"><span class="dd">'+clock(x.at)+'</span><span><a href="'+esc(s.x.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>'+
+     '<button type="button" class="swap" data-pswap="'+esc(s.id)+'">'+esc(t("planSwap"))+'</button><br><span class="who">'+esc([s.x.venue,clock(x.at)+"–"+clock(x.until),s.cost].filter(Boolean).join(" · "))+(dl?' · <span class="dist">'+esc(dl)+'</span>':'')+'</span>'+
+     (s.why||s.tips?'<p class="pick">'+(s.why?'<b>'+esc(t("why"))+'</b> '+esc(s.why):'')+(s.why&&s.tips?'<br>':'')+(s.tips?'<b>'+esc(t("tips"))+'</b> '+esc(s.tips):'')+'</p>':'')+'</span></li>'}).join("")+'</ul>';
+  var acts=stops.length?'<div class="filters" style="margin-top:10px"><a class="btn" href="'+esc(planMapUrl(stops))+'" target="_blank" rel="noopener">'+esc(t("planMap"))+'</a>'+
+   '<button type="button" class="btn" data-pics="1">'+esc(t("planIcs"))+'</button><button type="button" class="btn" data-pshare="1">'+esc(t("planShare"))+'</button></div>':'';
+  return '<details id="plan-box"><summary><h3>'+esc(t("planTitle"))+'</h3></summary>'+bar+body+acts+'<p class="who" style="margin-top:8px">'+esc(t("planNote"))+'</p></details>'}
+function planMapUrl(stops){var a=stops.map(function(x){return x.s.x.venue+", "+x.s.x.address});
+  return "https://www.google.com/maps/dir/?api=1"+(S.me?"&origin="+S.me.join(","):"")+"&destination="+encodeURIComponent(a[a.length-1])+(a.length>1?"&waypoints="+encodeURIComponent(a.slice(0,-1).join("|")):"")}
+function planIcs(){var P=S.plan,tz=S.data.cities[S.city].tz,out=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//No Boring Weekends//EN","CALSCALE:GREGORIAN"];
+  planDay(P.day).filter(function(x){return x.s}).forEach(function(x){var s=x.s;
+    out.push("BEGIN:VEVENT","UID:plan-"+s.id+"-"+P.day+"@no-boring-weekends","DTSTAMP:"+iso(new Date()),"DTSTART:"+iso(localToUtc(P.day,clock(x.at),tz)),"DTEND:"+iso(localToUtc(P.day,clock(x.until),tz)),
+     "SUMMARY:"+icsEsc(s.title),"LOCATION:"+icsEsc(s.x.venue+", "+s.x.address),"DESCRIPTION:"+icsEsc([s.why,s.tips,s.x.url].filter(Boolean).join("\n")),"URL:"+s.x.url,"END:VEVENT")});
+  out.push("END:VCALENDAR");return out.join("\r\n")}
+function planText(){var P=S.plan;
+  return [fmt(t("planHead"),{d:WD[S.lang][dow(P.day)]+" "+shortDate(P.day)})].concat(planDay(P.day).map(function(x){
+    return x.lunch?clock(x.at)+" "+t("planLunch"):clock(x.at)+" "+x.s.title+" @ "+x.s.x.venue+(x.s.x.free?" ("+t("freeL")+")":"")})).concat(["👉 "+new URL(cityPath(S.city),ROOT).href]).join("\n")}
 function render(){
   document.documentElement.lang=S.lang==="zh"?"zh-CN":"en";
   $("lang-zh").setAttribute("aria-pressed",S.lang==="zh");$("lang-en").setAttribute("aria-pressed",S.lang==="en");
@@ -603,6 +682,7 @@ function render(){
    '<a href="'+esc("https://calendar.google.com/calendar/r?cid="+encodeURIComponent(feed))+'" target="_blank" rel="noopener">'+esc(t("subGoogle"))+'</a>'+
    '<button type="button" data-subcopy="'+esc(feed.replace(/^webcal:/,"https:"))+'">'+esc(t("subCopy"))+'</button></div>';
   $("subcal").open=wasOpen;$("subcal").hidden=!all.length;
+  var pOpen=$("plan-box")&&$("plan-box").open,ph=planHtml();$("plan").innerHTML=ph;$("plan").hidden=!ph;if(pOpen&&$("plan-box"))$("plan-box").open=true;
   var dOpen=$("deals-box")&&$("deals-box").open,dh=dealsHtml();$("deals").innerHTML=dh;$("deals").hidden=!dh;if(dOpen&&$("deals-box"))$("deals-box").open=true;
   var lOpen=$("lib-box")&&$("lib-box").open,lh=libHtml();$("library").innerHTML=lh;$("library").hidden=!lh;if(lOpen&&$("lib-box"))$("lib-box").open=true;
   var mOpen=$("more-box")&&$("more-box").open,mh=moreHtml();$("more").innerHTML=mh;$("more").hidden=!mh;if(mOpen&&$("more-box"))$("more-box").open=true;
@@ -636,11 +716,17 @@ function toast(msg){var el=$("toast");el.textContent=msg;el.classList.add("on");
 
 /* ---------- events ---------- */
 document.addEventListener("click",function(ev){
-  var b=ev.target.closest("[data-libf],[data-libmore],[data-near],[data-city],[data-aud],[data-day],[data-flag],[data-copy],[data-ics],[data-share],[data-subcopy]"),open=document.querySelectorAll("details.cal[open]");
+  var b=ev.target.closest("[data-libf],[data-libmore],[data-near],[data-city],[data-aud],[data-day],[data-flag],[data-copy],[data-ics],[data-share],[data-subcopy],[data-pday],[data-pflag],[data-pswap],[data-pics],[data-pshare]"),open=document.querySelectorAll("details.cal[open]");
   if(!ev.target.closest("details.cal"))open.forEach(function(d){d.removeAttribute("open")});
   else open.forEach(function(d){if(!d.contains(ev.target))d.removeAttribute("open")});
   if(!b)return;
-  if(b.dataset.libf){S.libF=b.dataset.libf;S.libN=30;render()}
+  if(b.dataset.pday){S.plan.day=b.dataset.pday;S.plan.x=[];render()}
+  else if(b.dataset.pflag){S.plan[b.dataset.pflag]=!S.plan[b.dataset.pflag];S.plan.x=[];render()}
+  else if(b.dataset.pswap){S.plan.x.push(b.dataset.pswap);render()}
+  else if(b.dataset.pshare){var pt=planText();if(navigator.share&&NARROW.matches)navigator.share({text:pt}).catch(function(){});else copyText(pt,t("planShared"))}
+  else if(b.dataset.pics){var pb=new Blob([planIcs()],{type:"text/calendar;charset=utf-8"}),pa=document.createElement("a");
+    pa.href=URL.createObjectURL(pb);pa.download="plan-"+S.plan.day+".ics";document.body.appendChild(pa);pa.click();pa.remove();setTimeout(function(){URL.revokeObjectURL(pa.href)},2000)}
+  else if(b.dataset.libf){S.libF=b.dataset.libf;S.libN=30;render()}
   else if(b.dataset.libmore){S.libN+=50;render()}
   else if(b.dataset.near){if(S.me){S.near=!S.near;render()}else locate()}
   else if(b.dataset.share){shareEvent(b.dataset.share)}
@@ -660,6 +746,7 @@ document.addEventListener("click",function(ev){
     b.closest("details").removeAttribute("open")
   }
 });
+document.addEventListener("change",function(ev){var k=ev.target.dataset&&ev.target.dataset.pset;if(k){S.plan[k]=ev.target.value;S.plan.x=[];render()}});
 $("lang-zh").onclick=function(){S.lang="zh";store("kids.lang","zh");if(onCityUrl())syncUrl();render()};
 $("lang-en").onclick=function(){S.lang="en";store("kids.lang","en");if(onCityUrl())syncUrl();render()};
 /* A US ZIP or Canadian postal code also sets the point distances are measured from, looked up in docs/zips.json
