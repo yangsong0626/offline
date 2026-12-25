@@ -3,7 +3,7 @@
 Errors (must fix): missing fields, bad values, duplicate ids, end_date before date, events that have already ended,
 a weekend that isn't Fri–Sun, a week that isn't Fri–Thu.
 Warnings (worth a look): a city with fewer than 5 free events, NYC/NJ without 5–8 weekend picks (why + tips),
-a pick with only one language, an event without coordinates.
+a pick with only one language, an event without coordinates, a link to a home or listing page without "find".
 --prune removes ended events (end_date, or date for one-day events, before today) and rewrites the file.
 Usage: python3 tools/check.py [--prune] [--today YYYY-MM-DD]
 """
@@ -14,6 +14,7 @@ PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "e
 REQUIRED = ["id", "tier", "title_zh", "title_en", "venue", "address", "date", "free", "desc_zh", "desc_en", "url", "audience"]
 ALLOWED = {"tier": {"A", "B", "C"}, "audience": {"family", "adult", "all"}, "free": {True, False}}
 PICK_CITIES, PICKS, MIN_FREE = ("nyc", "nj"), range(5, 9), 5
+LISTING = re.compile(r"^https?://[^/]+(/(events?|calendars?|things-to-do|whats-on|programs?|activities|kids|kids_week)?)?/?$", re.I)
 DAY, TIME = re.compile(r"\d{4}-\d{2}-\d{2}$"), re.compile(r"(\d{2}:\d{2})?$")
 
 def last_day(e): return e.get("end_date") or e["date"]
@@ -47,6 +48,8 @@ def check(data, today):
             if e.get("id") in seen: errors.append(f"{where}: duplicate id")
             seen.add(e.get("id"))
             if "date" in e and last_day(e) < today: errors.append(f"{where}: ended {last_day(e)} (run with --prune)")
+            if e.get("url") and LISTING.match(e["url"]) and not e.get("find"):
+                warnings.append(f"{where}: url is a home or listing page; link the event's own page or add \"find\"")
             if not e.get("geo"): warnings.append(f"{where}: no geo; give a full street address and rerun geocode.py")
             for f in ("why", "tips"):
                 if bool(e.get(f + "_zh")) != bool(e.get(f + "_en")): warnings.append(f"{where}: {f}_zh / {f}_en only in one language")

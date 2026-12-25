@@ -346,8 +346,11 @@ function nextDay(date){return addMinutes(date,"00:00",1440).date}
 
 /* ---------- calendar ---------- */
 function ev_text(e,lang){return {title:lang==="zh"?e.title_zh:e.title_en,desc:lang==="zh"?e.desc_zh:e.desc_en,cost:lang==="zh"?e.cost_zh:e.cost_en,ages:lang==="zh"?e.ages_zh:e.ages_en}}
+/* "find": text on a listing page (official calendar, venue home page) that the link scrolls to and highlights, so a
+   visitor lands on the event, not at the top of a long list. Browsers without text fragments just open the page. */
+function goUrl(e){return e.find?e.url+(e.url.indexOf("#")<0?"#":"")+":~:text="+encodeURIComponent(e.find).replace(/-/g,"%2D"):e.url}
 function placeOf(e){return e.venue+", "+e.address}
-function details(e){var x=ev_text(e,S.lang);return x.desc+"\n"+(S.lang==="zh"?"费用:":"Cost: ")+x.cost+"\n"+(S.lang==="zh"?"适合:":"Ages: ")+x.ages+"\n"+e.url}
+function details(e){var x=ev_text(e,S.lang);return x.desc+"\n"+(S.lang==="zh"?"费用:":"Cost: ")+x.cost+"\n"+(S.lang==="zh"?"适合:":"Ages: ")+x.ages+"\n"+goUrl(e)}
 function gcalUrl(e,tz){var en=e.start?endOf(e):null;
   return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(ev_text(e,S.lang).title)+
    "&dates="+(en?compact(e.date,e.start)+"/"+compact(en.date,en.time):e.date.replace(/-/g,"")+"/"+nextDay(e.date).replace(/-/g,""))+"&ctz="+encodeURIComponent(tz)+
@@ -364,7 +367,7 @@ function icsText(e,tz){var x=ev_text(e,S.lang),en=e.start?endOf(e):null;
    "UID:"+e.id+"-"+e.date+"@no-boring-weekends","DTSTAMP:"+iso(new Date()),
    en?"DTSTART:"+iso(localToUtc(e.date,e.start,tz)):"DTSTART;VALUE=DATE:"+e.date.replace(/-/g,""),
    en?"DTEND:"+iso(localToUtc(en.date,en.time,tz)):"DTEND;VALUE=DATE:"+nextDay(e.date).replace(/-/g,""),
-   "SUMMARY:"+icsEsc(x.title),"LOCATION:"+icsEsc(placeOf(e)),"DESCRIPTION:"+icsEsc(details(e)),"URL:"+e.url,
+   "SUMMARY:"+icsEsc(x.title),"LOCATION:"+icsEsc(placeOf(e)),"DESCRIPTION:"+icsEsc(details(e)),"URL:"+goUrl(e),
    "BEGIN:VALARM","TRIGGER:-PT60M","ACTION:DISPLAY","DESCRIPTION:"+icsEsc(x.title),"END:VALARM",
    "END:VEVENT","END:VCALENDAR"].join("\r\n")}
 function plainText(e){
@@ -483,7 +486,7 @@ function card(e,tz){
      '<a href="'+esc(outlookUrl(e,tz))+'" target="_blank" rel="noopener">'+esc(t("outlook"))+'</a>'+
      '<button type="button" data-ics="'+esc(e.id)+'">'+esc(t("ics"))+'</button>'+
      '<button type="button" data-copy="'+esc(e.id)+'">'+esc(t("copy"))+'</button></div></details>'+
-    '<a class="link" href="'+esc(e.url)+'" target="_blank" rel="noopener">'+esc(t("site"))+' ↗</a>'+
+    '<a class="link" href="'+esc(goUrl(e))+'" target="_blank" rel="noopener">'+esc(t("site"))+' ↗</a>'+
     '<button type="button" class="btn invite" data-share="'+esc(e.id)+'">'+esc(t("share"))+'</button>'+
    '</div></div></article>'
 }
@@ -636,7 +639,7 @@ function planHtml(){
   var body=!stops.length?'<p class="who">'+esc(t("planEmpty"))+'</p>':'<ul class="plan">'+steps.map(function(x){
     if(x.lunch)return '<li><span class="dd">'+clock(x.at)+'</span><span>'+esc(t("planLunch"))+'</span></li>';
     var s=x.s,dl=distLabel(s.x.geo);
-    return (x.tr?'<li class="leg">'+esc(fmt(t("planLeg"),{n:x.tr}))+'</li>':'')+'<li data-stop="'+esc(s.id)+'"><span class="dd">'+clock(x.at)+'</span><span><a href="'+esc(s.x.url)+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>'+
+    return (x.tr?'<li class="leg">'+esc(fmt(t("planLeg"),{n:x.tr}))+'</li>':'')+'<li data-stop="'+esc(s.id)+'"><span class="dd">'+clock(x.at)+'</span><span><a href="'+esc(goUrl(s.x))+'" target="_blank" rel="noopener">'+esc(s.title)+'</a>'+
      '<button type="button" class="swap" data-pswap="'+esc(s.id)+'">'+esc(t("planSwap"))+'</button><br><span class="who">'+esc([s.x.venue,clock(x.at)+"–"+clock(x.until),s.cost].filter(Boolean).join(" · "))+(dl?' · <span class="dist">'+esc(dl)+'</span>':'')+'</span>'+
      (s.why||s.tips?'<p class="pick">'+(s.why?'<b>'+esc(t("why"))+'</b> '+esc(s.why):'')+(s.why&&s.tips?'<br>':'')+(s.tips?'<b>'+esc(t("tips"))+'</b> '+esc(s.tips):'')+'</p>':'')+'</span></li>'}).join("")+'</ul>';
   var acts=stops.length?'<div class="filters" style="margin-top:10px"><a class="btn" href="'+esc(planMapUrl(stops))+'" target="_blank" rel="noopener">'+esc(t("planMap"))+'</a>'+

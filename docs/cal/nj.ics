@@ -141,13 +141,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bergen-zoo-ice-1227-2026-12-27@noboringweekends
 DTSTAMP:20261225T000000Z
-DTSTART:20261227T230000Z
-DTEND:20261228T010000Z
-SUMMARY:卑尔根县动物园冰雕之夜
+DTSTART:20261227T220000Z
+DTEND:20261228T020000Z
+SUMMARY:卑尔根县动物园 Let it GLOW 灯会
 LOCATION:Bergen County Zoo\, 216 Forest Ave\, Paramus\, NJ 07652
-DESCRIPTION:🧊 Zoo Lights 期间的冰雕之夜\,票价以官网为准。
- \n费用:以官网为准\nhttps://www.njkidsonline.com/events
-URL:https://www.njkidsonline.com/events
+DESCRIPTION:🏮 动物园夜间灯会\,有火坑、可买 s'mores 套装\,
+ 最后坐节日小火车。周四到周日 5–9 点开放(到 1/17)\,停
+ 止售票时间为闭园前 45 分钟\;之前有来源提到冰雕之夜\,
+ 目前查不到确认\,以官网为准。\n费用:成人 $15\,3–17 岁 $
+ 8\nhttps://www.friendsofbergencountyzoo.org/let-it-glow
+URL:https://www.friendsofbergencountyzoo.org/let-it-glow
 END:VEVENT
 BEGIN:VEVENT
 UID:bergen-kwanzaa-1227-2026-12-27@noboringweekends
@@ -170,8 +173,8 @@ DTEND:20261229T170000Z
 SUMMARY:Edison 图书馆中午跨年派对(免费)
 LOCATION:Edison Public Library\, 340 Plainfield Ave\, Edison\, NJ 08817
 DESCRIPTION:🎉 图书馆提前过中午跨年\,适合小朋友。\n费用
- :免费\nhttps://edisonpl.libnet.info/events
-URL:https://edisonpl.libnet.info/events
+ :免费\nhttps://edisonpubliclibrary.libnet.info/event/17354545
+URL:https://edisonpubliclibrary.libnet.info/event/17354545
 END:VEVENT
 BEGIN:VEVENT
 UID:hillsborough-noon-1231-2026-12-31@noboringweekends

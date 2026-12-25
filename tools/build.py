@@ -12,6 +12,7 @@ and refreshes the marked SEO block and city links in docs/index.html (the Chines
 Site URL: tools/site.json "url", or the SITE_URL environment variable.
 """
 import html, json, os, re, sys
+from urllib.parse import quote
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
@@ -45,6 +46,10 @@ def sort_key(e, lang="zh"):
     """Chinese pages put Chinese/Asian community events first; English pages are plain date order."""
     when = (e["date"], e.get("start") or "99")  # time TBD sorts last within its day
     return (e["tier"], *when) if lang == "zh" else when
+def go_url(e):
+    """The event link; with "find", a text fragment that scrolls a listing page to the event."""
+    if not e.get("find"): return e["url"]
+    return e["url"] + ("" if "#" in e["url"] else "#") + ":~:text=" + quote(e["find"], safe="").replace("-", "%2D")
 def tx(e, field, lang): return e.get(f"{field}_{lang}") or e.get(f"{field}_zh") or ""
 def cname(c, lang): return c["zh"] if lang == "zh" else c["en"]
 
@@ -114,7 +119,7 @@ def card_html(e, lang):
             f'<h3>{esc(tx(e, "title", lang))}</h3><p class="where">{esc(e["venue"])} · {esc(e["address"])}</p>'
             f'<div class="meta"><span>{esc(cost)}</span><span>{L[lang]["ages"]} {esc(tx(e, "ages", lang))}</span></div>'
             f'<p class="desc">{esc(tx(e, "desc", lang))}</p>{pick_html(e, lang)}'
-            f'<div class="actions"><a class="link" href="{esc(e["url"])}" rel="noopener">{L[lang]["site"]} ↗</a></div></div></article>')
+            f'<div class="actions"><a class="link" href="{esc(go_url(e))}" rel="noopener">{L[lang]["site"]} ↗</a></div></div></article>')
 
 def event_ld(e, cid, tz, page, image, lang):
     ld = {"@type": "Event", "name": tx(e, "title", lang), "startDate": iso(e["date"], e.get("start"), tz),
@@ -165,7 +170,7 @@ def ics(cid, city, events, stamp):
             out += ["DTSTART;VALUE=DATE:" + d.strftime("%Y%m%d"), "DTEND;VALUE=DATE:" + (last + timedelta(days=1)).strftime("%Y%m%d")]
         cost = "免费" if e.get("free") else e.get("cost_zh", "")
         out += ["SUMMARY:" + ics_text(e["title_zh"]), "LOCATION:" + ics_text(e["venue"] + ", " + e["address"]),
-                "DESCRIPTION:" + ics_text(f'{e.get("desc_zh","")}\n费用:{cost}\n{e["url"]}'), "URL:" + e["url"], "END:VEVENT"]
+                "DESCRIPTION:" + ics_text(f'{e.get("desc_zh","")}\n费用:{cost}\n{go_url(e)}'), "URL:" + go_url(e), "END:VEVENT"]
     out.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in out) + "\r\n"
 

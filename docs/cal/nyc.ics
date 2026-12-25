@@ -17,8 +17,11 @@ SUMMARY:Ailey 舞团华裔编舞尹悦新作《A Matter of Time》(到 12/3
 LOCATION:New York City Center\, 131 W 55th St\, New York\, NY 10019
 DESCRIPTION:💃 Alvin Ailey 舞团冬季演出季\,华裔编舞家尹悦(Y
  ue Yin)的世界首演作品。场次和票价以官网为准。\n费用:
- 以官网为准\nhttps://www.aaartsalliance.org/events
-URL:https://www.aaartsalliance.org/events
+ 以官网为准\nhttps://www.aaartsalliance.org/events/ailey-presents-yue-
+ yin-s-a-matter-of-time-world-premiere-at-new-york-city-center-holiday-perf
+ ormances
+URL:https://www.aaartsalliance.org/events/ailey-presents-yue-yin-s-a-matter
+ -of-time-world-premiere-at-new-york-city-center-holiday-performances
 END:VEVENT
 BEGIN:VEVENT
 UID:war-we-forgot-1230-2026-12-30@noboringweekends
@@ -30,8 +33,9 @@ SUMMARY:《The War We Forgot: Garden of Memory》展(12/30–1/3\,免费预
 LOCATION:21 Spring Street\, 21 Spring St\, New York\, NY 10012
 DESCRIPTION:🌸 亚美艺术联盟活动日历收录的展览\,下午 1–
  7 点\,需 RSVP\,内容以官网为准。\n费用:免费\nhttps://www.aaar
- tsalliance.org/events
-URL:https://www.aaartsalliance.org/events
+ tsalliance.org/events/the-war-we-forgot-garden-of-memory
+URL:https://www.aaartsalliance.org/events/the-war-we-forgot-garden-of-memor
+ y
 END:VEVENT
 BEGIN:VEVENT
 UID:bcm-kwanzaa-1226-2026-12-26@noboringweekends
@@ -124,8 +128,8 @@ SUMMARY:Inwood Hill 自然中心认识小动物(Kids Week\,免费)
 LOCATION:Inwood Hill Park Nature Center\, W 218th St & Indian Rd\, New York
  \, NY 10034
 DESCRIPTION:🐍 竹节虫到小蛇\,认识自然中心的动物。\n费用
- :免费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ :免费\nhttps://www.nycgovparks.org/events/kids_week#:~:text=Critters
+URL:https://www.nycgovparks.org/events/kids_week#:~:text=Critters
 END:VEVENT
 BEGIN:VEVENT
 UID:fort-greene-fire-1228-2026-12-28@noboringweekends
@@ -162,8 +166,8 @@ DTEND:20261228T190000Z
 SUMMARY:Crotona 公园学生火(Kids Week\,免费)
 LOCATION:Crotona Nature Center\, 1702 Crotona Ave\, Bronx\, NY 10457
 DESCRIPTION:🔥 护林员教防火常识和生火基础。\n费用:免费\
- nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ nhttps://www.nycgovparks.org/events/kids_week#:~:text=Fire%20Making
+URL:https://www.nycgovparks.org/events/kids_week#:~:text=Fire%20Making
 END:VEVENT
 BEGIN:VEVENT
 UID:dekalb-keats-1228-2026-12-28@noboringweekends
@@ -186,8 +190,8 @@ SUMMARY:日落公园做鸟食器(Kids Week\,免费)
 LOCATION:Sunset Park Playground\, 41st St & 6th Ave\, Brooklyn\, NY 11232
 DESCRIPTION:🐦 认识社区里的冬季鸟类\,用天然和回收材料
  做鸟食器带回家。\n费用:免费\nhttps://www.nycgovparks.org/event
- s/kids
-URL:https://www.nycgovparks.org/events/kids
+ s/kids_week#:~:text=Birdfeeder
+URL:https://www.nycgovparks.org/events/kids_week#:~:text=Birdfeeder
 END:VEVENT
 BEGIN:VEVENT
 UID:willowbrook-campfire-1229-2026-12-29@noboringweekends
@@ -198,8 +202,10 @@ SUMMARY:Willowbrook 公园篝火故事(Kids Week\,免费)
 LOCATION:Willowbrook Park\, Archery Field Parking Lot\, Willowbrook Park\, 
  Staten Island\, NY 10314
 DESCRIPTION:🔥 篝火旁听野生动物故事\,穿暖和。\n费用:免
- 费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ 费\nhttps://www.nycgovparks.org/events/kids_week#:~:text=Campfire%20Story
+ %20Time
+URL:https://www.nycgovparks.org/events/kids_week#:~:text=Campfire%20Story%2
+ 0Time
 END:VEVENT
 BEGIN:VEVENT
 UID:kissena-survival-1229-2026-12-29@noboringweekends
@@ -209,8 +215,9 @@ DTEND:20261229T190000Z
 SUMMARY:Kissena 公园冬季求生技能(Kids Week\,免费)
 LOCATION:Kissena Park\, Rose Ave & Oak Ave\, Flushing\, NY 11355
 DESCRIPTION:🧭 跟护林员学冬天野外生存小技能\,全家组队
- 完成挑战。\n费用:免费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ 完成挑战。\n费用:免费\nhttps://www.nycgovparks.org/events/kids_we
+ ek#:~:text=Survival
+URL:https://www.nycgovparks.org/events/kids_week#:~:text=Survival
 END:VEVENT
 BEGIN:VEVENT
 UID:inwood-tracking-1229-2026-12-29@noboringweekends
@@ -220,8 +227,9 @@ DTEND:20261229T190000Z
 SUMMARY:Inwood Hill 公园找动物足迹(Kids Week\,免费)
 LOCATION:Inwood Hill Park\, Seaman Ave & Isham St\, New York\, NY 10034
 DESCRIPTION:🐾 跟护林员在曼哈顿最后的原始森林里找动物
- 留下的线索。\n费用:免费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ 留下的线索。\n费用:免费\nhttps://www.nycgovparks.org/events/2026
+ /12/29/kids-week-animal-tracking
+URL:https://www.nycgovparks.org/events/2026/12/29/kids-week-animal-tracking
 END:VEVENT
 BEGIN:VEVENT
 UID:crotona-puppets-1229-2026-12-29@noboringweekends
@@ -231,8 +239,9 @@ DTEND:20261229T193000Z
 SUMMARY:Crotona 自然中心自然木偶剧(Kids Week\,免费)
 LOCATION:Crotona Nature Center\, 1702 Crotona Ave\, Bronx\, NY 10457
 DESCRIPTION:🎎 护林员演的动物木偶剧。\n费用:免费\nhttps://
- www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ www.nycgovparks.org/events/2026/12/29/kids-week-nature-puppet-show
+URL:https://www.nycgovparks.org/events/2026/12/29/kids-week-nature-puppet-s
+ how
 END:VEVENT
 BEGIN:VEVENT
 UID:east-elmhurst-noisemaker-1229-2026-12-29@noboringweekends
@@ -256,8 +265,10 @@ SUMMARY:Pelham Bay 果园海滩找海豹(Kids Week\,免费)
 LOCATION:Orchard Beach Section 2\, Orchard Beach\, Pelham Bay Park\, Bronx\
  , NY 10464
 DESCRIPTION:🦭 用望远镜沿海滩找冬天来纽约的海豹。\n费
- 用:免费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ 用:免费\nhttps://www.nycgovparks.org/events/2026/12/30/kids-week-seal-e
+ xploration-for-kids
+URL:https://www.nycgovparks.org/events/2026/12/30/kids-week-seal-exploratio
+ n-for-kids
 END:VEVENT
 BEGIN:VEVENT
 UID:riverside-birding-1230-2026-12-30@noboringweekends
@@ -267,8 +278,10 @@ DTEND:20261230T173000Z
 SUMMARY:Riverside 公园冬季观鸟(Kids Week\,免费)
 LOCATION:Riverside Park\, W 116th St & Riverside Dr\, New York\, NY 10027
 DESCRIPTION:🐦 学几种辨认冬季鸟类的方法。\n费用:免费\nht
- tps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ tps://www.nycgovparks.org/events/2026/12/30/kids-week-winter-birding-for-k
+ ids
+URL:https://www.nycgovparks.org/events/2026/12/30/kids-week-winter-birding-
+ for-kids
 END:VEVENT
 BEGIN:VEVENT
 UID:queens-decathlon-1230-2026-12-30@noboringweekends
@@ -279,8 +292,8 @@ SUMMARY:皇后区寒假十项挑战(6–13 岁\,免费)
 LOCATION:Lost Battalion Hall Recreation Center\, 93-29 Queens Blvd\, Rego P
  ark\, NY 11374
 DESCRIPTION:🏅 一整天体育和体能挑战\,6–13 岁。\n费用:免
- 费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ 费\nhttps://www.nycgovparks.org/events/kids#:~:text=Decathlon
+URL:https://www.nycgovparks.org/events/kids#:~:text=Decathlon
 END:VEVENT
 BEGIN:VEVENT
 UID:fyutch-snfl-1230-2026-12-30@noboringweekends
@@ -306,8 +319,8 @@ SUMMARY:Blue Heron 自然中心儿童科学日(Kids Week\,免费)
 LOCATION:Blue Heron Nature Center\, 222 Poillon Ave\, Staten Island\, NY 10
  312
 DESCRIPTION:🔬 护林员带动手做实验。\n费用:免费\nhttps://www
- .nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ .nycgovparks.org/events/kids_week#:~:text=Science%20Fair
+URL:https://www.nycgovparks.org/events/kids_week#:~:text=Science%20Fair
 END:VEVENT
 BEGIN:VEVENT
 UID:travers-puppets-1230-2026-12-30@noboringweekends
@@ -318,8 +331,8 @@ SUMMARY:Travers 公园自然木偶剧(Kids Week\,免费)
 LOCATION:Travers Park\, 34th Ave between 77th & 78th St\, Jackson Heights\,
   NY 11372
 DESCRIPTION:🎎 护林员演的动物木偶剧。\n费用:免费\nhttps://
- www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ www.nycgovparks.org/events/kids_week#:~:text=Travers%20Park
+URL:https://www.nycgovparks.org/events/kids_week#:~:text=Travers%20Park
 END:VEVENT
 BEGIN:VEVENT
 UID:tremont-noon-1231-2026-12-31@noboringweekends
@@ -412,8 +425,10 @@ SUMMARY:Morningside 公园冬日庆祝(Kids Week\,免费)
 LOCATION:Morningside Park\, W 114th St & Morningside Dr\, New York\, NY 100
  26
 DESCRIPTION:❄️ 冬日游戏、篝火和认识冬天的野生动物。\n
- 费用:免费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ 费用:免费\nhttps://www.nycgovparks.org/events/kids_week#:~:text=Winter
+ %20Celebration
+URL:https://www.nycgovparks.org/events/kids_week#:~:text=Winter%20Celebrati
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:hunters-point-games-1231-2026-12-31@noboringweekends
@@ -424,8 +439,9 @@ SUMMARY:Hunter's Point South 公园护林员游戏(免费)
 LOCATION:Hunter's Point South Park\, Center Blvd & Borden Ave\, Long Island
   City\, NY 11101
 DESCRIPTION:🎯 跟护林员玩自然游戏\,江对面就是曼哈顿天
- 际线。\n费用:免费\nhttps://www.nycgovparks.org/events/kids
-URL:https://www.nycgovparks.org/events/kids
+ 际线。\n费用:免费\nhttps://www.nycgovparks.org/events/kids_week#:~:
+ text=Ranger%20Games
+URL:https://www.nycgovparks.org/events/kids_week#:~:text=Ranger%20Games
 END:VEVENT
 BEGIN:VEVENT
 UID:times-square-ball-1231-2026-12-31@noboringweekends
