@@ -704,14 +704,6 @@
   ],
   "dc": [
    {
-    "name": "Washingtonian weekly list",
-    "domain": "washingtonian.com",
-    "type": "roundup",
-    "urls": [
-     "https://www.washingtonian.com/"
-    ]
-   },
-   {
     "name": "Washington Times weekend list",
     "domain": "washingtontimes.com",
     "type": "roundup"
