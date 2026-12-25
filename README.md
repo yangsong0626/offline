@@ -59,3 +59,7 @@ Public libraries post hundreds of free programs a week that weekend roundups ski
 ## More events (`docs/more.json`)
 
 Events found in the source calendars (`tools/fetch_sources.py` → `events.jsonl`) that are not yet full cards in `events.json` are not discarded: `python3 tools/more_events.py <dir>` writes them to `docs/more.json` and city pages list them in a "🗂️ 更多活动" box with their original titles, by date (Chinese/Asian first on zh pages). Libraries that block automated access (NYPL, Brooklyn) or use other platforms (LAPL, SFPL, Seattle, DC, OC, San Diego, Houston, Dallas) are covered by the weekly free-events search for now.
+
+## Logo and share images
+
+The logo is the 「周末」 seal (coral-to-rose gradient, cream type, a yellow sparkle). `node tools/render_brand.js docs` (with `NODE_PATH=$(npm root -g)`) renders it to `docs/icons/` (`icon-512/192` rounded, `icon-180` full-bleed for iOS, `icon-maskable` with an 80% safe zone, `favicon-48` and the header `logo-96` with 「周末」 only) and redraws the share images `docs/og/<city>.png` and `default.png` from `events.json` and `sky.js`. Bump `VERSION` in `docs/sw.js` after changing icons.

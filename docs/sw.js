@@ -1,6 +1,6 @@
 // Offline support for the installed app. Bump VERSION when shell files change.
-var VERSION="nbw-v8";
-var SHELL=["./","index.html","sky.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/icon-180.png"];
+var VERSION="nbw-v9";
+var SHELL=["./","index.html","sky.js","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png","icons/icon-180.png","icons/icon-maskable.png","icons/favicon-48.png","icons/logo-96.png"];
 self.addEventListener("install",function(e){
   e.waitUntil(caches.open(VERSION).then(function(c){return c.addAll(SHELL)}).then(function(){return self.skipWaiting()}));
 });
