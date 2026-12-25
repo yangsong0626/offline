@@ -114,17 +114,23 @@ def pick_html(e, lang):
     return ('<p class="pick">' + (f"<b>{lab[0]}</b> {esc(why)}" if why else "") + ("<br>" if why and tips else "")
             + (f"<b>{lab[1]}</b> {esc(tips)}" if tips else "") + "</p>")
 
+CAT = {"fest": "🎉", "out": "🌲", "show": "🎭", "lib": "📚", "mus": "🏛️", "food": "🛍️"}
+
 def card_html(e, lang, holidays=()):
-    t = esc(e.get("start") or L[lang]["tbd"]) + (("<br>" + esc(e["end"])) if e.get("end") else "")
+    """Same markup as card() in index.html, opened, so the details are readable before the script runs."""
+    t = esc(e.get("start") or L[lang]["tbd"]) + (("–" + esc(e["end"])) if e.get("end") else "")
     if e.get("end_date"):  # multi-day event
-        y, m, d = ymd(e["end_date"]); t += "<br>" + (f"到 {m}/{d}" if lang == "zh" else f"thru {MON[m-1]} {d}")
+        y, m, d = ymd(e["end_date"]); t += " · " + (f"到 {m}/{d}" if lang == "zh" else f"thru {MON[m-1]} {d}")
     cost = L[lang]["free"] if e.get("free") else tx(e, "cost", lang)
-    return (f'<article class="card" id="e-{esc(e["id"])}"><div class="when"><span class="d">{md(e["date"])}</span>'
-            f'<span class="w">{weekday(e["date"], lang)}</span><span class="t">{t}</span></div><div class="body">'
-            f'<h3>{esc(tx(e, "title", lang))}</h3><p class="where">{esc(e["venue"])} · {esc(e["address"])}</p>'
+    k = e.get("cat") if e.get("cat") in CAT else "fest"
+    return (f'<article class="card c-{k} open" id="e-{esc(e["id"])}"><div class="strip" aria-hidden="true">{CAT[k]}'
+            f'<small>{weekday(e["date"], lang)}<br>{md(e["date"])}</small><small>{esc(e.get("start") or ("见官网" if lang == "zh" else "TBD"))}</small></div>'
+            f'<div class="body"><div class="head"><h3>{esc(tx(e, "title", lang))}</h3>'
+            f'<span class="line"><span>{t} · {esc(e["venue"])}</span></span></div><div class="more">'
+            f'<p class="where">{esc(e["address"])}</p>'
             f'<div class="meta"><span>{esc(cost)}</span><span>{L[lang]["ages"]} {esc(tx(e, "ages", lang))}</span></div>'
             f'<p class="desc">{esc(tx(e, "desc", lang))}</p>{holiday_html(e, lang, holidays)}{pick_html(e, lang)}'
-            f'<div class="actions"><a class="link" href="{esc(go_url(e))}" rel="noopener">{L[lang]["site"]} ↗</a></div></div></article>')
+            f'<div class="actions"><a class="link" href="{esc(go_url(e))}" rel="noopener">{L[lang]["site"]} ↗</a></div></div></div></article>')
 
 def event_ld(e, cid, tz, page, image, lang):
     ld = {"@type": "Event", "name": tx(e, "title", lang), "startDate": iso(e["date"], e.get("start"), tz),

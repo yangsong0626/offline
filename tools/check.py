@@ -11,8 +11,8 @@ import json, os, re, sys
 from datetime import date
 
 PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "events.json")
-REQUIRED = ["id", "tier", "title_zh", "title_en", "venue", "address", "date", "free", "desc_zh", "desc_en", "url", "audience"]
-ALLOWED = {"tier": {"A", "B", "C"}, "audience": {"family", "adult", "all"}, "free": {True, False}}
+REQUIRED = ["id", "tier", "title_zh", "title_en", "venue", "address", "date", "free", "desc_zh", "desc_en", "url", "audience", "cat"]
+ALLOWED = {"cat": {"fest", "out", "show", "lib", "mus", "food"}, "tier": {"A", "B", "C"}, "audience": {"family", "adult", "all"}, "free": {True, False}}
 PICK_CITIES, PICKS, MIN_FREE = ("nyc", "nj"), range(5, 9), 5
 LISTING = re.compile(r"^https?://[^/]+(/(events?|calendars?|things-to-do|whats-on|programs?|activities|kids|kids_week)?)?/?$", re.I)
 DAY, TIME = re.compile(r"\d{4}-\d{2}-\d{2}$"), re.compile(r"(\d{2}:\d{2})?$")
