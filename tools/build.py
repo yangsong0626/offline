@@ -102,6 +102,11 @@ def city_links(cities, lang):
             + "".join(f'<a href="{pre}{cid}/">{esc(L[lang]["links"].format(c=cname(c, lang)))}</a>' for cid, c in cities.items())
             + "</nav><!--/citylinks-->")
 
+def holiday_html(e, lang, holidays):
+    for h in holidays:
+        if h[lang] and re.search(h["match"], e["title_en"] + " " + e["title_zh"], re.I): return f'<p class="note">💡 {esc(h[lang])}</p>'
+    return ""
+
 def pick_html(e, lang):
     why, tips = tx(e, "why", lang), tx(e, "tips", lang)
     if not why and not tips: return ""
@@ -109,7 +114,7 @@ def pick_html(e, lang):
     return ('<p class="pick">' + (f"<b>{lab[0]}</b> {esc(why)}" if why else "") + ("<br>" if why and tips else "")
             + (f"<b>{lab[1]}</b> {esc(tips)}" if tips else "") + "</p>")
 
-def card_html(e, lang):
+def card_html(e, lang, holidays=()):
     t = esc(e.get("start") or L[lang]["tbd"]) + (("<br>" + esc(e["end"])) if e.get("end") else "")
     if e.get("end_date"):  # multi-day event
         y, m, d = ymd(e["end_date"]); t += "<br>" + (f"到 {m}/{d}" if lang == "zh" else f"thru {MON[m-1]} {d}")
@@ -118,7 +123,7 @@ def card_html(e, lang):
             f'<span class="w">{weekday(e["date"], lang)}</span><span class="t">{t}</span></div><div class="body">'
             f'<h3>{esc(tx(e, "title", lang))}</h3><p class="where">{esc(e["venue"])} · {esc(e["address"])}</p>'
             f'<div class="meta"><span>{esc(cost)}</span><span>{L[lang]["ages"]} {esc(tx(e, "ages", lang))}</span></div>'
-            f'<p class="desc">{esc(tx(e, "desc", lang))}</p>{pick_html(e, lang)}'
+            f'<p class="desc">{esc(tx(e, "desc", lang))}</p>{holiday_html(e, lang, holidays)}{pick_html(e, lang)}'
             f'<div class="actions"><a class="link" href="{esc(go_url(e))}" rel="noopener">{L[lang]["site"]} ↗</a></div></div></article>')
 
 def event_ld(e, cid, tz, page, image, lang):
@@ -216,7 +221,7 @@ def build_page(tpl, lang, cid, data):
         out = out.replace('<p class="sub" id="sub"></p>', f'<p class="sub" id="sub">{esc(L[lang]["sub"].format(c=cname(c, lang)))}</p>', 1)
         out = out.replace('<h2 id="weekend-title"></h2>',
                           f'<h2 id="weekend-title">{esc(heading(c, data, lang))}</h2>', 1)
-        cards = "".join(card_html(e, lang) for e in evs) or f'<p class="empty">{L[lang]["soon"]}</p>'
+        cards = "".join(card_html(e, lang, data.get("holidays", [])) for e in evs) or f'<p class="empty">{L[lang]["soon"]}</p>'
         out = out.replace('<div class="list" id="list"></div>', f'<div class="list" id="list">{cards}</div>', 1)
     else:
         if lang == "zh":
