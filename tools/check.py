@@ -37,8 +37,22 @@ def range_errors(data):
         errs.append(f"week {full['start']}..{full['end']} is not the weekend's Friday through Thursday")
     return errs
 
+ONLINE_REQUIRED = ["id", "emoji", "audience", "title_zh", "title_en", "desc_zh", "desc_en", "url"]
+
+def online_errors(data):
+    """events.json "online": the stay-in picks shown on rainy days."""
+    errs, seen = [], set()
+    for o in data.get("online", []):
+        miss = [k for k in ONLINE_REQUIRED if not o.get(k)]
+        if miss: errs.append(f"online {o.get('id', '?')}: missing {', '.join(miss)}"); continue
+        if o["id"] in seen: errs.append(f"online {o['id']}: duplicate id")
+        seen.add(o["id"])
+        if o["audience"] not in ALLOWED["audience"]: errs.append(f"online {o['id']}: audience={o['audience']!r}")
+        if not o["url"].startswith("https://"): errs.append(f"online {o['id']}: url {o['url']!r}")
+    return errs
+
 def check(data, today):
-    errors, warnings, seen = [f"(file) {x}" for x in range_errors(data)], [], set()
+    errors, warnings, seen = [f"(file) {x}" for x in range_errors(data) + online_errors(data)], [], set()
     wk = data["weekend"]
     for cid, city in data["cities"].items():
         evs = city["events"]
