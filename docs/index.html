@@ -29,9 +29,6 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="周末不无聊">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap">
 <style>
 html{color-scheme:light}[hidden]{display:none!important}img{max-width:100%}
 /* Layout: warm, friendly, one column. Masthead, the plan button, weather, this week's highlights, browse by type,
@@ -41,8 +38,9 @@ html{color-scheme:light}[hidden]{display:none!important}img{max-width:100%}
   --accent:#C4472A; --accent-ink:#FFFFFF; --a-bg:#FFE9DF; --b:#8A5A00; --b-bg:#FFF1D6; --ok:#23784A; --ok-bg:#E3F4EA;
   --chip:#F7ECDF; --sky1:#FBE6D3; --sky2:#F6D6BC; --focus:#1B7FD6; --shadow:0 3px 12px rgba(80,50,20,.07);
   --grad:linear-gradient(135deg,#D9532F,#C22F5E);
-  --display:'Noto Sans SC','PingFang SC','DM Sans','Microsoft YaHei',system-ui,sans-serif;
-  --body:'DM Sans','Noto Sans SC','PingFang SC','Microsoft YaHei',system-ui,sans-serif;
+  --display:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC',sans-serif;
+  /* System fonts only: a CJK web font is ~2MB in dozens of files and was most of the page weight. */
+  --body:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC','Noto Sans SC','Source Han Sans SC',sans-serif;
 }
 .c-fest{--cc:#C43B3B;--cb:#FDECEC}.c-out{--cc:#23784A;--cb:#E5F3EA}.c-show{--cc:#6E43B5;--cb:#F0EAFB}
 .c-lib{--cc:#2A62B0;--cb:#E6EFFB}.c-mus{--cc:#9A6212;--cb:#FBF0DF}.c-food{--cc:#B5420E;--cb:#FFEBD9}
@@ -281,7 +279,7 @@ button.link{border:0;background:none;padding:0;cursor:pointer;font:inherit;font-
   <!--citylinks--><nav class="citylinks" aria-label="Cities"><a href="nyc/">纽约周末活动</a><a href="nj/">新泽西周末活动</a><a href="la/">洛杉矶周末活动</a><a href="sf/">旧金山湾区周末活动</a><a href="sea/">西雅图周末活动</a><a href="bos/">波士顿周末活动</a><a href="chi/">芝加哥周末活动</a><a href="hou/">休斯顿周末活动</a><a href="dal/">达拉斯周末活动</a><a href="dc/">华盛顿 DC周末活动</a><a href="oc/">橙县 / 尔湾周末活动</a><a href="sd/">圣地亚哥周末活动</a><a href="atl/">亚特兰大周末活动</a><a href="tor/">多伦多周末活动</a><a href="van/">温哥华周末活动</a></nav><!--/citylinks-->
 </div>
 <div class="install" id="install" hidden>
-  <img src="icons/icon-192.png" alt="">
+  <img src="icons/icon-192.png" alt="" loading="lazy" width="44" height="44">
   <p><b id="inst-title"></b><span id="inst-text"></span></p>
   <button class="btn primary" type="button" id="inst-go" hidden></button>
   <button class="x" type="button" id="inst-x" aria-label="Close">×</button>
