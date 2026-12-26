@@ -133,6 +133,14 @@ h1{font-family:var(--display);font-size:clamp(28px,6vw,40px);line-height:1.2;mar
 .count{font-size:13px;color:var(--muted);margin:12px 0 0}
 
 .list{display:grid;gap:10px;margin-top:6px}
+.home{background:#EEF3FB;border-radius:20px;padding:14px 16px;display:grid;gap:8px}
+.home>b{font-size:15.5px}.home p{margin:0;font-size:13px;color:var(--muted)}
+.home ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.home li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;line-height:1.4}.home li>span:first-child{font-size:22px;line-height:1}
+.home a{font-weight:700;text-decoration:none;color:var(--ink)}.home small{color:var(--muted);font-size:12.5px}
+.home em{white-space:nowrap;font-style:normal;font-size:11.5px;font-weight:700;color:var(--b);background:var(--b-bg);border-radius:99px;padding:1px 7px}
+.home .chip{justify-self:start}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .home{background:#1F2633}}
 .dayh{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:16px 2px 0}
 .dayh b{font-size:19px}
 .dayh span{color:var(--muted);font-size:13px}
@@ -305,7 +313,7 @@ var T={
   docTitle:"{c}周末去哪儿 · 周末不无聊",dealsTitle:"💸 本周能用的免费 / 优惠({n})",dealsAny:"随时",dealsMore:"📖 {c}免费博物馆日 & 优惠全攻略 →",szTitle:"🎄 季节限定 · 本周开放({n})",szSoon:"{d} 开幕",szNew:"本周新开",szLast:"本周结束",szEnds:"{d} 结束",szUntil:"至 {d}",szMore:"📖 {c}{s}灯光、市集、溜冰全攻略 →",libTitle:"📚 图书馆免费活动({n})",libZh:"中文",libKids:"亲子",libMore:"{n} 个分馆",libLater:"之后的中文活动",libAll:"全部",libWeek:"本周",libWkend:"周末",libShow:"再显示 {n} 个",libOf:"按推荐排序 · 共 {n} 个",moreTitle:"🗂️ 更多活动({n})",moreNote:"来自各活动来源日历,还没整理成中文卡片;时间地点以官网为准。",libNote:"图书馆活动都免费,每周从各图书馆官网自动更新;名额和时间以官网为准。",share:"💌 约人一起去",shared:"邀请已复制,粘贴到微信发给 TA 吧",invite:"{w}，一起去「{t}」吗？",today:"今天",tomorrow:"明天",thisWk:"这",nextWk:"下",
   subTitle:"📅 订阅{c}活动到日历(每周自动更新)",subApple:"Apple 日历 / Outlook",subGoogle:"Google 日历",subCopy:"复制订阅链接",subCopied:"订阅链接已复制",
   instTitle:"把「周末不无聊」装到手机上",instText:"像 App 一样从主屏幕打开,没网也能看。",instIos:"点 Safari 底部的分享按钮 ⬆️,再选「添加到主屏幕」。",instGo:"安装",
-  planTitle:"🗓️ 帮我排一天",planBig:"帮我排一天",planSub:"选好时间,自动排好路线、车程和午饭",picksH:"✨ 本周最值得期待",catsH:"按类型找",cat_fest:"节庆",cat_out:"户外",cat_show:"演出",cat_lib:"图书馆",cat_mus:"博物馆",cat_food:"市集美食",freeL2:"免费",zhL:"华人",tbdS:"见官网",planFrom:"出发",planTo:"回家",planKids:"带小孩",planFree:"只要免费",planRain:"那天降水概率 {p}%,只排了室内活动。",planLoc:"点上面的「📍 离我最近」或输入邮编,路上时间会算得更准。",planLunch:"🍜 午饭 / 休息",planLeg:"🚗 路上约 {n} 分钟",planSwap:"换一个",planMap:"🗺️ 地图路线",planIcs:"📅 加入日历",planShare:"💬 发给家人朋友",planHead:"{d} 一起出去玩吧:",planShared:"行程已复制,发给想一起去的人吧",planEmpty:"这天在这个时间段里排不出合适的活动,换一天或放宽条件试试。",planNote:"路上时间按直线距离粗略估算,点「地图路线」看实际交通;时间和票价以官网为准。"},
+  planTitle:"🗓️ 帮我排一天",planBig:"帮我排一天",planSub:"选好时间,自动排好路线、车程和午饭",picksH:"✨ 本周最值得期待",catsH:"按类型找",cat_fest:"节庆",cat_out:"户外",cat_show:"演出",cat_lib:"图书馆",cat_mus:"博物馆",cat_food:"市集美食",freeL2:"免费",zhL:"华人",tbdS:"见官网",homeRain:"🌧️ 下雨天在家",homeSnow:"❄️ 下雪天在家",homeSub:"天气不好也能在家玩,都是免费的线上资源",homeIndoor:"只看室内活动",planFrom:"出发",planTo:"回家",planKids:"带小孩",planFree:"只要免费",planRain:"那天降水概率 {p}%,只排了室内活动。",planLoc:"点上面的「📍 离我最近」或输入邮编,路上时间会算得更准。",planLunch:"🍜 午饭 / 休息",planLeg:"🚗 路上约 {n} 分钟",planSwap:"换一个",planMap:"🗺️ 地图路线",planIcs:"📅 加入日历",planShare:"💬 发给家人朋友",planHead:"{d} 一起出去玩吧:",planShared:"行程已复制,发给想一起去的人吧",planEmpty:"这天在这个时间段里排不出合适的活动,换一天或放宽条件试试。",planNote:"路上时间按直线距离粗略估算,点「地图路线」看实际交通;时间和票价以官网为准。"},
  en:{eyebrow:"Updated Fridays, topped up Mondays",headline:"Where to go this weekend",why:"✨ The moment",tips:"📝 Tips",cityHead:"Things to Do in {c} This Weekend",citySub:"Family-friendly and grown-up events in {c} this weekend and next week: festivals, shows, food, outdoors, free days and Asian community events.",sub:"Weekend and weekday picks for families and grown-ups: festivals, shows, food, outdoors and Asian community events, in date order.",
   audAll:"Everything",audFamily:"Family",audAdult:"Grown-ups",badgeFamily:"Family",badgeAdult:"Grown-ups",badgeAll:"All ages",tbd:"See site for times",
   addrPh:"ZIP, address or city, e.g. 11354 or Edison, NJ",go:"Switch city",
@@ -325,7 +333,7 @@ var T={
   docTitle:"Things to do in {c} this weekend · No Boring Weekends",dealsTitle:"💸 Free & discount days this week ({n})",dealsAny:"Any day",dealsMore:"📖 Free museum days & discounts in {c} →",szTitle:"🎄 Seasonal · open this week ({n})",szSoon:"Opens {d}",szNew:"New this week",szLast:"Last week",szEnds:"Ends {d}",szUntil:"To {d}",szMore:"📖 {c} {s} guide: lights, markets & skating →",libTitle:"📚 Free library events ({n})",libZh:"Chinese",libKids:"Kids",libMore:"{n} branches",libLater:"Later, in Chinese",libAll:"All",libWeek:"This week",libWkend:"Weekend",libShow:"Show {n} more",libOf:"Best first · {n} in all",moreTitle:"🗂️ More events ({n})",moreNote:"From the source calendars, not yet written up; check times and places on the event site.",libNote:"Library programs are free and refreshed weekly from each library's site; check spots and times there.",share:"💌 Invite someone",shared:"Invite copied. Paste it into a message!",invite:"Want to go to {t} together {w}?",today:"today",tomorrow:"tomorrow",thisWk:"",nextWk:"",
   subTitle:"📅 Subscribe to {c} events (updates weekly)",subApple:"Apple Calendar / Outlook",subGoogle:"Google Calendar",subCopy:"Copy feed link",subCopied:"Feed link copied",
   instTitle:"Get No Boring Weekends on your phone",instText:"Open it from your home screen like an app, even offline.",instIos:"Tap Safari's Share button ⬆️, then \"Add to Home Screen\".",instGo:"Install",
-  planTitle:"🗓️ Plan my day",planBig:"Plan my day",planSub:"Pick a start time; we line up stops, drive times and lunch",picksH:"✨ This week's highlights",catsH:"Browse by type",cat_fest:"Festivals",cat_out:"Outdoors",cat_show:"Shows",cat_lib:"Library",cat_mus:"Museums",cat_food:"Markets & food",freeL2:"Free",zhL:"Asian",tbdS:"TBD",planFrom:"Leave",planTo:"Home by",planKids:"With kids",planFree:"Free only",planRain:"{p}% chance of rain that day, so only indoor stops.",planLoc:"Tap 📍 Nearest above or enter your ZIP for better travel times.",planLunch:"🍜 Lunch / break",planLeg:"🚗 About {n} min on the road",planSwap:"Swap",planMap:"🗺️ Route in Maps",planIcs:"📅 Add to calendar",planShare:"💬 Send to family & friends",planHead:"Let's go out on {d}:",planShared:"Plan copied. Send it to whoever is coming",planEmpty:"Nothing fits this day and time window. Try another day or loosen the filters.",planNote:"Travel times are rough straight-line estimates; open the route for real directions. Check official sites for times and prices."}
+  planTitle:"🗓️ Plan my day",planBig:"Plan my day",planSub:"Pick a start time; we line up stops, drive times and lunch",picksH:"✨ This week's highlights",catsH:"Browse by type",cat_fest:"Festivals",cat_out:"Outdoors",cat_show:"Shows",cat_lib:"Library",cat_mus:"Museums",cat_food:"Markets & food",freeL2:"Free",zhL:"Asian",tbdS:"TBD",homeRain:"🌧️ Rainy day? Stay in",homeSnow:"❄️ Snow day? Stay in",homeSub:"Bad weather that day: free online things to do at home",homeIndoor:"Indoor events only",planFrom:"Leave",planTo:"Home by",planKids:"With kids",planFree:"Free only",planRain:"{p}% chance of rain that day, so only indoor stops.",planLoc:"Tap 📍 Nearest above or enter your ZIP for better travel times.",planLunch:"🍜 Lunch / break",planLeg:"🚗 About {n} min on the road",planSwap:"Swap",planMap:"🗺️ Route in Maps",planIcs:"📅 Add to calendar",planShare:"💬 Send to family & friends",planHead:"Let's go out on {d}:",planShared:"Plan copied. Send it to whoever is coming",planEmpty:"Nothing fits this day and time window. Try another day or loosen the filters.",planNote:"Travel times are rough straight-line estimates; open the route for real directions. Check official sites for times and prices."}
 };
 var WD={zh:["周日","周一","周二","周三","周四","周五","周六"],en:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"]};
 var ICON={
@@ -547,12 +555,23 @@ function card(e,tz,flat){
     '<button type="button" class="btn invite" data-share="'+esc(e.id)+'">'+esc(t("share"))+'</button>'+
    '</div></div></div></article>'
 }
+/* Rain, snow or a high chance of either: that day's header gets a small "stay in" box with picks from
+   events.json "online" (free, evergreen; rotated by day so each rainy day shows different ones). */
+function badWeather(d,c){var x=wxDays(c).filter(function(v){return v.date===d})[0];if(!x)return "";var k=wmo(x.code)[1];
+  if(k==="snow"&&x.pop>=40)return "snow";return (k==="rain"||k==="storm")&&x.pop>=40||x.pop>=60?"rain":""}
+function homeHtml(d,c){var bw=badWeather(d,c),all=S.data.online||[];if(!bw||!all.length)return "";
+  var L=S.lang==="zh"?"zh":"en",os=all.filter(function(o){return S.aud==="all"||o.audience==="all"||o.audience===S.aud});if(!os.length)return "";
+  var n=Math.round((Date.UTC.apply(null,d.split("-").map(function(v,i){return i===1?v-1:+v}))/864e5))%os.length,pick=[];
+  for(var i=0;i<Math.min(3,os.length);i++)pick.push(os[(n*3+i)%os.length]);
+  return '<aside class="home"><b>'+esc(t(bw==="snow"?"homeSnow":"homeRain"))+'</b><p>'+esc(t("homeSub"))+'</p><ul>'+pick.map(function(o){
+    return '<li><span aria-hidden="true">'+o.emoji+'</span><span><a href="'+esc(o.url)+'" target="_blank" rel="noopener">'+esc(o["title_"+L])+' ↗</a>'+(o["cost_"+L]?' <em>'+esc(o["cost_"+L])+'</em>':'')+'<br><small>'+esc(o["desc_"+L])+'</small></span></li>'}).join("")+'</ul>'+
+   (S.indoor?'':'<button type="button" class="chip" data-flag="indoor" aria-pressed="false">'+esc(t("homeIndoor"))+'</button>')+'</aside>'}
 /* The list, grouped by day with that day's weather; sorted by distance it is one flat list. */
 function listHtml(list,c){
   if(S.near&&S.me)return list.map(function(e){return card(e,c.tz,true)}).join("");
   var out="",cur="";
   list.forEach(function(e){if(e.date!==cur){cur=e.date;var n=list.filter(function(x){return x.date===cur}).length,w=wxLine(cur,c);
-    out+='<h2 class="dayh"><b>'+esc(dayName(cur,c)+" "+shortDate(cur))+'</b><span>'+esc((w?w+" · ":"")+fmt(t(n===1?"nEv1":"nEv"),{n:n}))+'</span></h2>'}
+    out+='<h2 class="dayh"><b>'+esc(dayName(cur,c)+" "+shortDate(cur))+'</b><span>'+esc((w?w+" · ":"")+fmt(t(n===1?"nEv1":"nEv"),{n:n}))+'</span></h2>'+homeHtml(cur,c)}
     out+=card(e,c.tz,false)});
   return out}
 /* Editor's picks (events with "why") this week, as big colour tiles; a tap opens that event in the list. */
