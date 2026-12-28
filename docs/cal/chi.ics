@@ -8,21 +8,21 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:chinatown-joy-luck-1226-2026-12-26@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261226T213000Z
-DTEND:20261226T223000Z
-SUMMARY:芝加哥华埠图书馆读书会:谭恩美《喜福会》(免费)
-LOCATION:Chicago Public Library – Chinatown\, 2100 S Wentworth Ave\, Chic
- ago\, IL 60616
-DESCRIPTION:📚 每月一次的华人主题读书会\,本月读谭恩美
- 《喜福会》\,青少年和成人都欢迎。\n费用:免费\nhttps://ch
- ipublib.bibliocommons.com/events/6b047a9a290c832b02078d07
-URL:https://chipublib.bibliocommons.com/events/6b047a9a290c832b02078d07
+UID:yau-reception-0109-2027-01-09@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:亚洲艺术遗产博物馆:华裔画家 Victoria Yau 纪念展
+LOCATION:Heritage Museum of Asian Art\, 2020 S Archer Ave\, Chicago\, IL 60
+ 616
+DESCRIPTION:🎨 纪念已故华裔画家\,展出抢救下来的作品。\n
+ 费用:以官网为准\nhttps://www.chicagoasiannetwork.com/#:~:text=Victo
+ ria%20Yau
+URL:https://www.chicagoasiannetwork.com/#:~:text=Victoria%20Yau
 END:VEVENT
 BEGIN:VEVENT
 UID:winterland-gallagher-1225-2026-12-25@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270101
 SUMMARY:Gallagher Way 冬日乐园圣诞市集(免费入场)
@@ -34,22 +34,8 @@ URL:https://mommypoppins.com/chicago-kids/christmashanukkah/free-holiday-ev
  ents-for-chicago-kids
 END:VEVENT
 BEGIN:VEVENT
-UID:cpl-kwanzaa-craft-1226-2026-12-26@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261226T200000Z
-DTEND:20261226T210000Z
-SUMMARY:North Austin 图书馆宽扎节亲子手工(免费)
-LOCATION:Chicago Public Library – North Austin\, 5724 W North Ave\, Chica
- go\, IL 60639
-DESCRIPTION:🕯️ 宽扎节第一天的亲子手工\,本周各分馆还
- 有宽扎节项链、肯特布装饰等活动\,见图书馆栏。\n费用:
- 免费\nhttps://chipublib.bibliocommons.com/events/6b05cffcc0fd33003af427f
- 6
-URL:https://chipublib.bibliocommons.com/events/6b05cffcc0fd33003af427f6
-END:VEVENT
-BEGIN:VEVENT
 UID:pullman-kwanzaa-1229-2026-12-29@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261229T200000Z
 DTEND:20261229T210000Z
 SUMMARY:Pullman 图书馆「宽扎节时间」(免费)
@@ -60,8 +46,22 @@ DESCRIPTION:🕯️ 全家一起认识宽扎节。\n费用:免费\nhttps://
 URL:https://chipublib.bibliocommons.com/events/6af33d0b4a0ad0ce70766dd7
 END:VEVENT
 BEGIN:VEVENT
+UID:dusable-kwanzaa-1229-2026-12-29@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:DuSable 黑人历史博物馆宽扎节(免费)
+LOCATION:DuSable Black History Museum and Education Center\, 740 E 56th Pl\
+ , Chicago\, IL 60637
+DESCRIPTION:🕯️ 宽扎节是非裔美国人的年末文化节\,有表
+ 演和手工。\n费用:免费\nhttps://www.choosechicago.com/blog/free-ch
+ eap/10-free-things-to-do-in-chicago/#:~:text=Kwanzaa
+URL:https://www.choosechicago.com/blog/free-cheap/10-free-things-to-do-in-c
+ hicago/#:~:text=Kwanzaa
+END:VEVENT
+BEGIN:VEVENT
 UID:northtown-noon-1230-2026-12-30@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261230T170000Z
 DTEND:20261230T180000Z
 SUMMARY:Northtown 图书馆「中午过新年」(免费)
@@ -74,7 +74,7 @@ URL:https://chipublib.bibliocommons.com/events/6b09d7e62c76170041cf4c59
 END:VEVENT
 BEGIN:VEVENT
 UID:kohl-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T143000Z
 DTEND:20261231T210000Z
 SUMMARY:Kohl 儿童博物馆跨年派对
@@ -88,7 +88,7 @@ URL:https://blockclubchicago.org/2026/12/18/40-ways-to-celebrate-the-new-ye
 END:VEVENT
 BEGIN:VEVENT
 UID:wonder-works-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T160000Z
 DTEND:20261231T180000Z
 SUMMARY:Wonder Works 儿童博物馆中午跨年
@@ -102,7 +102,7 @@ URL:https://mommypoppins.com/chicago-kids/new-years-eve-celebrations-for-ch
 END:VEVENT
 BEGIN:VEVENT
 UID:warrenville-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T163000Z
 DTEND:20261231T183000Z
 SUMMARY:Warrenville 公园区家庭跨年
@@ -114,7 +114,7 @@ URL:https://mykidlist.com/event/family-new-years-eve/2026-12-31/
 END:VEVENT
 BEGIN:VEVENT
 UID:vodak-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T170000Z
 DTEND:20261231T180000Z
 SUMMARY:Vodak-East Side 图书馆中午落球(免费)
@@ -128,7 +128,7 @@ URL:https://blockclubchicago.org/2026/12/18/40-ways-to-celebrate-the-new-ye
 END:VEVENT
 BEGIN:VEVENT
 UID:near-north-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T173000Z
 DTEND:20261231T183000Z
 SUMMARY:Near North 图书馆中午跨年派对(免费)

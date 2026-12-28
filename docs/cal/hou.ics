@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:lyric-jingle-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261218T170000Z
 DTEND:20261219T030000Z
 SUMMARY:Lyric Market Jingle & Mingle(免费\,到 12/31)
@@ -21,7 +21,7 @@ URL:https://www.houstononthecheap.com/houston-picks-december-14-december-17
 END:VEVENT
 BEGIN:VEVENT
 UID:market-street-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261218T233000Z
 DTEND:20261219T033000Z
 SUMMARY:The Woodlands Market Street 灯光秀(免费)
@@ -33,7 +33,7 @@ URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
 END:VEVENT
 BEGIN:VEVENT
 UID:river-oaks-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270101
 SUMMARY:River Oaks 圣诞灯(免费)
@@ -44,8 +44,21 @@ URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
  2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:winter-wonderlawn-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270111
+SUMMARY:POST Houston 屋顶灯光 Winter Wonderlawn(到 1/10)
+LOCATION:POST Houston\, 401 Franklin St\, Houston\, TX 77201
+DESCRIPTION:✨ 屋顶花园灯光展。\n费用:平日 $12\,周末 $19\nht
+ tps://www.houstononthecheap.com/houston-picks-december-28-december-31-2026
+ /#:~:text=Wonderlawn
+URL:https://www.houstononthecheap.com/houston-picks-december-28-december-31
+ -2026/#:~:text=Wonderlawn
+END:VEVENT
+BEGIN:VEVENT
 UID:cmh-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T150000Z
 DTEND:20261231T230000Z
 SUMMARY:休斯顿儿童博物馆 Rockin' 中午跨年
@@ -59,7 +72,7 @@ URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
 END:VEVENT
 BEGIN:VEVENT
 UID:fbcdc-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T150000Z
 DTEND:20261231T210000Z
 SUMMARY:Fort Bend 儿童探索中心中午跨年(Sugar Land)
@@ -73,7 +86,7 @@ URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
 END:VEVENT
 BEGIN:VEVENT
 UID:lacenterra-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T160000Z
 DTEND:20261231T170000Z
 SUMMARY:Katy LaCenterra 中午跨年(免费)
@@ -87,7 +100,7 @@ URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
 END:VEVENT
 BEGIN:VEVENT
 UID:citycentre-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T170000Z
 DTEND:20261231T200000Z
 SUMMARY:CityCentre 中午跨年泡泡倒数(免费)
@@ -100,7 +113,7 @@ URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
 END:VEVENT
 BEGIN:VEVENT
 UID:decoy-pj-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T170000Z
 DTEND:20261231T200000Z
 SUMMARY:The Decoy 睡衣舞会和中午气球雨(免费)
@@ -113,7 +126,7 @@ URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
 END:VEVENT
 BEGIN:VEVENT
 UID:south-houston-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T173000Z
 DTEND:20261231T183000Z
 SUMMARY:South Houston 图书馆中午跨年(免费)
@@ -126,7 +139,7 @@ URL:https://hcpl.bibliocommons.com/events/6afdfd34e14c170074ff680c
 END:VEVENT
 BEGIN:VEVENT
 UID:kemah-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T190000Z
 DTEND:20270101T030000Z
 SUMMARY:Kemah Boardwalk 家庭跨年和烟花(免费)
@@ -139,7 +152,7 @@ URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
 END:VEVENT
 BEGIN:VEVENT
 UID:gib-family-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T220000Z
 DTEND:20270101T000000Z
 SUMMARY:Galveston Island Brewing 家庭跨年(免费)
@@ -151,8 +164,21 @@ URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
  -new-years-eve-fun-in-houston
 END:VEVENT
 BEGIN:VEVENT
+UID:bayou-stroll-1231-2026-12-31@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20270101T003000Z
+DTEND:20270101T020000Z
+SUMMARY:Buffalo Bayou 跨年散步(免费)
+LOCATION:Buffalo Bayou Park\, 105 Sabine St\, Houston\, TX 77007
+DESCRIPTION:🌙 全年龄的跨年夜河边散步。\n费用:免费\nhttps
+ ://www.houstononthecheap.com/houston-picks-december-28-december-31-2026/#:
+ ~:text=Celebration%20Stroll
+URL:https://www.houstononthecheap.com/houston-picks-december-28-december-31
+ -2026/#:~:text=Celebration%20Stroll
+END:VEVENT
+BEGIN:VEVENT
 UID:redemption-square-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T010000Z
 DTEND:20261231T061500Z
 SUMMARY:Redemption Square 跨年音乐和零点烟花(免费)

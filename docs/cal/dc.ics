@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cam-dc-mahjong-0103-2027-01-03@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270103T190000Z
 DTEND:20270103T230000Z
 SUMMARY:华盛顿美国华人博物馆新年麻将会
@@ -22,7 +22,7 @@ URL:https://www.chineseamericanmuseum.org/upcomingevents
 END:VEVENT
 BEGIN:VEVENT
 UID:usbg-greenings-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
 SUMMARY:美国植物园 Season's Greenings(免费\,到 1/3)
@@ -34,7 +34,7 @@ URL:https://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
 END:VEVENT
 BEGIN:VEVENT
 UID:ellipse-holidays-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270101
 SUMMARY:白宫椭圆草坪节日(免费\,到 12/31)
@@ -44,46 +44,36 @@ DESCRIPTION:🚂 国家圣诞树和 50 州小火车。\n费用:免费\nhttp
 URL:https://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
 END:VEVENT
 BEGIN:VEVENT
-UID:national-harbor-tree-1219-2026-12-19@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261219T223000Z
-DTEND:20261220T003000Z
-SUMMARY:National Harbor 圣诞树灯光秀 + 周六烟花
-LOCATION:National Harbor\, 165 Waterfront St\, National Harbor\, MD 20745
-DESCRIPTION:🎆 60 英尺圣诞树每晚灯光秀\,周六 5:30 后有烟
- 花\,到 12/26。\n费用:以官网为准\nhttps://mommypoppins.com/washin
- gton-dc-kids/christmashanukkah/free-holiday-and-christmas-activities-and-e
- vents-for-kids-in-dc
-URL:https://mommypoppins.com/washington-dc-kids/christmashanukkah/free-holi
- day-and-christmas-activities-and-events-for-kids-in-dc
+UID:dc-temple-lights-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T214500Z
+DTEND:20261229T020000Z
+SUMMARY:华盛顿圣殿灯光节(免费\,到 1/3)
+LOCATION:Washington D.C. Temple Visitors’ Center\, 9900 Stoneybrook Dr\, 
+ Kensington\, MD 20895
+DESCRIPTION:💡 大片灯光\,访客中心有世界各地的耶稣诞生
+ 场景展。\n费用:免费\nhttps://washington.org/visit-dc/family-friend
+ ly-events-washington-dc#:~:text=Festival%20of%20Lights
+URL:https://washington.org/visit-dc/family-friendly-events-washington-dc#:~
+ :text=Festival%20of%20Lights
 END:VEVENT
 BEGIN:VEVENT
-UID:dar-kwanzaa-1226-2026-12-26@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261226T160000Z
-DTEND:20261226T200000Z
-SUMMARY:DAR 博物馆宽扎节「团结」日(免费)
-LOCATION:DAR Museum\, 1776 D St NW\, Washington\, DC 20006
-DESCRIPTION:🎨 宽扎节第一天的免费家庭活动\,可在官网登
- 记。\n费用:免费\nhttps://www.dar.org/museum
-URL:https://www.dar.org/museum
-END:VEVENT
-BEGIN:VEVENT
-UID:acm-kwanzaa-1226-2026-12-26@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261226T170000Z
-DTEND:20261226T190000Z
-SUMMARY:安娜考斯蒂亚社区博物馆宽扎节七日(免费\,到 1/1)
-LOCATION:Smithsonian Anacostia Community Museum\, 1901 Fort Pl SE\, Washing
- ton\, DC 20020
-DESCRIPTION:🕯️ 每天中午一场\,对应宽扎节七原则之一\,12/
- 26 是「团结」。免费\,建议网上登记\;安排以官网为准。\
- n费用:免费\nhttps://anacostia.si.edu/kwanzaa
-URL:https://anacostia.si.edu/kwanzaa
+UID:folger-frost-fair-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270104
+SUMMARY:Folger 莎士比亚图书馆冬季集市 Frost Fair(到 1/3)
+LOCATION:Folger Shakespeare Library\, 201 East Capitol St SE\, Washington\,
+  DC 20003
+DESCRIPTION:🖨️ 手工、印刷机演示和导览。\n费用:免费\nht
+ tps://washington.org/things-to-do-this-month-in-washington-dc#:~:text=Fros
+ t%20Fair
+URL:https://washington.org/things-to-do-this-month-in-washington-dc#:~:text
+ =Frost%20Fair
 END:VEVENT
 BEGIN:VEVENT
 UID:noon-yards-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T150000Z
 DTEND:20261231T180000Z
 SUMMARY:Navy Yard「Noon Yards Eve」中午跨年(免费)
@@ -95,7 +85,7 @@ URL:https://mommypoppins.com/washington-dc-kids/event/events/noon-yards-eve
 END:VEVENT
 BEGIN:VEVENT
 UID:shipgarten-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T170000Z
 DTEND:20261231T220000Z
 SUMMARY:Shipgarten 下午气球雨(免费入场)

@@ -139,6 +139,10 @@
 33.92171,
 -84.38199
 ],
+"atl|6365 Halcyon Way, Alpharetta, GA 30005": [
+34.11078,
+-84.2242
+],
 "atl|6400 Sugarloaf Pkwy, Duluth, GA 30097": [
 33.99227,
 -84.09126
@@ -170,6 +174,10 @@
 "atl|800 Battery Ave SE, Atlanta, GA 30339": [
 33.89173,
 -84.46863
+],
+"atl|800 Cherokee Ave SE, Atlanta, GA 30315": [
+33.7389,
+-84.37357
 ],
 "atl|9111 Cascade Palmetto Hwy, Palmetto, GA 30268": [
 33.53091,
@@ -227,6 +235,10 @@
 42.31428,
 -71.09624
 ],
+"bos|206 Clarendon St, Boston, MA 02116": [
+42.3506,
+-71.07526
+],
 "bos|25 Harbor Shore Dr, Boston, MA 02210": [
 42.3528,
 -71.04379
@@ -234,6 +246,10 @@
 "bos|27 Richmond St, Dorchester, MA 02124": [
 42.27373,
 -71.06847
+],
+"bos|32 Station St, Brookline, MA 02445": [
+42.33303,
+-71.11691
 ],
 "bos|338 Newbury St, Boston, MA 02115": [
 42.34856,
@@ -246,6 +262,10 @@
 "bos|4 S Market St, Boston, MA 02109": [
 42.35999,
 -71.05576
+],
+"bos|401 Park Dr, Boston, MA 02215": [
+42.34577,
+-71.10458
 ],
 "bos|540 Harrison Ave, Boston, MA 02118": [
 42.3417,
@@ -267,9 +287,17 @@
 42.42683,
 -71.06857
 ],
+"bos|75 Pleasant St, Suite 403, Malden, MA 02148": [
+42.42683,
+-71.06857
+],
 "bos|800 Boylston St, Boston, MA 02199": [
 42.34875,
 -71.08213
+],
+"bos|99 Albany St, Boston, MA 02111": [
+42.33653,
+-71.06947
 ],
 "bos|Acton, MA 01720": [
 42.48509,
@@ -363,6 +391,10 @@
 41.88429,
 -87.62385
 ],
+"chi|2020 S Archer Ave, Chicago, IL 60616": [
+41.85491,
+-87.63039
+],
 "chi|2100 Patriot Blvd, Glenview, IL 60026": [
 42.09291,
 -87.82494
@@ -450,6 +482,10 @@
 "chi|6800 N Western Ave, Chicago, IL 60645": [
 42.00509,
 -87.69015
+],
+"chi|740 E 56th Pl, Chicago, IL 60637": [
+41.79186,
+-87.63454
 ],
 "chi|8400 31st St, Brookfield, IL 60513": [
 41.83536,
@@ -640,6 +676,10 @@
 33.01368,
 -96.69251
 ],
+"dal|Windsor Way, Rowlett, TX 75088": [
+32.9029,
+-96.56388
+],
 "dc|100 Maryland Ave SW, Washington, DC 20001": [
 38.88885,
 -77.01263
@@ -720,6 +760,10 @@
 38.88975,
 -77.00322
 ],
+"dc|201 East Capitol St SE, Washington, DC 20003": [
+38.88753,
+-77.00914
+],
 "dc|225 7th St SE, Washington, DC 20003": [
 38.88703,
 -76.99627
@@ -796,6 +840,10 @@
 38.89721,
 -77.02295
 ],
+"dc|9900 Stoneybrook Dr, Kensington, MD 20895": [
+39.01724,
+-77.06374
+],
 "dc|Connecticut Ave NW & Woodley Rd NW, Washington, DC 20008": [
 38.8951,
 -77.03638
@@ -847,6 +895,10 @@
 "hou|10019 Hammerly Blvd, Houston, TX 77080": [
 29.81261,
 -95.53983
+],
+"hou|105 Sabine St, Houston, TX 77007": [
+29.76211,
+-95.37556
 ],
 "hou|11200 Broadway St, Pearland, TX 77584": [
 29.55563,
@@ -1154,9 +1206,17 @@
 34.05616,
 -118.23552
 ],
+"la|800 W Olympic Blvd, Los Angeles, CA 90015": [
+34.04539,
+-118.26583
+],
 "la|85 E Holly St, Pasadena, CA 91103": [
 34.14771,
 -118.1481
+],
+"la|900 Exposition Blvd, Los Angeles, CA 90007": [
+34.01844,
+-118.28784
 ],
 "la|Burton Chace Park, Marina del Rey, CA 90292": [
 33.97592,
@@ -1431,6 +1491,10 @@
 "nj|800 Ocean Terrace, Seaside Heights, NJ 08751": [
 39.94658,
 -74.0703
+],
+"nj|97 Sunfield Ave, Edison, NJ 08837": [
+40.50095,
+-74.34819
 ],
 "nj|Bayonne Park, Bayonne, NJ 07002": [
 40.66871,
@@ -1865,6 +1929,10 @@
 40.71607,
 -74.0106
 ],
+"nyc|Linden Blvd & Vermont St, Brooklyn, NY 11207": [
+40.6526,
+-73.94972
+],
 "nyc|Morningside Ave & W 116th St, New York, NY 10026": [
 40.8056,
 -73.95818
@@ -2061,6 +2129,10 @@
 33.84375,
 -118.00057
 ],
+"oc|88 Fair Dr, Costa Mesa, CA 92626": [
+33.66394,
+-117.9037
+],
 "oc|9182 Chapman Ave, Garden Grove, CA 92841": [
 33.78844,
 -117.97148
@@ -2199,6 +2271,10 @@
 32.75559,
 -117.19751
 ],
+"sd|404 Third Ave, San Diego, CA 92101": [
+32.70947,
+-117.16198
+],
 "sd|5148 Market St, San Diego, CA 92114": [
 32.71049,
 -117.08407
@@ -2322,6 +2398,10 @@
 "sea|17210 Vashon Hwy SW, Vashon, WA 98070": [
 47.45115,
 -122.46037
+],
+"sea|1911 Pacific Ave, Tacoma, WA 98402": [
+47.24494,
+-122.43663
 ],
 "sea|22307 Dock Ave S, Des Moines, WA 98198": [
 47.4008,
@@ -2543,6 +2623,10 @@
 37.79136,
 -122.40728
 ],
+"sf|636 Jackson St, San Francisco, CA 94133": [
+37.79619,
+-122.4058
+],
 "sf|75 Hagiwara Tea Garden Dr, San Francisco, CA 94118": [
 37.77053,
 -122.4687
@@ -2554,6 +2638,10 @@
 "sf|900 North Point St, San Francisco, CA 94109": [
 37.80554,
 -122.42209
+],
+"sf|965 Clay St, San Francisco, CA 94108": [
+37.79389,
+-122.40878
 ],
 "sf|Civic Center Plaza, San Francisco, CA 94102": [
 37.78794,
@@ -2699,6 +2787,10 @@
 43.67893,
 -79.40811
 ],
+"tor|327 Bloor St W, Toronto, ON M5S 1W7": [
+43.66726,
+-79.40014
+],
 "tor|444 Yonge St, Toronto, ON M5B 2H4": [
 43.66051,
 -79.38343
@@ -2714,6 +2806,10 @@
 "tor|5120 Yonge St, North York, ON M2N 5N9": [
 43.76813,
 -79.4148
+],
+"tor|5172 Yonge St, North York, ON M2N 5P6": [
+43.76966,
+-79.41475
 ],
 "tor|5183 Sheppard Ave E, Scarborough, ON M1B 5Z5": [
 43.79446,
@@ -2813,6 +2909,10 @@
 "van|13450 104 Ave, Surrey, BC V3T 1V8": [
 49.19135,
 -122.84923
+],
+"van|150 25th St, West Vancouver, BC V7V 4H8": [
+49.33475,
+-123.1824
 ],
 "van|1657 Charles St, Vancouver, BC V5L 2T3": [
 49.27306,

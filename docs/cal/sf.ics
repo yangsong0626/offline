@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:los-altos-mandarin-1229-2026-12-29@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261229T210000Z
 DTEND:20261229T213000Z
 SUMMARY:Los Altos 图书馆中英双语亲子故事时间(免费)
@@ -20,8 +20,19 @@ DESCRIPTION:📖 中英双语讲故事、唱歌和律动\,注重早期读
 URL:https://sccl.bibliocommons.com/events/6a56d18488e9bf280030f058
 END:VEVENT
 BEGIN:VEVENT
+UID:guzheng-great-star-0102-2027-01-02@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20270102T220000Z
+DTEND:20270103T000000Z
+SUMMARY:「明日之弦」青少年古筝音乐会(华埠大星戏院)
+LOCATION:Great Star Theater\, 636 Jackson St\, San Francisco\, CA 94133
+DESCRIPTION:🎶 华埠老戏院里的青少年古筝专场。\n费用:以
+ 官网为准\nhttps://chsa.org/#:~:text=Strings%20of%20Tomorrow
+URL:https://chsa.org/#:~:text=Strings%20of%20Tomorrow
+END:VEVENT
+BEGIN:VEVENT
 UID:milpitas-teacup-0102-2027-01-02@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270102T230000Z
 DTEND:20270103T003000Z
 SUMMARY:Milpitas 图书馆春节茶杯画(小羊和梅花)
@@ -32,20 +43,8 @@ DESCRIPTION:🐑 学简单的国画技法\,在茶杯上画吉祥小羊和
 URL:https://sccl.bibliocommons.com/events/6b19ac31c3c08a00336ac969
 END:VEVENT
 BEGIN:VEVENT
-UID:aam-mahjong-1227-2026-12-27@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261227T183000Z
-DTEND:20261227T203000Z
-SUMMARY:亚洲艺术博物馆麻将日(Sundays at the Asian)
-LOCATION:Asian Art Museum\, 200 Larkin St\, San Francisco\, CA 94102
-DESCRIPTION:🀄 周日家庭活动\,一起学打麻将。是否含在门
- 票内以官网为准。\n费用:以官网为准\nhttps://calendar.asianar
- t.org/#:~:text=Mahjong%20Madness
-URL:https://calendar.asianart.org/#:~:text=Mahjong%20Madness
-END:VEVENT
-BEGIN:VEVENT
 UID:aam-bell-ringing-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T210000Z
 DTEND:20261231T220000Z
 SUMMARY:亚洲艺术博物馆第 41 届日本新年敲钟仪式
@@ -57,7 +56,7 @@ URL:https://calendar.asianart.org/#:~:text=Bell%2DRinging%20Ceremony
 END:VEVENT
 BEGIN:VEVENT
 UID:aam-free-sunday-0103-2027-01-03@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270103T183000Z
 DTEND:20270103T203000Z
 SUMMARY:亚洲艺术博物馆每月第一个周日免费 + Ruth Asawa 日
@@ -68,23 +67,20 @@ DESCRIPTION:🎨 每月第一个周日免费入馆\,下午 2 点有纪念
 URL:https://calendar.asianart.org/#:~:text=Free%20First%20Sunday
 END:VEVENT
 BEGIN:VEVENT
-UID:nights-of-wonder-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261219T020000Z
-DTEND:20261219T050000Z
-SUMMARY:Transamerica 红木公园 Nights of Wonder(免费)
-LOCATION:Transamerica Redwood Park\, 600 Montgomery St\, San Francisco\, CA
-  94111
-DESCRIPTION:🎄 红杉下的免费节日市集:12/18 爵士圣诞+圣诞
- 老人夫妇\,12/19 露天《小鬼当家》。\n费用:免费\nhttps://sf
- .funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redw
- oods-dec-10-27/
-URL:https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-u
- nder-the-redwoods-dec-10-27/
+UID:chsa-nicaragua-0124-2027-01-24@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20270124T190000Z
+DTEND:20270124T210000Z
+SUMMARY:华人历史学会讲座:从旧金山华埠到尼加拉瓜
+LOCATION:Chinese Historical Society of America\, 965 Clay St\, San Francisc
+ o\, CA 94108
+DESCRIPTION:📜 讲一段被遗忘的华人移民史。\n费用:以官网
+ 为准\nhttps://chsa.org/#:~:text=Nicaragua
+URL:https://chsa.org/#:~:text=Nicaragua
 END:VEVENT
 BEGIN:VEVENT
 UID:badm-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T170000Z
 DTEND:20261231T220000Z
 SUMMARY:湾区探索博物馆中午跨年
@@ -99,7 +95,7 @@ URL:https://mommypoppins.com/san-francisco-bay-area-kids/event/events/noon-
 END:VEVENT
 BEGIN:VEVENT
 UID:thrive-city-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T173000Z
 DTEND:20261231T203000Z
 SUMMARY:Chase Center Thrive City 中午跨年摇滚音乐会(免费)
@@ -112,7 +108,7 @@ URL:https://sf.funcheap.com/2026/12/31/
 END:VEVENT
 BEGIN:VEVENT
 UID:pleasant-hill-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T190000Z
 DTEND:20261231T210000Z
 SUMMARY:Pleasant Hill 市中心中午跨年(免费)
@@ -123,7 +119,7 @@ URL:https://sf.funcheap.com/2026/12/31/
 END:VEVENT
 BEGIN:VEVENT
 UID:sf-nye-fireworks-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T073000Z
 DTEND:20261231T082000Z
 SUMMARY:旧金山湾跨年烟花(免费观看)
@@ -134,8 +130,34 @@ DESCRIPTION:🎆 零点在湾上放烟花\,Embarcadero 沿岸免费观看\;
 URL:https://sf.funcheap.com/2026/12/31/
 END:VEVENT
 BEGIN:VEVENT
+UID:sfbg-free-0101-2027-01-01@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20270101T153000Z
+DTEND:20270101T173000Z
+SUMMARY:旧金山植物园元旦免费
+LOCATION:San Francisco Botanical Garden\, 1199 9th Ave\, San Francisco\, CA
+  94122
+DESCRIPTION:🌿 元旦全员免费入园。\n费用:免费\nhttps://sf.fun
+ cheap.com/free-admission-years-day-san-francisco-botanical-garden/
+URL:https://sf.funcheap.com/free-admission-years-day-san-francisco-botanica
+ l-garden/
+END:VEVENT
+BEGIN:VEVENT
+UID:tea-garden-free-0101-2027-01-01@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20270101T170000Z
+DTEND:20270101T180000Z
+SUMMARY:日本茶园元旦免费一小时
+LOCATION:Japanese Tea Garden\, 75 Hagiwara Tea Garden Dr\, San Francisco\, 
+ CA 94118
+DESCRIPTION:🍵 开门第一小时免费。\n费用:免费\nhttps://sf.fun
+ cheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-par
+URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden
+ -gate-par
+END:VEVENT
+BEGIN:VEVENT
 UID:ca-first-day-hike-sf-0101-2027-01-01@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:加州州立公园元旦徒步(湾区\,免费)

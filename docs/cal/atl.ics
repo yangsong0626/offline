@@ -8,20 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:colony-square-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261226
-SUMMARY:Colony Square 每晚圣诞树灯光秀(免费\,到 12/25)
-LOCATION:Colony Square\, 1197 Peachtree St NE\, Atlanta\, GA 30361
-DESCRIPTION:🎄 每晚免费。\n费用:免费\nhttps://discoveratlanta.co
- m/stories/things-to-do/free-things-to-do-in-december-in-atlanta/
-URL:https://discoveratlanta.com/stories/things-to-do/free-things-to-do-in-d
- ecember-in-atlanta/
-END:VEVENT
-BEGIN:VEVENT
 UID:brook-run-lights-1225-2026-12-25@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270101
 SUMMARY:Dunwoody Brook Run 公园灯光(免费)
@@ -33,48 +21,8 @@ URL:https://www.ajc.com/accessatl/2026/11/free-things-to-do-metro-atlanta-d
  ecember/
 END:VEVENT
 BEGIN:VEVENT
-UID:artsxchange-kwanzaa-1226-2026-12-26@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261226T170000Z
-DTEND:20261227T000000Z
-SUMMARY:ArtsXchange 宽扎节庆祝(免费)
-LOCATION:ArtsXchange\, 2148 Newnan St\, East Point\, GA 30344
-DESCRIPTION:🥁 非洲舞蹈和鼓乐、儿童活动、手作市集、团
- 结圈和点烛仪式。\n费用:免费\nhttps://www.11alive.com/article/l
- ife/holidays/atlanta-christmas-hanukkah-kwanzaa-things-to-do/85-005adc7f-d
- 6a8-41c8-8fd4-c9f91013c9d1
-URL:https://www.11alive.com/article/life/holidays/atlanta-christmas-hanukka
- h-kwanzaa-things-to-do/85-005adc7f-d6a8-41c8-8fd4-c9f91013c9d1
-END:VEVENT
-BEGIN:VEVENT
-UID:southwest-arts-kwanzaa-1226-2026-12-26@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261226T190000Z
-DTEND:20261226T210000Z
-SUMMARY:Southwest Arts Center 宽扎节市集(免费)
-LOCATION:Southwest Arts Center\, 915 New Hope Rd SW\, Atlanta\, GA 30331
-DESCRIPTION:🛍️ 免费的宽扎节市集和村落\,晚上的演出另
- 外售票。\n费用:免费\nhttps://www.11alive.com/article/life/holidays
- /atlanta-christmas-hanukkah-kwanzaa-things-to-do/85-005adc7f-d6a8-41c8-8fd
- 4-c9f91013c9d1
-URL:https://www.11alive.com/article/life/holidays/atlanta-christmas-hanukka
- h-kwanzaa-things-to-do/85-005adc7f-d6a8-41c8-8fd4-c9f91013c9d1
-END:VEVENT
-BEGIN:VEVENT
-UID:mago-junior-1227-2026-12-27@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART:20261227T200000Z
-DTEND:20261227T210000Z
-SUMMARY:Plaza Las Americas 免费魔术秀
-LOCATION:Plaza Las Americas\, 733 Pleasant Hill Rd NW\, Lilburn\, GA 30047
-DESCRIPTION:🎩 免费儿童魔术表演。\n费用:免费\nhttps://www.aj
- c.com/accessatl/2026/12/15-things-to-do-in-atlanta-this-weekend/
-URL:https://www.ajc.com/accessatl/2026/12/15-things-to-do-in-atlanta-this-w
- eekend/
-END:VEVENT
-BEGIN:VEVENT
 UID:cascade-kwanzaa-1229-2026-12-29@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261229T190000Z
 DTEND:20261229T220000Z
 SUMMARY:Cascade 图书馆宽扎节文化庆祝(免费)
@@ -87,7 +35,7 @@ URL:https://fulcolibrary.bibliocommons.com/events/6b020f1f8b254c003adb0576
 END:VEVENT
 BEGIN:VEVENT
 UID:auburn-kwanzaa-1230-2026-12-30@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261230T170000Z
 DTEND:20261230T190000Z
 SUMMARY:Auburn Avenue 研究图书馆年度宽扎节(免费)
@@ -100,7 +48,7 @@ URL:https://fulcolibrary.bibliocommons.com/events/6aff43e3d164f314d93cc41c
 END:VEVENT
 BEGIN:VEVENT
 UID:avenue-ptc-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T150000Z
 DTEND:20261231T170000Z
 SUMMARY:Peachtree City The Avenue 中午跨年(免费)
@@ -112,8 +60,34 @@ DESCRIPTION:🍭 棉花糖、DJ、拍照框、面部彩绘和起泡苹果
 URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/
 END:VEVENT
 BEGIN:VEVENT
+UID:halcyon-noon-1231-2026-12-31@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20261231T153000Z
+DTEND:20261231T180000Z
+SUMMARY:Halcyon 中午跨年(免费)
+LOCATION:Halcyon\, 6365 Halcyon Way\, Alpharetta\, GA 30005
+DESCRIPTION:🎈 画脸、小礼物\,中午倒数。\n费用:免费\nhttps:
+ //www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/#:~:text=Halcyo
+ n
+URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/#:~:te
+ xt=Halcyon
+END:VEVENT
+BEGIN:VEVENT
+UID:zoo-years-eve-2026-12-31@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20261231T160000Z
+DTEND:20261231T210000Z
+SUMMARY:亚特兰大动物园 Zoo Year's Eve
+LOCATION:Zoo Atlanta\, 800 Cherokee Ave SE\, Atlanta\, GA 30315
+DESCRIPTION:🐼 每个整点都有一次倒数。\n费用:以官网为准\
+ nhttps://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/#:~:text
+ =Zoo
+URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/#:~:te
+ xt=Zoo
+END:VEVENT
+BEGIN:VEVENT
 UID:crooked-can-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T210000Z
 DTEND:20270101T010000Z
 SUMMARY:Crooked Can Snellville 家庭倒数(免费)
@@ -125,7 +99,7 @@ URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/
 END:VEVENT
 BEGIN:VEVENT
 UID:battery-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T230000Z
 DTEND:20270101T010000Z
 SUMMARY:The Battery 家庭早场跨年(免费)
@@ -136,7 +110,7 @@ URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/
 END:VEVENT
 BEGIN:VEVENT
 UID:skyline-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Ponce City Market 屋顶 Skyline Park 中午跨年

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:wing-luke-eng-0102-2027-01-02@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270102T190000Z
 DTEND:20270102T201500Z
 SUMMARY:Wing Luke 博物馆:参观百年华人 Eng 家老宅
@@ -22,7 +22,7 @@ URL:https://www.wingluke.org/eventscalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:sammamish-book-0107-2027-01-07@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270107T210000Z
 DTEND:20270107T223000Z
 SUMMARY:Sammamish 图书馆中文读书会(免费)
@@ -33,8 +33,59 @@ DESCRIPTION:📚 一起读、一起聊不同的观点\,本月读物可在
 URL:https://kcls.bibliocommons.com/events/6b11adb3bc2a23003352d433
 END:VEVENT
 BEGIN:VEVENT
+UID:wingluke-lny-0123-2027-01-23@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Wing Luke 博物馆农历新年祈福市集
+LOCATION:Wing Luke Museum\, 719 S King St\, Seattle\, WA 98104
+DESCRIPTION:🦁 国际区的新年祈福和市集\,详情以官网为准
+ 。\n费用:以官网为准\nhttps://www.wingluke.org/volunteer#:~:text=Lu
+ nar%20New%20Year
+URL:https://www.wingluke.org/volunteer#:~:text=Lunar%20New%20Year
+END:VEVENT
+BEGIN:VEVENT
+UID:sam-lny-community-0130-2027-01-30@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20270130T190000Z
+DTEND:20270131T000000Z
+SUMMARY:西雅图亚洲艺术馆农历新年社区庆典
+LOCATION:Seattle Asian Art Museum\, 1400 E Prospect St\, Seattle\, WA 98112
+DESCRIPTION:🐐 迎羊年的社区庆典。\n费用:以官网为准\nhttps
+ ://www.seattleartmuseum.org/whats-on/events#:~:text=Lunar%20New%20Year
+URL:https://www.seattleartmuseum.org/whats-on/events#:~:text=Lunar%20New%20
+ Year
+END:VEVENT
+BEGIN:VEVENT
+UID:sam-lny-family-0116-2027-01-16@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20270116T183000Z
+DTEND:20270116T200000Z
+SUMMARY:西雅图亚洲艺术馆农历新年亲子活动
+LOCATION:Seattle Asian Art Museum\, 1400 E Prospect St\, Seattle\, WA 98112
+DESCRIPTION:🧧 免费亲子农历新年手工和表演。\n费用:免费\
+ nhttps://www.seattleartmuseum.org/whats-on/events#:~:text=Lunar%20New%20Ye
+ ar%20Family
+URL:https://www.seattleartmuseum.org/whats-on/events#:~:text=Lunar%20New%20
+ Year%20Family
+END:VEVENT
+BEGIN:VEVENT
+UID:model-train-fest-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:华盛顿州历史博物馆模型火车节(塔科马)
+LOCATION:Washington State History Museum\, 1911 Pacific Ave\, Tacoma\, WA 9
+ 8402
+DESCRIPTION:🚂 第 30 届模型火车节。\n费用:以官网为准\nhttp
+ s://everout.com/seattle/articles/the-best-things-to-do-in-seattle-this-mon
+ th-december-2026/c6638/#:~:text=Model%20Train
+URL:https://everout.com/seattle/articles/the-best-things-to-do-in-seattle-t
+ his-month-december-2026/c6638/#:~:text=Model%20Train
+END:VEVENT
+BEGIN:VEVENT
 UID:kidsquest-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T173000Z
 DTEND:20270101T010000Z
 SUMMARY:KidsQuest 儿童博物馆全天跨年
@@ -48,7 +99,7 @@ URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:scm-ball-bash-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T180000Z
 DTEND:20261231T230000Z
 SUMMARY:西雅图儿童博物馆中午跨年「彩球派对」
@@ -61,7 +112,7 @@ URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:burke-fossil-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T180000Z
 DTEND:20261231T210000Z
 SUMMARY:Burke 博物馆恐龙主题中午跨年
@@ -75,7 +126,7 @@ URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:vashon-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T183000Z
 DTEND:20261231T203000Z
 SUMMARY:Vashon 图书馆全年龄中午跨年(免费)
@@ -86,7 +137,7 @@ URL:https://kcls.bibliocommons.com/events/search/q=noon
 END:VEVENT
 BEGIN:VEVENT
 UID:bellevue-night-market-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T230000Z
 DTEND:20270101T050000Z
 SUMMARY:Bellevue 跨年夜市(免费入场)
@@ -99,7 +150,7 @@ URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:tacoma-light-trail-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T020000Z
 DTEND:20270101T060000Z
 SUMMARY:Tacoma 灯光步道开幕和喷火龙游行
@@ -112,7 +163,7 @@ URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:des-moines-boat-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T020000Z
 DTEND:20270101T050000Z
 SUMMARY:Des Moines 码头烧许愿船
@@ -125,7 +176,7 @@ URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:space-needle-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T073000Z
 DTEND:20261231T082000Z
 SUMMARY:太空针塔跨年无人机和烟花(免费观看)
@@ -138,7 +189,7 @@ URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-parks-free-0101-2027-01-01@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:华盛顿州立公园元旦免费日和徒步(免费)
