@@ -8,19 +8,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:interlochen-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261226
-SUMMARY:阿灵顿 Interlochen 社区圣诞灯(免费\,到 12/25)
-LOCATION:Interlochen neighborhood\, Interlochen\, Arlington\, TX 76012
-DESCRIPTION:🏡 免费。\n费用:免费\nhttps://dfwchild.com/things-to-d
- o-with-kids-in-dfw-this-december/
-URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
-END:VEVENT
-BEGIN:VEVENT
 UID:deerfield-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261231
 SUMMARY:Plano Deerfield 社区圣诞灯(免费)
@@ -30,8 +19,36 @@ DESCRIPTION:🏡 免费开车看\,到 12/30。\n费用:免费\nhttps://dfwc
 URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
 END:VEVENT
 BEGIN:VEVENT
+UID:windsor-way-lights-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:Rowlett Windsor Way 音乐灯光(免费\,到 12/31)
+LOCATION:Windsor Way\, Windsor Way\, Rowlett\, TX 75088
+DESCRIPTION:🎶 车里调到 88.9 FM 跟着音乐看灯。\n费用:免费\
+ nhttps://www.dallasnews.com/arts-entertainment/holidays/article/christmas-
+ guide-dallas-fort-worth-22591579.php#:~:text=Windsor
+URL:https://www.dallasnews.com/arts-entertainment/holidays/article/christma
+ s-guide-dallas-fort-worth-22591579.php#:~:text=Windsor
+END:VEVENT
+BEGIN:VEVENT
+UID:arboretum-12days-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270104
+SUMMARY:达拉斯植物园「圣诞十二天」最后一季(到 1/3)
+LOCATION:Dallas Arboretum and Botanical Garden\, 8525 Garland Rd\, Dallas\,
+  TX 75218
+DESCRIPTION:🎄 展了 12 年的圣诞十二天凉亭\,今年是最后一
+ 季。\n费用:以官网为准\nhttps://www.dallasnews.com/arts-entertainm
+ ent/holidays/article/christmas-guide-dallas-fort-worth-22591579.php#:~:tex
+ t=Arboretum
+URL:https://www.dallasnews.com/arts-entertainment/holidays/article/christma
+ s-guide-dallas-fort-worth-22591579.php#:~:text=Arboretum
+END:VEVENT
+BEGIN:VEVENT
 UID:arboretum-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T160000Z
 DTEND:20261231T190000Z
 SUMMARY:达拉斯植物园儿童花园中午落球
@@ -44,7 +61,7 @@ URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
 END:VEVENT
 BEGIN:VEVENT
 UID:fwmsh-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T160000Z
 DTEND:20261231T180000Z
 SUMMARY:沃斯堡科学历史博物馆中午跨年
@@ -57,7 +74,7 @@ URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
 END:VEVENT
 BEGIN:VEVENT
 UID:scitech-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T160000Z
 DTEND:20261231T200000Z
 SUMMARY:Frisco Sci-Tech 科学中心中午跨年
@@ -69,7 +86,7 @@ URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
 END:VEVENT
 BEGIN:VEVENT
 UID:highland-village-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T170000Z
 DTEND:20261231T190000Z
 SUMMARY:Highland Village 购物中心中午跨年(免费)
@@ -81,7 +98,7 @@ URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
 END:VEVENT
 BEGIN:VEVENT
 UID:plano-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T173000Z
 DTEND:20261231T181500Z
 SUMMARY:Plano 图书馆中午跨年(免费)
@@ -93,7 +110,7 @@ URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
 END:VEVENT
 BEGIN:VEVENT
 UID:sundance-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T220000Z
 DTEND:20261231T080000Z
 SUMMARY:沃斯堡 Sundance Square 跨年
@@ -105,7 +122,7 @@ URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
 END:VEVENT
 BEGIN:VEVENT
 UID:pga-frisco-early-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T000000Z
 DTEND:20270101T030000Z
 SUMMARY:PGA Frisco 提前跨年(免费)
@@ -117,7 +134,7 @@ URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
 END:VEVENT
 BEGIN:VEVENT
 UID:grandscape-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T020000Z
 DTEND:20261231T060000Z
 SUMMARY:Grandscape 跨年派对

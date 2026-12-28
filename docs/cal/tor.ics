@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:thornhill-mandarin-0103-2027-01-03@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270103T203000Z
 DTEND:20270103T210000Z
 SUMMARY:Thornhill 图书馆中文故事会(免费)
@@ -22,7 +22,7 @@ URL:https://markham.bibliocommons.com/events/6aeb6219035faf0033e153d3
 END:VEVENT
 BEGIN:VEVENT
 UID:cavalcade-skate-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270108
 SUMMARY:Nathan Phillips 广场灯光 + 公共溜冰(免费)
@@ -33,7 +33,7 @@ URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
 END:VEVENT
 BEGIN:VEVENT
 UID:osc-popups-1225-2026-12-25@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270104
 SUMMARY:安大略科学中心 Harbourfront 快闪(到 1/3)
@@ -45,7 +45,7 @@ URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
 END:VEVENT
 BEGIN:VEVENT
 UID:bentway-skate-1225-2026-12-25@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270106
 SUMMARY:The Bentway 高架桥下 8 字溜冰道
@@ -56,20 +56,32 @@ DESCRIPTION:⛸️ 加德纳高速下的 8 字形溜冰道\,到 1/5\;是否
 URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
 END:VEVENT
 BEGIN:VEVENT
-UID:kreate-stackt-1226-2026-12-26@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:STACKT 室内手作市集(免费)
-LOCATION:STACKT Market\, 28 Bathurst St\, Toronto\, ON M5V 0C6
-DESCRIPTION:🛍️ 市中心免费室内手作市集\,适合 Boxing Day 
- 逛。\n费用:免费\nhttps://www.todocanada.ca/things-to-do-in-toronto-k
- ids-this-weekend/
-URL:https://www.todocanada.ca/things-to-do-in-toronto-kids-this-weekend/
+UID:gibson-house-free-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270104
+SUMMARY:Gibson House 博物馆寒假免费
+LOCATION:Gibson House Museum\, 5172 Yonge St\, North York\, ON M2N 5P6
+DESCRIPTION:🏠 1850 年代农庄老宅。\n费用:免费\nhttps://www.tod
+ ocanada.ca/20-free-things-to-do-with-kids-during-winter-break-in-toronto-g
+ ta/#:~:text=Gibson%20House
+URL:https://www.todocanada.ca/20-free-things-to-do-with-kids-during-winter-
+ break-in-toronto-gta/#:~:text=Gibson%20House
+END:VEVENT
+BEGIN:VEVENT
+UID:bata-winter-break-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261231
+SUMMARY:Bata 鞋子博物馆寒假活动(到 12/30)
+LOCATION:Bata Shoe Museum\, 327 Bloor St W\, Toronto\, ON M5S 1W7
+DESCRIPTION:👟 手工、试穿老鞋、找找看。\n费用:含在门票
+ 里\nhttps://www.todocanada.ca/city/toronto/winter-break/#:~:text=Bata
+URL:https://www.todocanada.ca/city/toronto/winter-break/#:~:text=Bata
 END:VEVENT
 BEGIN:VEVENT
 UID:waterfront-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T030000Z
 DTEND:20261231T051500Z
 SUMMARY:多伦多湖滨跨年和零点烟花(免费)

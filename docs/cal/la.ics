@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:chssc-jan-program-0113-2027-01-13@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270114T030000Z
 DTEND:20270114T050000Z
 SUMMARY:美国华人历史学会 1 月讲座
@@ -22,7 +22,7 @@ URL:https://chssc.org/event/january-2027-program/
 END:VEVENT
 BEGIN:VEVENT
 UID:grove-trolley-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261218T190000Z
 DTEND:20261219T040000Z
 SUMMARY:The Grove 免费坐叮当小电车
@@ -34,7 +34,7 @@ URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
 END:VEVENT
 BEGIN:VEVENT
 UID:sparkle-dtla-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261219T010000Z
 DTEND:20261219T050000Z
 SUMMARY:Sparkle DTLA 灯光秀(免费\,到 12/31)
@@ -45,23 +45,33 @@ URL:https://www.funwithkidsinla.com/post/free-christmas-events-los-angeles-
  2026
 END:VEVENT
 BEGIN:VEVENT
-UID:kwanzaa-gwaride-1226-2026-12-26@noboringweekends
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20261227
-SUMMARY:Leimert Park 宽扎节大游行和节日(免费)
-LOCATION:Leimert Park\, 4395 Leimert Blvd\, Los Angeles\, CA 90008
-DESCRIPTION:🥁 号称世界最古老的宽扎节游行\,沿 Crenshaw 大
- 道有老爷车、花车、鼓手和舞者\,终点 Leimert Park 有音乐
- 和市集。2026 时间以官网为准(往年 11 点起)。\n费用:免费
- \nhttps://www.funwithkidsinla.com/post/kwanzaa-2026-los-angeles-family-eve
- nts
-URL:https://www.funwithkidsinla.com/post/kwanzaa-2026-los-angeles-family-ev
- ents
+UID:kings-ice-fest-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T230000Z
+DTEND:20261229T074500Z
+SUMMARY:LA Live 国王队冰上节日(溜冰场)
+LOCATION:L.A. LIVE\, 800 W Olympic Blvd\, Los Angeles\, CA 90015
+DESCRIPTION:⛸️ 户外溜冰场加节日小镇。\n费用:以官网为
+ 准\nhttps://www.discoverlosangeles.com/event/2026/12/25/la-kings-holiday-
+ ice-festival
+URL:https://www.discoverlosangeles.com/event/2026/12/25/la-kings-holiday-ic
+ e-festival
+END:VEVENT
+BEGIN:VEVENT
+UID:nhm-nighttales-1228-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20261229T033000Z
+DTEND:20261229T053000Z
+SUMMARY:自然史博物馆夜间故事会 NightTales
+LOCATION:Natural History Museum of Los Angeles County\, 900 Exposition Blvd
+ \, Los Angeles\, CA 90007
+DESCRIPTION:🎙️ 博物馆里的夜间讲故事活动。\n费用:以官
+ 网为准\nhttps://www.discoverlosangeles.com/events#:~:text=NightTales
+URL:https://www.discoverlosangeles.com/events#:~:text=NightTales
 END:VEVENT
 BEGIN:VEVENT
 UID:kidspace-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T170000Z
 DTEND:20261231T230000Z
 SUMMARY:Kidspace 儿童博物馆 Happy Noon Year
@@ -75,7 +85,7 @@ URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
 END:VEVENT
 BEGIN:VEVENT
 UID:monrovia-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T180000Z
 DTEND:20261231T210000Z
 SUMMARY:Monrovia 图书馆公园中午跨年(免费)
@@ -88,7 +98,7 @@ URL:https://mommypoppins.com/los-angeles-kids/things-to-do-new-years-eve-wi
 END:VEVENT
 BEGIN:VEVENT
 UID:marina-glow-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T030000Z
 DTEND:20261231T080000Z
 SUMMARY:Marina del Rey 跨年荧光派对和早场烟花(免费)
@@ -101,7 +111,7 @@ URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
 END:VEVENT
 BEGIN:VEVENT
 UID:grand-park-nyela-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T040000Z
 DTEND:20261231T090000Z
 SUMMARY:Grand Park 洛杉矶跨年 NYELA(免费 RSVP)
@@ -114,7 +124,7 @@ URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
 END:VEVENT
 BEGIN:VEVENT
 UID:discovery-cube-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Discovery Cube LA 中午跨年
@@ -129,7 +139,7 @@ URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
 END:VEVENT
 BEGIN:VEVENT
 UID:rose-parade-0101-2027-01-01@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T160000Z
 DTEND:20270101T183000Z
 SUMMARY:第 138 届玫瑰花车游行(路边观看免费)
@@ -143,7 +153,7 @@ URL:https://www.funwithkidsinla.com/post/fun-things-to-do-in-la-on-new-year
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-first-day-hike-la-0101-2027-01-01@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:加州州立公园元旦徒步 First Day Hikes(免费)

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:brighouse-toddler-0105-2027-01-05@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270105T163000Z
 DTEND:20270105T173000Z
 SUMMARY:Richmond 图书馆华语家庭幼儿时间(免费)
@@ -22,7 +22,7 @@ URL:https://yourlibrary.bibliocommons.com/events/6b2adcf04f94b82ff053fdb7
 END:VEVENT
 BEGIN:VEVENT
 UID:gingerbread-lane-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261229
 SUMMARY:凯悦酒店姜饼街(免费\,到 12/28)
@@ -33,7 +33,7 @@ URL:https://dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
 END:VEVENT
 BEGIN:VEVENT
 UID:robson-rink-1218-2026-12-18@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270301
 SUMMARY:Robson 广场溜冰场(自带冰鞋免费)
@@ -44,7 +44,7 @@ URL:https://dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
 END:VEVENT
 BEGIN:VEVENT
 UID:lafarge-lights-1225-2026-12-25@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270101
 SUMMARY:Coquitlam Lights at Lafarge 湖畔灯光(免费)
@@ -56,8 +56,21 @@ URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
  rks-vancouver/
 END:VEVENT
 BEGIN:VEVENT
+UID:dundarave-lights-2026-12-28@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+SUMMARY:Dundarave 海滩灯光节(西温\,免费)
+LOCATION:Dundarave Park\, 150 25th St\, West Vancouver\, BC V7V 4H8
+DESCRIPTION:🎄 海边的圣诞树和灯光。\n费用:免费\nhttps://dai
+ lyhive.com/vancouver/vancouver-events-december-28-january-3#:~:text=Dundar
+ ave
+URL:https://dailyhive.com/vancouver/vancouver-events-december-28-january-3#
+ :~:text=Dundarave
+END:VEVENT
+BEGIN:VEVENT
 UID:vpl-south-hill-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T180000Z
 DTEND:20261231T190000Z
 SUMMARY:温哥华图书馆 South Hill 分馆 Happy Noon Year(免费)
@@ -70,8 +83,20 @@ URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
  rks-vancouver/
 END:VEVENT
 BEGIN:VEVENT
+UID:surrey-skate-1231-2026-12-31@noboringweekends
+DTSTAMP:20261228T000000Z
+DTSTART:20261231T200000Z
+DTEND:20261231T230000Z
+SUMMARY:Surrey 市政广场跨年溜冰(免费)
+LOCATION:Surrey Civic Plaza\, 13450 104 Ave\, Surrey\, BC V3T 1V8
+DESCRIPTION:⛸️ 免费溜冰。\n费用:免费\nhttps://miss604.com/2026
+ /12/family-friendly-new-years-eve-in-vancouver/#:~:text=Surrey
+URL:https://miss604.com/2026/12/family-friendly-new-years-eve-in-vancouver/
+ #:~:text=Surrey
+END:VEVENT
+BEGIN:VEVENT
 UID:burnaby-village-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T210000Z
 DTEND:20270101T040000Z
 SUMMARY:Burnaby 乡村博物馆节日村跨年(免费)
@@ -84,7 +109,7 @@ URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
 END:VEVENT
 BEGIN:VEVENT
 UID:shipyards-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261231T230000Z
 DTEND:20270101T030000Z
 SUMMARY:North Vancouver Shipyards 跨年免费溜冰
@@ -98,7 +123,7 @@ URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
 END:VEVENT
 BEGIN:VEVENT
 UID:grouse-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270101T020000Z
 DTEND:20270101T040000Z
 SUMMARY:Grouse 山跨年早场烟花
