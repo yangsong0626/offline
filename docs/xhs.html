@@ -96,7 +96,7 @@ function events(id,a){
   return [].concat.apply([],ids(id).map(function(k){return D.cities[k].events}))
    .filter(function(e){return (e.end_date||e.date)>=wk.start&&e.date<=wk.end&&forAud(e,a)})
    .map(function(e){return e.end_date&&e.date<wk.start?Object.assign({},e,{date:wk.start}):e})
-   .sort(function(x,y){return (x.tier>y.tier?1:x.tier<y.tier?-1:0)||x.date.localeCompare(y.date)||x.start.localeCompare(y.start)})
+   .sort(function(x,y){return (x.tier>y.tier?1:x.tier<y.tier?-1:0)||x.date.localeCompare(y.date)||(x.start||"").localeCompare(y.start||"")})
 }
 function today(){var d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function seasonItems(id,a){
@@ -113,7 +113,7 @@ function bookItems(id,a){
   var ev=[].concat.apply([],cs.map(function(k){return D.cities[k].events})).filter(function(e){return e.signup&&e.tips_zh&&(e.end_date||e.date)>=td&&e.date<=wk.end&&forAud(e,a)});
   return sz.concat(ev).sort(function(x,y){return (x.start||x.date||"").localeCompare(y.start||y.date||"")})
 }
-function runText(x){return x.start?md(x.start)+"–"+md(x.end):"至 "+md(x.end)}
+function runText(x){return x.start?(x.start===x.end?md(x.start):md(x.start)+"–"+md(x.end)):"至 "+md(x.end)}
 function timeText(e){return e.start?(e.start+(e.end?"–"+e.end:"")):"时间见官网"}
 function costText(e){return e.free?"免费":e.cost_zh}
 function audText(e){return {family:"亲子",adult:"大人",all:"大人小孩都合适"}[aud(e)]}
@@ -224,7 +224,7 @@ function bookCaptions(id,list){
   var b=["这些热门活动不提前订，到时候很可能没票😭 帮大家把"+city+"需要早订的整理好了👇",""];
   list.forEach(function(x){b.push("▫️ "+(x._season?runText(x):md(x.date))+"｜"+x.title_zh);b.push("　"+x.tips_zh)});
   b.push("");b.push("⚠️ 票价和余票以官网为准");b.push("📌 完整攻略在主页简介");b.push("⏰ 每周五更新，收藏关注不迷路～");b.push("");
-  b.push(tagsOf(id).concat(["提前订票","圣诞节","周末去哪儿"]).concat(BASE_TAGS.slice(1)).map(function(x){return "#"+x}).join(" "));
+  b.push(tagsOf(id).concat(["提前订票","春节","周末去哪儿"]).concat(BASE_TAGS.slice(1)).map(function(x){return "#"+x}).join(" "));
   return {title:t,body:b.join("\n")}
 }
 function captions(id,list){
@@ -236,7 +236,7 @@ function captions(id,list){
   var b=[];
   b.push("这个周末（"+md(wk.start)+"–"+md(wk.end)+"）"+city+"有什么好玩的？帮大家整理好了👇");
   b.push("一共 "+list.length+" 个活动"+(free?"，其中 "+free+" 个免费":"")+"，华人 / 亚裔活动排在最前～");b.push("");
-  list.slice().sort(function(p,q){return p.date.localeCompare(q.date)||p.start.localeCompare(q.start)}).forEach(function(x){b.push("▫️ "+WD[dow(x.date)]+" "+md(x.date)+(x.start?" "+x.start:"")+"｜"+x.title_zh+"｜"+costText(x))});
+  list.slice().sort(function(p,q){return p.date.localeCompare(q.date)||(p.start||"").localeCompare(q.start||"")}).forEach(function(x){b.push("▫️ "+WD[dow(x.date)]+" "+md(x.date)+(x.start?" "+x.start:"")+"｜"+x.title_zh+"｜"+costText(x))});
   b.push("");b.push("⚠️ 时间、价格可能变动，出发前请看活动官网");b.push("📌 完整清单和一键加日历在主页简介");b.push("⏰ 每周五更新，收藏关注不迷路～");b.push("");
   b.push(tagsOf(id).concat(BASE_TAGS).map(function(x){return "#"+x}).join(" "));
   return {title:t,body:b.join("\n")}
