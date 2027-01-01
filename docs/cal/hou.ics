@@ -8,44 +8,8 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:lyric-jingle-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261218T170000Z
-DTEND:20261219T030000Z
-SUMMARY:Lyric Market Jingle & Mingle(免费\,到 12/31)
-LOCATION:Lyric Market\, 411 Smith St\, Houston\, TX 77002
-DESCRIPTION:🎄 免费。\n费用:免费\nhttps://www.houstononthecheap.co
- m/houston-picks-december-14-december-17-2026/
-URL:https://www.houstononthecheap.com/houston-picks-december-14-december-17
- -2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:market-street-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261218T233000Z
-DTEND:20261219T033000Z
-SUMMARY:The Woodlands Market Street 灯光秀(免费)
-LOCATION:Market Street\, 9595 Six Pines Dr\, The Woodlands\, TX 77380
-DESCRIPTION:💡 每半小时一场。\n费用:免费\nhttps://www.houstono
- nthecheap.com/houston-picks-december-7-december-10-2026/
-URL:https://www.houstononthecheap.com/houston-picks-december-7-december-10-
- 2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:river-oaks-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20270101
-SUMMARY:River Oaks 圣诞灯(免费)
-LOCATION:River Oaks\, River Oaks Blvd\, Houston\, TX 77019
-DESCRIPTION:🏡 免费开车或散步看。\n费用:免费\nhttps://www.ho
- ustononthecheap.com/houston-picks-november-30-december-3-2026/
-URL:https://www.houstononthecheap.com/houston-picks-november-30-december-3-
- 2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:winter-wonderlawn-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270111
 SUMMARY:POST Houston 屋顶灯光 Winter Wonderlawn(到 1/10)
@@ -57,136 +21,96 @@ URL:https://www.houstononthecheap.com/houston-picks-december-28-december-31
  -2026/#:~:text=Wonderlawn
 END:VEVENT
 BEGIN:VEVENT
-UID:cmh-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T150000Z
-DTEND:20261231T230000Z
-SUMMARY:休斯顿儿童博物馆 Rockin' 中午跨年
-LOCATION:Children's Museum Houston\, 1500 Binz St\, Houston\, TX 77004
-DESCRIPTION:🎈 中午像时代广场一样落球\,杂耍和现场表演\,
- 门票约 $21.95 起。\n费用:以官网为准\nhttps://mommypoppins.com/
- houston-kids/christmashanukkah/family-friendly-new-years-eve-fun-in-housto
- n
-URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
- -new-years-eve-fun-in-houston
+UID:sheldon-hike-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T150000Z
+DTEND:20270101T180000Z
+SUMMARY:Sheldon Lake 州立公园元旦徒步(免费)
+LOCATION:Sheldon Lake State Park\, 14140 Garrett Rd\, Houston\, TX 77044
+DESCRIPTION:🥾 随到随走\,在 Pond Pavilion 找护林员签到领小
+ 礼物。\n费用:免费\nhttps://houstonmom.com/family-friendly-things-to
+ -do-in-houston-this-weekend/#:~:text=Sheldon%20Lake
+URL:https://houstonmom.com/family-friendly-things-to-do-in-houston-this-wee
+ kend/#:~:text=Sheldon%20Lake
 END:VEVENT
 BEGIN:VEVENT
-UID:fbcdc-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T150000Z
-DTEND:20261231T210000Z
-SUMMARY:Fort Bend 儿童探索中心中午跨年(Sugar Land)
-LOCATION:Fort Bend Children's Discovery Center\, 198 Kempner St\, Sugar Lan
- d\, TX 77498
-DESCRIPTION:🎉 儿童风格的跨年活动\,票价以官网为准。\n费
- 用:以官网为准\nhttps://mommypoppins.com/houston-kids/christmashanukk
- ah/family-friendly-new-years-eve-fun-in-houston
-URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
- -new-years-eve-fun-in-houston
+UID:woodlands-waterway-lights-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:The Woodlands 水道灯光(免费\,到 1/3)
+LOCATION:Waterway Square\, 2101 Waterway Square Pl\, The Woodlands\, TX 773
+ 80
+DESCRIPTION:✨ 一百多万盏灯沿水道铺了 1.5 英里。\n费用:免
+ 费\nhttps://houstonmom.com/family-friendly-things-to-do-in-houston-this-w
+ eekend/#:~:text=Waterway
+URL:https://houstonmom.com/family-friendly-things-to-do-in-houston-this-wee
+ kend/#:~:text=Waterway
 END:VEVENT
 BEGIN:VEVENT
-UID:lacenterra-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T160000Z
-DTEND:20261231T170000Z
-SUMMARY:Katy LaCenterra 中午跨年(免费)
-LOCATION:LaCenterra at Cinco Ranch\, 23501 Cinco Ranch Blvd\, Katy\, TX 774
- 94
-DESCRIPTION:🎉 音乐、跳舞、面部彩绘和气球艺人。\n费用:
- 免费\nhttps://mommypoppins.com/houston-kids/christmashanukkah/family-fri
- endly-new-years-eve-fun-in-houston
-URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
- -new-years-eve-fun-in-houston
+UID:fbcdc-new-year-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Fort Bend 儿童探索中心 New Year New You
+LOCATION:Fort Bend Children's Discovery Center\, 311 Houston St\, Richmond\
+ , TX 77469
+DESCRIPTION:🎉 10:30 和 11:30 彩带舞会\,11 点有杂耍。\n费用:
+ 含在门票里\nhttps://houstonmom.com/family-friendly-things-to-do-in-ho
+ uston-this-weekend/#:~:text=Fort%20Bend
+URL:https://houstonmom.com/family-friendly-things-to-do-in-houston-this-wee
+ kend/#:~:text=Fort%20Bend
 END:VEVENT
 BEGIN:VEVENT
-UID:citycentre-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T170000Z
-DTEND:20261231T200000Z
-SUMMARY:CityCentre 中午跨年泡泡倒数(免费)
-LOCATION:CityCentre Plaza\, 800 Town and Country Blvd\, Houston\, TX 77024
-DESCRIPTION:🫧 DJ、面部彩绘、气球艺人\,中午用泡泡倒数。
- \n费用:免费\nhttps://mommypoppins.com/houston-kids/christmashanukkah/f
- amily-friendly-new-years-eve-fun-in-houston
-URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
- -new-years-eve-fun-in-houston
+UID:walker-storytime-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T163000Z
+DTEND:20270102T173000Z
+SUMMARY:Walker 社区图书馆家庭故事会(免费)
+LOCATION:Walker Neighborhood Library\, 7614 Kingsley St\, Houston\, TX 7708
+ 7
+DESCRIPTION:📚 周六上午的亲子故事会。\n费用:免费\nhttps://
+ calendar.houstonlibrary.org/event/16513804
+URL:https://calendar.houstonlibrary.org/event/16513804
 END:VEVENT
 BEGIN:VEVENT
-UID:decoy-pj-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T170000Z
-DTEND:20261231T200000Z
-SUMMARY:The Decoy 睡衣舞会和中午气球雨(免费)
-LOCATION:The Decoy\, 10019 Hammerly Blvd\, Houston\, TX 77080
-DESCRIPTION:🧸 穿睡衣来跳舞\,儿童 DJ\,中午气球雨\,免费。\
- n费用:免费\nhttps://mommypoppins.com/houston-kids/christmashanukkah/fa
- mily-friendly-new-years-eve-fun-in-houston
-URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
- -new-years-eve-fun-in-houston
+UID:dg-screen-hoppers-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270103T010000Z
+DTEND:20270103T030000Z
+SUMMARY:Discovery Green 露天电影《Hoppers》(免费)
+LOCATION:Discovery Green\, 1500 McKinney St\, Houston\, TX 77010
+DESCRIPTION:🎬 皮克斯新片露天放映\,欢迎穿睡衣\,带毯子和
+ 野餐。日期以官网为准。\n费用:免费\nhttps://houstonmom.com/f
+ amily-friendly-things-to-do-in-houston-this-weekend/#:~:text=Screen%20on%2
+ 0the%20Green
+URL:https://houstonmom.com/family-friendly-things-to-do-in-houston-this-wee
+ kend/#:~:text=Screen%20on%20the%20Green
 END:VEVENT
 BEGIN:VEVENT
-UID:south-houston-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T173000Z
-DTEND:20261231T183000Z
-SUMMARY:South Houston 图书馆中午跨年(免费)
-LOCATION:South Houston Branch Library\, 607 Avenue A\, South Houston\, TX 7
- 7587
-DESCRIPTION:⏰ 小朋友睡得早\,图书馆带大家倒数到中午。\n
- 费用:免费\nhttps://hcpl.bibliocommons.com/events/6afdfd34e14c170074ff6
- 80c
-URL:https://hcpl.bibliocommons.com/events/6afdfd34e14c170074ff680c
+UID:heights-arts-market-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Heights 第一个周六艺术市集(免费)
+LOCATION:First Saturday Arts Market\, 540 W 19th St\, Houston\, TX 77008
+DESCRIPTION:🎨 休斯顿最老的户外艺术市集\,新一季开张。\n
+ 费用:免费\nhttps://www.houstononthecheap.com/top-events-in-houston-jan
+ uary-1-january-3-2027/#:~:text=First%20Saturday
+URL:https://www.houstononthecheap.com/top-events-in-houston-january-1-janua
+ ry-3-2027/#:~:text=First%20Saturday
 END:VEVENT
 BEGIN:VEVENT
-UID:kemah-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T190000Z
-DTEND:20270101T030000Z
-SUMMARY:Kemah Boardwalk 家庭跨年和烟花(免费)
-LOCATION:Kemah Boardwalk\, 215 Kipp Ave\, Kemah\, TX 77565
-DESCRIPTION:🎆 现场音乐、手工\,最后在加尔维斯顿湾上放
- 烟花\,免费入场。\n费用:免费\nhttps://mommypoppins.com/houston-k
- ids/christmashanukkah/family-friendly-new-years-eve-fun-in-houston
-URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
- -new-years-eve-fun-in-houston
-END:VEVENT
-BEGIN:VEVENT
-UID:gib-family-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T220000Z
-DTEND:20270101T000000Z
-SUMMARY:Galveston Island Brewing 家庭跨年(免费)
-LOCATION:Galveston Island Brewing\, 8423 Stewart Rd\, Galveston\, TX 77554
-DESCRIPTION:🖍️ 舞会、2027 拍照框、粉笔画和让孩子涂色
- 的大横幅。\n费用:免费\nhttps://mommypoppins.com/houston-kids/chri
- stmashanukkah/family-friendly-new-years-eve-fun-in-houston
-URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
- -new-years-eve-fun-in-houston
-END:VEVENT
-BEGIN:VEVENT
-UID:bayou-stroll-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T003000Z
-DTEND:20270101T020000Z
-SUMMARY:Buffalo Bayou 跨年散步(免费)
-LOCATION:Buffalo Bayou Park\, 105 Sabine St\, Houston\, TX 77007
-DESCRIPTION:🌙 全年龄的跨年夜河边散步。\n费用:免费\nhttps
- ://www.houstononthecheap.com/houston-picks-december-28-december-31-2026/#:
- ~:text=Celebration%20Stroll
-URL:https://www.houstononthecheap.com/houston-picks-december-28-december-31
- -2026/#:~:text=Celebration%20Stroll
-END:VEVENT
-BEGIN:VEVENT
-UID:redemption-square-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T010000Z
-DTEND:20261231T061500Z
-SUMMARY:Redemption Square 跨年音乐和零点烟花(免费)
-LOCATION:Redemption Square\, Houston\, TX 77016
-DESCRIPTION:🎆 晚 7 点现场音乐\,零点烟花\,全年龄免费。\n
- 费用:免费\nhttps://mommypoppins.com/houston-kids/christmashanukkah/fam
- ily-friendly-new-years-eve-fun-in-houston
-URL:https://mommypoppins.com/houston-kids/christmashanukkah/family-friendly
- -new-years-eve-fun-in-houston
+UID:cmh-free-night-0114-2027-01-14@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:休斯顿儿童博物馆免费家庭夜
+LOCATION:Children's Museum of Houston\, 1500 Binz St\, Houston\, TX 77004
+DESCRIPTION:🧒 每月一次免费夜\,时间以官网为准。\n费用:
+ 免费\nhttps://www.houstononthecheap.com/kids-events-in-houston-in-januar
+ y-2027/#:~:text=Free%20Family%20Night
+URL:https://www.houstononthecheap.com/kids-events-in-houston-in-january-202
+ 7/#:~:text=Free%20Family%20Night
 END:VEVENT
 END:VCALENDAR

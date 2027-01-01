@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:wing-luke-eng-0102-2027-01-02@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270102T190000Z
 DTEND:20270102T201500Z
 SUMMARY:Wing Luke 博物馆:参观百年华人 Eng 家老宅
@@ -22,7 +22,7 @@ URL:https://www.wingluke.org/eventscalendar
 END:VEVENT
 BEGIN:VEVENT
 UID:sammamish-book-0107-2027-01-07@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270107T210000Z
 DTEND:20270107T223000Z
 SUMMARY:Sammamish 图书馆中文读书会(免费)
@@ -33,8 +33,20 @@ DESCRIPTION:📚 一起读、一起聊不同的观点\,本月读物可在
 URL:https://kcls.bibliocommons.com/events/6b11adb3bc2a23003352d433
 END:VEVENT
 BEGIN:VEVENT
+UID:newcastle-papercut-0119-2027-01-19@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270120T020000Z
+DTEND:20270120T040000Z
+SUMMARY:Newcastle 图书馆亲子剪纸(免费)
+LOCATION:Newcastle Library (KCLS)\, 12901 Newcastle Way\, Newcastle\, WA 98
+ 056
+DESCRIPTION:✂️ 新年前一起学剪纸。\n费用:免费\nhttps://kcls
+ .bibliocommons.com/events/6b24bfff821b6e002c133bae
+URL:https://kcls.bibliocommons.com/events/6b24bfff821b6e002c133bae
+END:VEVENT
+BEGIN:VEVENT
 UID:wingluke-lny-0123-2027-01-23@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Wing Luke 博物馆农历新年祈福市集
@@ -46,7 +58,7 @@ URL:https://www.wingluke.org/volunteer#:~:text=Lunar%20New%20Year
 END:VEVENT
 BEGIN:VEVENT
 UID:sam-lny-community-0130-2027-01-30@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270130T190000Z
 DTEND:20270131T000000Z
 SUMMARY:西雅图亚洲艺术馆农历新年社区庆典
@@ -58,7 +70,7 @@ URL:https://www.seattleartmuseum.org/whats-on/events#:~:text=Lunar%20New%20
 END:VEVENT
 BEGIN:VEVENT
 UID:sam-lny-family-0116-2027-01-16@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270116T183000Z
 DTEND:20270116T200000Z
 SUMMARY:西雅图亚洲艺术馆农历新年亲子活动
@@ -70,126 +82,21 @@ URL:https://www.seattleartmuseum.org/whats-on/events#:~:text=Lunar%20New%20
  Year%20Family
 END:VEVENT
 BEGIN:VEVENT
-UID:model-train-fest-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261229
-SUMMARY:华盛顿州历史博物馆模型火车节(塔科马)
-LOCATION:Washington State History Museum\, 1911 Pacific Ave\, Tacoma\, WA 9
- 8402
-DESCRIPTION:🚂 第 30 届模型火车节。\n费用:以官网为准\nhttp
- s://everout.com/seattle/articles/the-best-things-to-do-in-seattle-this-mon
- th-december-2026/c6638/#:~:text=Model%20Train
-URL:https://everout.com/seattle/articles/the-best-things-to-do-in-seattle-t
- his-month-december-2026/c6638/#:~:text=Model%20Train
-END:VEVENT
-BEGIN:VEVENT
-UID:kidsquest-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T173000Z
-DTEND:20270101T010000Z
-SUMMARY:KidsQuest 儿童博物馆全天跨年
-LOCATION:KidsQuest Children's Museum\, 1116 108th Ave NE\, Bellevue\, WA 98
- 004
-DESCRIPTION:⏰ 上午 10 点、中午、下午 2 点、4 点四次倒数\,
- 每小时有活动\,$18。\n费用:$18\nhttps://www.parentmap.com/article/
- best-events-new-years-with-kids-family-seattle
-URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
- y-seattle
-END:VEVENT
-BEGIN:VEVENT
-UID:scm-ball-bash-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T180000Z
-DTEND:20261231T230000Z
-SUMMARY:西雅图儿童博物馆中午跨年「彩球派对」
-LOCATION:Seattle Children's Museum\, 305 Harrison St\, Seattle\, WA 98109
-DESCRIPTION:🌈 11 点、12 点、1 点三次落下 1 万个彩球\,DJ 舞
- 会\,做许愿手链。非会员 $20–22。\n费用:$20–22\nhttps://www
- .parentmap.com/article/best-events-new-years-with-kids-family-seattle
-URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
- y-seattle
-END:VEVENT
-BEGIN:VEVENT
-UID:burke-fossil-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T180000Z
-DTEND:20261231T210000Z
-SUMMARY:Burke 博物馆恐龙主题中午跨年
-LOCATION:Burke Museum\, 4300 15th Ave NE\, Seattle\, WA 98105
-DESCRIPTION:🦕 做火山帽和菊石摇铃、挖化石坑\,中午倒数
- 加恐龙舞会。含在门票内($24 成人 / $16 青少年)。\n费用:
- 以官网为准\nhttps://www.parentmap.com/article/best-events-new-years-w
- ith-kids-family-seattle
-URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
- y-seattle
-END:VEVENT
-BEGIN:VEVENT
-UID:vashon-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T183000Z
-DTEND:20261231T203000Z
-SUMMARY:Vashon 图书馆全年龄中午跨年(免费)
-LOCATION:Vashon Library\, 17210 Vashon Hwy SW\, Vashon\, WA 98070
-DESCRIPTION:🎨 手工和中午倒数\,全年龄。\n费用:免费\nhttps:
- //kcls.bibliocommons.com/events/search/q=noon
-URL:https://kcls.bibliocommons.com/events/search/q=noon
-END:VEVENT
-BEGIN:VEVENT
-UID:bellevue-night-market-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T230000Z
-DTEND:20270101T050000Z
-SUMMARY:Bellevue 跨年夜市(免费入场)
-LOCATION:Old Main Street\, Main St & 103rd Ave NE\, Bellevue\, WA 98004
-DESCRIPTION:🏮 50 多家本地手作和美食摊位\,免费入场。\n费
- 用:免费\nhttps://www.parentmap.com/article/best-events-new-years-with-k
- ids-family-seattle
-URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
- y-seattle
-END:VEVENT
-BEGIN:VEVENT
-UID:tacoma-light-trail-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T060000Z
-SUMMARY:Tacoma 灯光步道开幕和喷火龙游行
-LOCATION:Tollefson Plaza\, 1501 Pacific Ave\, Tacoma\, WA 98402
-DESCRIPTION:🐉 喷火龙领头的灯光游行\,马戏、手工和舞蹈
- 表演\;灯光展每晚 5–9 点到 1/17。\n费用:免费\nhttps://www.p
- arentmap.com/article/best-events-new-years-with-kids-family-seattle
-URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
- y-seattle
-END:VEVENT
-BEGIN:VEVENT
-UID:des-moines-boat-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T050000Z
-SUMMARY:Des Moines 码头烧许愿船
-LOCATION:Des Moines Marina\, 22307 Dock Ave S\, Des Moines\, WA 98198
-DESCRIPTION:⛵ 把写满愿望的木船点燃送走旧年\,还有棉花糖
- 和热可可\,$10–25\,5 岁以下免费。\n费用:$10–25\nhttps://www
- .parentmap.com/article/best-events-new-years-with-kids-family-seattle
-URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
- y-seattle
-END:VEVENT
-BEGIN:VEVENT
-UID:space-needle-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T073000Z
-DTEND:20261231T082000Z
-SUMMARY:太空针塔跨年无人机和烟花(免费观看)
-LOCATION:Seattle Center\, 305 Harrison St\, Seattle\, WA 98109
-DESCRIPTION:🎆 数百架无人机和烟花秀\,Seattle Center 现场免
- 费观看\,也可在家看 KING 5 直播。\n费用:免费\nhttps://www.pa
- rentmap.com/article/best-events-new-years-with-kids-family-seattle
-URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
- y-seattle
+UID:tulalip-lights-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T000000Z
+DTEND:20270102T060000Z
+SUMMARY:Tulalip 灯光与冰(免费\,到 1/10)
+LOCATION:Tulalip Amphitheatre\, 10400 Quil Ceda Blvd\, Tulalip\, WA 98271
+DESCRIPTION:✨ 每晚 4–10 点免费灯光。\n费用:免费\nhttps://ww
+ w.seattleschild.com/free-kid-friendly-events-around-seattle-january-2027-g
+ uide/#:~:text=Tulalip
+URL:https://www.seattleschild.com/free-kid-friendly-events-around-seattle-j
+ anuary-2027-guide/#:~:text=Tulalip
 END:VEVENT
 BEGIN:VEVENT
 UID:wa-parks-free-0101-2027-01-01@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:华盛顿州立公园元旦免费日和徒步(免费)
@@ -200,5 +107,57 @@ DESCRIPTION:🥾 1/1 免 Discover Pass\,多个州立公园有工作人员
  .com/article/best-events-new-years-with-kids-family-seattle
 URL:https://www.parentmap.com/article/best-events-new-years-with-kids-famil
  y-seattle
+END:VEVENT
+BEGIN:VEVENT
+UID:swansons-holiday-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:Swansons 苗圃节日魔法(免费\,到 1/3)
+LOCATION:Swansons Nursery\, 9701 15th Ave NW\, Seattle\, WA 98117
+DESCRIPTION:🚂 模型火车小镇\,大部分活动免费。\n费用:免
+ 费\nhttps://www.seattleschild.com/free-kid-friendly-events-around-seattle
+ -january-2027-guide/#:~:text=Swansons
+URL:https://www.seattleschild.com/free-kid-friendly-events-around-seattle-j
+ anuary-2027-guide/#:~:text=Swansons
+END:VEVENT
+BEGIN:VEVENT
+UID:kelsey-creek-farm-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:Bellevue Kelsey Creek 农场(免费)
+LOCATION:Kelsey Creek Farm\, 410 130th Pl SE\, Bellevue\, WA 98005
+DESCRIPTION:🐐 看小羊小猪\,适合小小孩。\n费用:免费\nhttps:
+ //www.seattleschild.com/free-kid-friendly-events-around-seattle-january-20
+ 27-guide/#:~:text=Kelsey%20Creek
+URL:https://www.seattleschild.com/free-kid-friendly-events-around-seattle-j
+ anuary-2027-guide/#:~:text=Kelsey%20Creek
+END:VEVENT
+BEGIN:VEVENT
+UID:coliseum-light-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270228
+SUMMARY:Coliseum 光艺术展 Let There Be Light(免费热可可)
+LOCATION:The Coliseum\, 5th Ave & Pike St\, Seattle\, WA 98101
+DESCRIPTION:💡 老剧院里的发光艺术\,送热可可或香料茶。\n
+ 费用:免费\nhttps://www.seattleschild.com/free-kid-friendly-events-arou
+ nd-seattle-january-2027-guide/#:~:text=Coliseum
+URL:https://www.seattleschild.com/free-kid-friendly-events-around-seattle-j
+ anuary-2027-guide/#:~:text=Coliseum
+END:VEVENT
+BEGIN:VEVENT
+UID:gnome-holidays-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:市中心 25 英尺巨型地精(免费\,到 1/3)
+LOCATION:Westlake Park\, 401 Pine St\, Seattle\, WA 98101
+DESCRIPTION:🧙 市中心几个公园里的巨型彩色地精\,适合拍
+ 照。\n费用:免费\nhttps://www.seattleschild.com/free-kid-friendly-eve
+ nts-around-seattle-january-2027-guide/#:~:text=Gnome
+URL:https://www.seattleschild.com/free-kid-friendly-events-around-seattle-j
+ anuary-2027-guide/#:~:text=Gnome
 END:VEVENT
 END:VCALENDAR

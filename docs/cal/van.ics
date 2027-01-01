@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:brighouse-toddler-0105-2027-01-05@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270105T163000Z
 DTEND:20270105T173000Z
 SUMMARY:Richmond 图书馆华语家庭幼儿时间(免费)
@@ -21,19 +21,22 @@ DESCRIPTION:🧸 普通话/粤语的故事、游戏和社区资源\,10 个
 URL:https://yourlibrary.bibliocommons.com/events/6b2adcf04f94b82ff053fdb7
 END:VEVENT
 BEGIN:VEVENT
-UID:gingerbread-lane-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261229
-SUMMARY:凯悦酒店姜饼街(免费\,到 12/28)
-LOCATION:Hyatt Regency Vancouver\, 655 Burrard St\, Vancouver\, BC V6C 2R7
-DESCRIPTION:🍪 免费。\n费用:免费\nhttps://dailyhive.com/vancouver/
- vancouver-weekend-events-december-18-20
-URL:https://dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
+UID:nikkei-oshogatsu-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T180000Z
+DTEND:20270102T220000Z
+SUMMARY:日裔博物馆日本新年 Oshōgatsu(免费)
+LOCATION:Nikkei National Museum & Cultural Centre\, 6688 Southoaks Cres\, B
+ urnaby\, BC V5E 4M7
+DESCRIPTION:🎍 日本新年传统活动。\n费用:免费\nhttps://dailyh
+ ive.com/vancouver/vancouver-weekend-events-january-1-3#:~:text=Osh%C5%8Dga
+ tsu
+URL:https://dailyhive.com/vancouver/vancouver-weekend-events-january-1-3#:~
+ :text=Osh%C5%8Dgatsu
 END:VEVENT
 BEGIN:VEVENT
 UID:robson-rink-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270301
 SUMMARY:Robson 广场溜冰场(自带冰鞋免费)
@@ -43,96 +46,69 @@ DESCRIPTION:⛸️ 开到 2/28。\n费用:免费\nhttps://dailyhive.com/van
 URL:https://dailyhive.com/vancouver/vancouver-weekend-events-december-18-20
 END:VEVENT
 BEGIN:VEVENT
-UID:lafarge-lights-1225-2026-12-25@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20270101
-SUMMARY:Coquitlam Lights at Lafarge 湖畔灯光(免费)
-LOCATION:Town Centre Park\, 1299 Pinetree Way\, Coquitlam\, BC V3B 7S4
-DESCRIPTION:✨ 大温地区最大的免费户外灯光展之一\,跨年夜
- 延长开放。\n费用:免费\nhttps://www.todocanada.ca/new-years-eve-fa
- mily-activities-events-fireworks-vancouver/
-URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
- rks-vancouver/
-END:VEVENT
-BEGIN:VEVENT
-UID:dundarave-lights-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Dundarave 海滩灯光节(西温\,免费)
-LOCATION:Dundarave Park\, 150 25th St\, West Vancouver\, BC V7V 4H8
-DESCRIPTION:🎄 海边的圣诞树和灯光。\n费用:免费\nhttps://dai
- lyhive.com/vancouver/vancouver-events-december-28-january-3#:~:text=Dundar
- ave
-URL:https://dailyhive.com/vancouver/vancouver-events-december-28-january-3#
- :~:text=Dundarave
-END:VEVENT
-BEGIN:VEVENT
-UID:vpl-south-hill-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T180000Z
-DTEND:20261231T190000Z
-SUMMARY:温哥华图书馆 South Hill 分馆 Happy Noon Year(免费)
-LOCATION:Vancouver Public Library – South Hill\, 6076 Fraser St\, Vancouv
- er\, BC V5W 2Z7
-DESCRIPTION:🎉 小朋友不用熬夜也能迎接 2027。\n费用:免费\n
- https://www.todocanada.ca/new-years-eve-family-activities-events-fireworks
- -vancouver/
-URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
- rks-vancouver/
-END:VEVENT
-BEGIN:VEVENT
-UID:surrey-skate-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T200000Z
-DTEND:20261231T230000Z
-SUMMARY:Surrey 市政广场跨年溜冰(免费)
+UID:surrey-skate-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T200000Z
+DTEND:20270101T230000Z
+SUMMARY:Surrey 市政广场元旦溜冰(免费)
 LOCATION:Surrey Civic Plaza\, 13450 104 Ave\, Surrey\, BC V3T 1V8
-DESCRIPTION:⛸️ 免费溜冰。\n费用:免费\nhttps://miss604.com/2026
- /12/family-friendly-new-years-eve-in-vancouver/#:~:text=Surrey
-URL:https://miss604.com/2026/12/family-friendly-new-years-eve-in-vancouver/
- #:~:text=Surrey
+DESCRIPTION:⛸️ 中午开帐篷\,1–4 点溜冰。\n费用:免费\nhttp
+ s://dailyhive.com/vancouver/vancouver-weekend-events-january-1-3#:~:text=S
+ urrey
+URL:https://dailyhive.com/vancouver/vancouver-weekend-events-january-1-3#:~
+ :text=Surrey
 END:VEVENT
 BEGIN:VEVENT
-UID:burnaby-village-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T210000Z
-DTEND:20270101T040000Z
-SUMMARY:Burnaby 乡村博物馆节日村跨年(免费)
+UID:richmond-centre-lights-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T210000Z
+DTEND:20270102T030000Z
+SUMMARY:列治文中心灯光音乐秀(免费\,到 1/3)
+LOCATION:CF Richmond Centre\, 6551 No. 3 Rd\, Richmond\, BC V6Y 2B6
+DESCRIPTION:✨ 每天 2–8 点定时灯光音乐秀。\n费用:免费\nht
+ tps://dailyhive.com/vancouver/vancouver-weekend-events-january-1-3#:~:text
+ =Richmond%20Centre
+URL:https://dailyhive.com/vancouver/vancouver-weekend-events-january-1-3#:~
+ :text=Richmond%20Centre
+END:VEVENT
+BEGIN:VEVENT
+UID:polar-bear-swim-van-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T213000Z
+DTEND:20270101T233000Z
+SUMMARY:英吉利湾北极熊冬泳(元旦\,免费)
+LOCATION:English Bay Beach\, 1700 Beach Ave\, Vancouver\, BC V6G 1Y9
+DESCRIPTION:🐻‍❄️ 下水建议网上登记\,小朋友在岸上看
+ 更合适。\n费用:免费\nhttps://dailyhive.com/vancouver/vancouver-wee
+ kend-events-january-1-3#:~:text=Polar%20Bear
+URL:https://dailyhive.com/vancouver/vancouver-weekend-events-january-1-3#:~
+ :text=Polar%20Bear
+END:VEVENT
+BEGIN:VEVENT
+UID:burnaby-festive-village-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:Burnaby 村博物馆节日村(免费\,到 1/3)
 LOCATION:Burnaby Village Museum\, 6501 Deer Lake Ave\, Burnaby\, BC V5G 3T6
-DESCRIPTION:🎠 百年老街节日装饰\,免费入场\,旋转木马另付
- 。\n费用:免费\nhttps://www.todocanada.ca/new-years-eve-family-activit
- ies-events-fireworks-vancouver/
-URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
- rks-vancouver/
+DESCRIPTION:🎠 复古小镇节日布置\,最后一个周末。\n费用:
+ 免费\nhttps://dailyhive.com/vancouver/vancouver-weekend-events-january-1
+ -3#:~:text=Burnaby%20Village
+URL:https://dailyhive.com/vancouver/vancouver-weekend-events-january-1-3#:~
+ :text=Burnaby%20Village
 END:VEVENT
 BEGIN:VEVENT
-UID:shipyards-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T230000Z
-DTEND:20270101T030000Z
-SUMMARY:North Vancouver Shipyards 跨年免费溜冰
-LOCATION:The Shipyards\, 125 Victory Ship Way\, North Vancouver\, BC V7L 0B
- 2
-DESCRIPTION:⛸️ 免费公共溜冰、DJ 音乐和特别嘉宾。\n费用
- :免费\nhttps://www.todocanada.ca/new-years-eve-family-activities-events-
- fireworks-vancouver/
-URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
- rks-vancouver/
-END:VEVENT
-BEGIN:VEVENT
-UID:grouse-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T020000Z
-DTEND:20270101T040000Z
-SUMMARY:Grouse 山跨年早场烟花
-LOCATION:Grouse Mountain\, 6400 Nancy Greene Way\, North Vancouver\, BC V7R
-  4K9
-DESCRIPTION:🎆 晚 7 点和零点两场烟花\,家庭可以看早场。
- 票价以官网为准。\n费用:以官网为准\nhttps://www.todocanada.c
- a/new-years-eve-family-activities-events-fireworks-vancouver/
-URL:https://www.todocanada.ca/new-years-eve-family-activities-events-firewo
- rks-vancouver/
+UID:maritime-pwyc-0103-2027-01-03@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:温哥华海事博物馆随意付日
+LOCATION:Vancouver Maritime Museum\, 1905 Ogden Ave\, Vancouver\, BC V6J 1A
+ 3
+DESCRIPTION:⚓ 老帆船 St. Roch 号就在馆里。\n费用:免费\nhttps
+ ://dailyhive.com/vancouver/vancouver-weekend-events-january-1-3#:~:text=Ma
+ ritime
+URL:https://dailyhive.com/vancouver/vancouver-weekend-events-january-1-3#:~
+ :text=Maritime
 END:VEVENT
 END:VCALENDAR

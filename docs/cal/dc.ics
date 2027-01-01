@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:cam-dc-mahjong-0103-2027-01-03@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270103T190000Z
 DTEND:20270103T230000Z
 SUMMARY:华盛顿美国华人博物馆新年麻将会
@@ -22,7 +22,7 @@ URL:https://www.chineseamericanmuseum.org/upcomingevents
 END:VEVENT
 BEGIN:VEVENT
 UID:usbg-greenings-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261218T150000Z
 DTEND:20261218T220000Z
 SUMMARY:美国植物园 Season's Greenings(免费\,到 1/3)
@@ -33,19 +33,8 @@ DESCRIPTION:🚂 植物园小火车。\n费用:免费\nhttps://www.kidfrien
 URL:https://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
 END:VEVENT
 BEGIN:VEVENT
-UID:ellipse-holidays-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20270101
-SUMMARY:白宫椭圆草坪节日(免费\,到 12/31)
-LOCATION:President's Park\, President's Park\, Washington\, DC 20500
-DESCRIPTION:🚂 国家圣诞树和 50 州小火车。\n费用:免费\nhttp
- s://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
-URL:https://www.kidfriendlydc.com/2026/11/04/2026holidayguide/
-END:VEVENT
-BEGIN:VEVENT
 UID:dc-temple-lights-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261228T214500Z
 DTEND:20261229T020000Z
 SUMMARY:华盛顿圣殿灯光节(免费\,到 1/3)
@@ -59,7 +48,7 @@ URL:https://washington.org/visit-dc/family-friendly-events-washington-dc#:~
 END:VEVENT
 BEGIN:VEVENT
 UID:folger-frost-fair-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270104
 SUMMARY:Folger 莎士比亚图书馆冬季集市 Frost Fair(到 1/3)
@@ -72,27 +61,70 @@ URL:https://washington.org/things-to-do-this-month-in-washington-dc#:~:text
  =Frost%20Fair
 END:VEVENT
 BEGIN:VEVENT
-UID:noon-yards-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T150000Z
-DTEND:20261231T180000Z
-SUMMARY:Navy Yard「Noon Yards Eve」中午跨年(免费)
-LOCATION:The Yards Park\, 355 Water St SE\, Washington\, DC 20003
-DESCRIPTION:🚂 小火车、闪粉纹身、嘉年华游戏、DJ 和魔术\
- ,中午大气球雨\,免费。\n费用:免费\nhttps://mommypoppins.com/wa
- shington-dc-kids/event/events/noon-yards-eve
-URL:https://mommypoppins.com/washington-dc-kids/event/events/noon-yards-eve
+UID:seneca-hike-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T150000Z
+DTEND:20270101T200000Z
+SUMMARY:Seneca Creek 州立公园元旦徒步(免费)
+LOCATION:Seneca Creek State Park\, 11950 Clopper Rd\, Gaithersburg\, MD 208
+ 78
+DESCRIPTION:🥾 新年第一天的湖边徒步。\n费用:免费\nhttps://
+ mommypoppins.com/washington-dc-kids/fun-free-activities-for-kids-dc-januar
+ y#:~:text=Seneca%20Creek
+URL:https://mommypoppins.com/washington-dc-kids/fun-free-activities-for-kid
+ s-dc-january#:~:text=Seneca%20Creek
 END:VEVENT
 BEGIN:VEVENT
-UID:shipgarten-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T170000Z
-DTEND:20261231T220000Z
-SUMMARY:Shipgarten 下午气球雨(免费入场)
-LOCATION:Shipgarten\, Tysons\, VA 22102
-DESCRIPTION:🎈 下午 2 点巨型气球雨\,免费入场\;具体地点以
- 官网为准。\n费用:免费\nhttps://www.kidfriendlydc.com/2026/12/23/n
- ewyearseve202627/
-URL:https://www.kidfriendlydc.com/2026/12/23/newyearseve202627/
+UID:sky-meadows-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Sky Meadows 州立公园元旦活动(免费)
+LOCATION:Sky Meadows State Park\, 11012 Edmonds Ln\, Delaplane\, VA 20144
+DESCRIPTION:🔥 导览徒步和壁炉烹饪演示\,离市区约一小时
+ 。\n费用:免费\nhttps://mommypoppins.com/washington-dc-kids/fun-free-a
+ ctivities-for-kids-dc-january#:~:text=Sky%20Meadows
+URL:https://mommypoppins.com/washington-dc-kids/fun-free-activities-for-kid
+ s-dc-january#:~:text=Sky%20Meadows
+END:VEVENT
+BEGIN:VEVENT
+UID:watkins-lights-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Watkins 公园灯光节元旦免费
+LOCATION:Watkins Regional Park\, 301 Watkins Park Dr\, Upper Marlboro\, MD 
+ 20774
+DESCRIPTION:🚗 平时每车 $20\,元旦免费开车看灯。\n费用:免
+ 费\nhttps://mommypoppins.com/washington-dc-kids/fun-free-activities-for-k
+ ids-dc-january#:~:text=Watkins
+URL:https://mommypoppins.com/washington-dc-kids/fun-free-activities-for-kid
+ s-dc-january#:~:text=Watkins
+END:VEVENT
+BEGIN:VEVENT
+UID:frosted-franklin-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270110
+SUMMARY:Franklin 公园 Frosted 冬日布景(免费\,到 1/9)
+LOCATION:Franklin Park\, 1332 I St NW\, Washington\, DC 20005
+DESCRIPTION:❄️ 市中心公园里的冬日灯光布景。\n费用:免
+ 费\nhttps://mommypoppins.com/washington-dc-kids/fun-free-activities-for-k
+ ids-dc-january#:~:text=Frosted
+URL:https://mommypoppins.com/washington-dc-kids/fun-free-activities-for-kid
+ s-dc-january#:~:text=Frosted
+END:VEVENT
+BEGIN:VEVENT
+UID:gala-three-kings-0103-2027-01-03@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270103T183000Z
+DTEND:20270103T203000Z
+SUMMARY:GALA 剧院三王节庆祝(免费)
+LOCATION:GALA Hispanic Theatre\, 3333 14th St NW\, Washington\, DC 20010
+DESCRIPTION:👑 拉丁裔传统节日:音乐舞蹈表演、街头游行\,
+ 给孩子发礼物。\n费用:免费\nhttps://mommypoppins.com/washington-
+ dc-kids/fun-free-activities-for-kids-dc-january#:~:text=Three%20Kings
+URL:https://mommypoppins.com/washington-dc-kids/fun-free-activities-for-kid
+ s-dc-january#:~:text=Three%20Kings
 END:VEVENT
 END:VCALENDAR

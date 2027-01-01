@@ -8,116 +8,111 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:brook-run-lights-1225-2026-12-25@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20270101
-SUMMARY:Dunwoody Brook Run 公园灯光(免费)
-LOCATION:Brook Run Park\, 4770 N Peachtree Rd\, Dunwoody\, GA 30338
-DESCRIPTION:✨ 10 万盏灯每晚点亮到 12/31\,免费。\n费用:免费
- \nhttps://www.ajc.com/accessatl/2026/11/free-things-to-do-metro-atlanta-de
- cember/
-URL:https://www.ajc.com/accessatl/2026/11/free-things-to-do-metro-atlanta-d
- ecember/
+UID:milton-chinese-ensemble-0116-2027-01-16@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270116T203000Z
+DTEND:20270116T223000Z
+SUMMARY:Johns Creek 中国音乐舞蹈团图书馆演出(免费)
+LOCATION:Milton Branch Library\, 855 Mayfield Rd\, Milton\, GA 30009
+DESCRIPTION:🎶 本地华人乐团的中国音乐和舞蹈。\n费用:免
+ 费\nhttps://fulcolibrary.bibliocommons.com/events/6b2c4b203c44772f5f5866f
+ 8
+URL:https://fulcolibrary.bibliocommons.com/events/6b2c4b203c44772f5f5866f8
 END:VEVENT
 BEGIN:VEVENT
-UID:cascade-kwanzaa-1229-2026-12-29@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261229T190000Z
-DTEND:20261229T220000Z
-SUMMARY:Cascade 图书馆宽扎节文化庆祝(免费)
-LOCATION:Evelyn G. Lowery Library at Cascade\, 3665 Cascade Rd SW\, Atlanta
- \, GA 30331
-DESCRIPTION:🕯️ 纪念「合作经济」原则的家庭文化庆祝。\
- n费用:免费\nhttps://fulcolibrary.bibliocommons.com/events/6b020f1f8b25
- 4c003adb0576
-URL:https://fulcolibrary.bibliocommons.com/events/6b020f1f8b254c003adb0576
+UID:arabia-hike-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T130000Z
+DTEND:20270101T150000Z
+SUMMARY:Arabia 山元旦护林员徒步(免费)
+LOCATION:Arabia Mountain Nature Center\, 3787 Klondike Rd\, Stonecrest\, GA
+  30038
+DESCRIPTION:🥾 两小时探秘小路。\n费用:免费\nhttps://mommypopp
+ ins.com/atlanta-kids/free-activities/free-things-to-do-with-kids-january-a
+ tlanta#:~:text=Arabia
+URL:https://mommypoppins.com/atlanta-kids/free-activities/free-things-to-do
+ -with-kids-january-atlanta#:~:text=Arabia
 END:VEVENT
 BEGIN:VEVENT
-UID:auburn-kwanzaa-1230-2026-12-30@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261230T170000Z
-DTEND:20261230T190000Z
-SUMMARY:Auburn Avenue 研究图书馆年度宽扎节(免费)
-LOCATION:Auburn Avenue Research Library\, 101 Auburn Ave NE\, Atlanta\, GA 
- 30303
-DESCRIPTION:📚 非裔美国文化历史研究图书馆的年度宽扎节
- 庆祝。\n费用:免费\nhttps://fulcolibrary.bibliocommons.com/events/6a
- ff43e3d164f314d93cc41c
-URL:https://fulcolibrary.bibliocommons.com/events/6aff43e3d164f314d93cc41c
+UID:peach-bowl-fanfest-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T160000Z
+DTEND:20270101T200000Z
+SUMMARY:桃子碗 FanFest 球迷节(免费)
+LOCATION:Georgia World Congress Center\, 285 Andrew Young International Blv
+ d NW\, Atlanta\, GA 30313
+DESCRIPTION:🏈 大学橄榄球赛前的室内球迷嘉年华。\n费用:
+ 免费\nhttps://www.ajc.com/accessatl/2026/12/atlanta-15-events-weekend/#:
+ ~:text=FanFest
+URL:https://www.ajc.com/accessatl/2026/12/atlanta-15-events-weekend/#:~:tex
+ t=FanFest
 END:VEVENT
 BEGIN:VEVENT
-UID:avenue-ptc-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T150000Z
-DTEND:20261231T170000Z
-SUMMARY:Peachtree City The Avenue 中午跨年(免费)
-LOCATION:The Avenue Peachtree City\, 239 City Cir\, Peachtree City\, GA 302
- 69
-DESCRIPTION:🍭 棉花糖、DJ、拍照框、面部彩绘和起泡苹果
- 汁。\n费用:免费\nhttps://www.atlantaparent.com/kid-friendly-new-year
- s-eve-atlanta/
-URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/
+UID:sweetwater-hikes-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Sweetwater Creek 州立公园元旦徒步
+LOCATION:Sweetwater Creek State Park\, 1750 Mt Vernon Rd\, Lithia Springs\,
+  GA 30122
+DESCRIPTION:🥾 全天多场护林员带队徒步。\n费用:免费\nhttps
+ ://www.atlantaparent.com/first-day-hikes-georgia-state-parks/#:~:text=Swee
+ twater
+URL:https://www.atlantaparent.com/first-day-hikes-georgia-state-parks/#:~:t
+ ext=Sweetwater
 END:VEVENT
 BEGIN:VEVENT
-UID:halcyon-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T153000Z
-DTEND:20261231T180000Z
-SUMMARY:Halcyon 中午跨年(免费)
-LOCATION:Halcyon\, 6365 Halcyon Way\, Alpharetta\, GA 30005
-DESCRIPTION:🎈 画脸、小礼物\,中午倒数。\n费用:免费\nhttps:
- //www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/#:~:text=Halcyo
- n
-URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/#:~:te
- xt=Halcyon
+UID:brookhaven-haven-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:Brookhaven 公园 Holidays in the 'Haven(免费\,到 1/3)
+LOCATION:Brookhaven Park\, 4158 Peachtree Rd NE\, Brookhaven\, GA 30319
+DESCRIPTION:⛸️ 小溜冰场、手作、餐车\,最后一个周末。\n
+ 费用:免费\nhttps://mommypoppins.com/atlanta-kids/free-activities/free-
+ things-to-do-with-kids-january-atlanta#:~:text=Haven
+URL:https://mommypoppins.com/atlanta-kids/free-activities/free-things-to-do
+ -with-kids-january-atlanta#:~:text=Haven
 END:VEVENT
 BEGIN:VEVENT
-UID:zoo-years-eve-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T160000Z
-DTEND:20261231T210000Z
-SUMMARY:亚特兰大动物园 Zoo Year's Eve
-LOCATION:Zoo Atlanta\, 800 Cherokee Ave SE\, Atlanta\, GA 30315
-DESCRIPTION:🐼 每个整点都有一次倒数。\n费用:以官网为准\
- nhttps://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/#:~:text
- =Zoo
-URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/#:~:te
- xt=Zoo
+UID:civil-rights-free-youth-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270701
+SUMMARY:民权与人权中心 24 岁以下免费(1/1–6/30)
+LOCATION:National Center for Civil and Human Rights\, 100 Ivan Allen Jr Blv
+ d NW\, Atlanta\, GA 30313
+DESCRIPTION:✊ 带孩子了解民权运动。\n费用:24 岁及以下免
+ 费\,成人以官网为准\nhttps://mommypoppins.com/atlanta-kids/free-act
+ ivities/free-things-to-do-with-kids-january-atlanta#:~:text=Civil%20and%20
+ Human%20Rights
+URL:https://mommypoppins.com/atlanta-kids/free-activities/free-things-to-do
+ -with-kids-january-atlanta#:~:text=Civil%20and%20Human%20Rights
 END:VEVENT
 BEGIN:VEVENT
-UID:crooked-can-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T210000Z
-DTEND:20270101T010000Z
-SUMMARY:Crooked Can Snellville 家庭倒数(免费)
-LOCATION:Crooked Can Snellville\, 2390 Main St E\, Snellville\, GA 30078
-DESCRIPTION:🎨 4–7 点免费面部彩绘\,晚 8 点家庭倒数。\n费
- 用:免费\nhttps://www.atlantaparent.com/kid-friendly-new-years-eve-atlan
- ta/
-URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/
+UID:ga-aquarium-wintertide-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:佐治亚水族馆 WinterTide(到 1/3)
+LOCATION:Georgia Aquarium\, 225 Baker St NW\, Atlanta\, GA 30313
+DESCRIPTION:🐋 冬季主题\,最后一个周末。\n费用:以官网为
+ 准\nhttps://mommypoppins.com/atlanta-kids/free-activities/free-things-to-
+ do-with-kids-january-atlanta#:~:text=WinterTide
+URL:https://mommypoppins.com/atlanta-kids/free-activities/free-things-to-do
+ -with-kids-january-atlanta#:~:text=WinterTide
 END:VEVENT
 BEGIN:VEVENT
-UID:battery-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T230000Z
-DTEND:20270101T010000Z
-SUMMARY:The Battery 家庭早场跨年(免费)
-LOCATION:The Battery Atlanta\, 800 Battery Ave SE\, Atlanta\, GA 30339
-DESCRIPTION:⚾ 晚 8 点落下充气棒球\,给家庭的早场。\n费用:
- 免费\nhttps://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/
-URL:https://www.atlantaparent.com/kid-friendly-new-years-eve-atlanta/
-END:VEVENT
-BEGIN:VEVENT
-UID:skyline-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Ponce City Market 屋顶 Skyline Park 中午跨年
-LOCATION:Skyline Park\, 675 Ponce De Leon Ave NE\, Atlanta\, GA 30308
-DESCRIPTION:🎡 屋顶游乐场的中午跨年\,票价以官网为准。\n
- 费用:以官网为准\nhttps://www.atlantaparent.com/event/noon-years-eve
- -on-the-roof/
-URL:https://www.atlantaparent.com/event/noon-years-eve-on-the-roof/
+UID:dunwoody-first-sat-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T160000Z
+DTEND:20270102T180000Z
+SUMMARY:Dunwoody 自然中心免费第一个周六
+LOCATION:Dunwoody Nature Center\, 5343 Roberts Dr\, Dunwoody\, GA 30338
+DESCRIPTION:🌳 每月不同主题的亲子散步。\n费用:免费\nhttps
+ ://mommypoppins.com/atlanta-kids/free-activities/free-things-to-do-with-ki
+ ds-january-atlanta#:~:text=Dunwoody
+URL:https://mommypoppins.com/atlanta-kids/free-activities/free-things-to-do
+ -with-kids-january-atlanta#:~:text=Dunwoody
 END:VEVENT
 END:VCALENDAR
