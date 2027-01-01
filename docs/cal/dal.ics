@@ -8,140 +8,88 @@ X-WR-TIMEZONE:America/Chicago
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:deerfield-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261218
-DTEND;VALUE=DATE:20261231
-SUMMARY:Plano Deerfield 社区圣诞灯(免费)
-LOCATION:Deerfield subdivision\, Deerfield\, Plano\, TX 75093
-DESCRIPTION:🏡 免费开车看\,到 12/30。\n费用:免费\nhttps://dfwc
- hild.com/things-to-do-with-kids-in-dfw-this-december/
-URL:https://dfwchild.com/things-to-do-with-kids-in-dfw-this-december/
+UID:cedar-hill-hike-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Cedar Hill 州立公园元旦徒步
+LOCATION:Cedar Hill State Park\, 1570 FM 1382\, Cedar Hill\, TX 75104
+DESCRIPTION:🥾 护林员带队的元旦徒步。\n费用:入园 $7\,12 
+ 岁以下免费\nhttps://dfwchild.com/things-to-do-this-weekend/#:~:text=C
+ edar%20Hill
+URL:https://dfwchild.com/things-to-do-this-weekend/#:~:text=Cedar%20Hill
 END:VEVENT
 BEGIN:VEVENT
-UID:windsor-way-lights-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270101
-SUMMARY:Rowlett Windsor Way 音乐灯光(免费\,到 12/31)
-LOCATION:Windsor Way\, Windsor Way\, Rowlett\, TX 75088
-DESCRIPTION:🎶 车里调到 88.9 FM 跟着音乐看灯。\n费用:免费\
- nhttps://www.dallasnews.com/arts-entertainment/holidays/article/christmas-
- guide-dallas-fort-worth-22591579.php#:~:text=Windsor
-URL:https://www.dallasnews.com/arts-entertainment/holidays/article/christma
- s-guide-dallas-fort-worth-22591579.php#:~:text=Windsor
+UID:coppell-craft-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T150000Z
+DTEND:20270102T170000Z
+SUMMARY:Coppell 艺术中心儿童手作包(免费)
+LOCATION:Coppell Arts Center\, 505 Travis St\, Coppell\, TX 75019
+DESCRIPTION:✂️ 免费领手作包\,需家长陪同。\n费用:免费\nh
+ ttps://dfwchild.com/things-to-do-this-weekend/#:~:text=Coppell
+URL:https://dfwchild.com/things-to-do-this-weekend/#:~:text=Coppell
 END:VEVENT
 BEGIN:VEVENT
-UID:arboretum-12days-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
+UID:galleria-showtime-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T173000Z
+DTEND:20270102T193000Z
+SUMMARY:Galleria Dallas 周六免费演出
+LOCATION:Galleria Dallas\, 13350 Dallas Pkwy\, Dallas\, TX 75240
+DESCRIPTION:🎭 三楼的免费儿童演出\,整个 1 月每周六。\n费
+ 用:免费\nhttps://dfwchild.com/things-to-do-this-weekend/#:~:text=Showti
+ me
+URL:https://dfwchild.com/things-to-do-this-weekend/#:~:text=Showtime
+END:VEVENT
+BEGIN:VEVENT
+UID:huntrx-netflix-house-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T180000Z
+DTEND:20270102T220000Z
+SUMMARY:Netflix House《KPop 猎魔女团》主题活动(免费)
+LOCATION:Netflix House\, Galleria Dallas\, 13350 Dallas Pkwy\, Dallas\, TX 
+ 75240
+DESCRIPTION:🎤 手工和拍照点。\n费用:免费\nhttps://dfwchild.com
+ /things-to-do-this-weekend/#:~:text=HUNTR
+URL:https://dfwchild.com/things-to-do-this-weekend/#:~:text=HUNTR
+END:VEVENT
+BEGIN:VEVENT
+UID:amon-carter-print-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T200000Z
+DTEND:20270102T220000Z
+SUMMARY:Amon Carter 美术馆亲子版画工坊(免费\,需报名)
+LOCATION:Amon Carter Museum of American Art\, 3501 Camp Bowie Blvd\, Fort W
+ orth\, TX 76107
+DESCRIPTION:🖨️ 一起动手做版画。\n费用:免费\nhttps://dfwchi
+ ld.com/things-to-do-this-weekend/#:~:text=Amon%20Carter
+URL:https://dfwchild.com/things-to-do-this-weekend/#:~:text=Amon%20Carter
+END:VEVENT
+BEGIN:VEVENT
+UID:nasher-first-sat-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Nasher 雕塑中心免费第一个周六
+LOCATION:Nasher Sculpture Center\, 2001 Flora St\, Dallas\, TX 75201
+DESCRIPTION:🎨 儿童手作和展厅导览(到下午 2 点)\,全天免费
+ 入场。\n费用:免费\nhttps://dfwchild.com/things-to-do-this-weekend/#
+ :~:text=Nasher
+URL:https://dfwchild.com/things-to-do-this-weekend/#:~:text=Nasher
+END:VEVENT
+BEGIN:VEVENT
+UID:modern-drawing-0103-2027-01-03@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:达拉斯植物园「圣诞十二天」最后一季(到 1/3)
-LOCATION:Dallas Arboretum and Botanical Garden\, 8525 Garland Rd\, Dallas\,
-  TX 75218
-DESCRIPTION:🎄 展了 12 年的圣诞十二天凉亭\,今年是最后一
- 季。\n费用:以官网为准\nhttps://www.dallasnews.com/arts-entertainm
- ent/holidays/article/christmas-guide-dallas-fort-worth-22591579.php#:~:tex
- t=Arboretum
-URL:https://www.dallasnews.com/arts-entertainment/holidays/article/christma
- s-guide-dallas-fort-worth-22591579.php#:~:text=Arboretum
-END:VEVENT
-BEGIN:VEVENT
-UID:arboretum-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T160000Z
-DTEND:20261231T190000Z
-SUMMARY:达拉斯植物园儿童花园中午落球
-LOCATION:Rory Meyers Children's Adventure Garden\, 8525 Garland Rd\, Dallas
- \, TX 75218
-DESCRIPTION:🫧 泡泡舞会和 STEM 活动\,中午落球\,含在入园票
- 内(成人 $25.95、儿童 $21.95)\,需预约时段。\n费用:以官网
- 为准\nhttps://dfwchild.com/new-years-eve-for-the-kiddos/
-URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
-END:VEVENT
-BEGIN:VEVENT
-UID:fwmsh-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T160000Z
-DTEND:20261231T180000Z
-SUMMARY:沃斯堡科学历史博物馆中午跨年
-LOCATION:Fort Worth Museum of Science and History\, 1600 Gendy St\, Fort Wo
- rth\, TX 76107
-DESCRIPTION:🎊 做派对拉炮\,中午彩纸雨\,含在门票内($16 成
- 人、$12 儿童)。\n费用:以官网为准\nhttps://dfwchild.com/new-yea
- rs-eve-for-the-kiddos/
-URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
-END:VEVENT
-BEGIN:VEVENT
-UID:scitech-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T160000Z
-DTEND:20261231T200000Z
-SUMMARY:Frisco Sci-Tech 科学中心中午跨年
-LOCATION:Sci-Tech Discovery Center\, 8004 N Dallas Pkwy\, Frisco\, TX 75034
-DESCRIPTION:🔬 11 点、12 点、1 点三次电子落球\,做史莱姆和
- 新年王冠\,$12–15\,需定时票。\n费用:以官网为准\nhttps://d
- fwchild.com/new-years-eve-for-the-kiddos/
-URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
-END:VEVENT
-BEGIN:VEVENT
-UID:highland-village-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T170000Z
-DTEND:20261231T190000Z
-SUMMARY:Highland Village 购物中心中午跨年(免费)
-LOCATION:The Shops at Highland Village\, 1701 Shoal Creek\, Highland Villag
- e\, TX 75077
-DESCRIPTION:💃 儿童舞会和中午气球雨。\n费用:免费\nhttps://
- dfwchild.com/new-years-eve-for-the-kiddos/
-URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
-END:VEVENT
-BEGIN:VEVENT
-UID:plano-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T173000Z
-DTEND:20261231T181500Z
-SUMMARY:Plano 图书馆中午跨年(免费)
-LOCATION:Parr Library\, 6200 Windhaven Pkwy\, Plano\, TX 75093
-DESCRIPTION:⏰ 给婴幼儿和学龄前孩子的中午倒数\,Haggard 和 
- Harrington 分馆也有。\n费用:免费\nhttps://dfwchild.com/new-years-
- eve-for-the-kiddos/
-URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
-END:VEVENT
-BEGIN:VEVENT
-UID:sundance-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T220000Z
-DTEND:20261231T080000Z
-SUMMARY:沃斯堡 Sundance Square 跨年
-LOCATION:Sundance Square Plaza\, 420 Main St\, Fort Worth\, TX 76102
-DESCRIPTION:🎆 市中心屋顶放烟花\,适合能熬夜的大孩子。
- 费用以官网为准。\n费用:免费\nhttps://dfwchild.com/new-years-ev
- e-for-the-kiddos/
-URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
-END:VEVENT
-BEGIN:VEVENT
-UID:pga-frisco-early-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T000000Z
-DTEND:20270101T030000Z
-SUMMARY:PGA Frisco 提前跨年(免费)
-LOCATION:PGA District at PGA Frisco\, 3255 PGA Pkwy\, Frisco\, TX 75033
-DESCRIPTION:🌙 给带小孩家庭的早场跨年\,免费入场\,在 Panth
- er Creek 高中免费停车。\n费用:免费\nhttps://dfwchild.com/new-ye
- ars-eve-for-the-kiddos/
-URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
-END:VEVENT
-BEGIN:VEVENT
-UID:grandscape-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T020000Z
-DTEND:20261231T060000Z
-SUMMARY:Grandscape 跨年派对
-LOCATION:The Lawn at Grandscape\, 5752 Grandscape Blvd\, The Colony\, TX 75
- 056
-DESCRIPTION:🎶 草坪上的跨年派对\,费用以官网为准。\n费用
- :免费\nhttps://dfwchild.com/new-years-eve-for-the-kiddos/
-URL:https://dfwchild.com/new-years-eve-for-the-kiddos/
+SUMMARY:沃斯堡现代美术馆儿童写生课(免费)
+LOCATION:Modern Art Museum of Fort Worth\, 3200 Darnell St\, Fort Worth\, T
+ X 76107
+DESCRIPTION:✏️ 在展厅对着作品写生。\n费用:免费\nhttps://d
+ fwchild.com/things-to-do-this-weekend/#:~:text=Drawing%20from%20the%20Coll
+ ection
+URL:https://dfwchild.com/things-to-do-this-weekend/#:~:text=Drawing%20from%
+ 20the%20Collection
 END:VEVENT
 END:VCALENDAR

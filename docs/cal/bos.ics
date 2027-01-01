@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:ccc-bookworms-0112-2027-01-12@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270112T143000Z
 DTEND:20270112T153000Z
 SUMMARY:华夏文化中心幼儿读书会 Busy Bookworms(Malden\,免费)
@@ -21,7 +21,7 @@ URL:https://chinesecultureconnection.org/event/busy-bookworms-10/
 END:VEVENT
 BEGIN:VEVENT
 UID:pao-adoptee-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270116
 SUMMARY:包氏艺术中心展览:华裔被领养者之声(到 1/15)
@@ -34,7 +34,7 @@ URL:https://www.aaartsalliance.org/opportunities/emerging-from-rupture-chin
 END:VEVENT
 BEGIN:VEVENT
 UID:holiday-kingdom-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270103
 SUMMARY:Downtown Crossing 动物胡桃夹子装置(免费)
@@ -45,110 +45,52 @@ URL:https://www.thebostoncalendar.com/events/105-magical-things-to-do-in-bo
  ston-december-2026
 END:VEVENT
 BEGIN:VEVENT
-UID:uss-constitution-1226-2026-12-26@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261226
-DTEND;VALUE=DATE:20270101
-SUMMARY:宪法号战舰寒假周(免费)
-LOCATION:USS Constitution Museum\, Building 22\, Charlestown Navy Yard\, Bo
- ston\, MA 02129
-DESCRIPTION:⚓ 每天有「海上生活」节目、船缝填补课\,做节
- 日雪球和灯笼\,免费\,欢迎捐款。\n费用:免费\nhttps://mommyp
- oppins.com/boston-kids/20-fun-things-for-boston-area-kids-to-do-over-holid
- ay-break
-URL:https://mommypoppins.com/boston-kids/20-fun-things-for-boston-area-kids
- -to-do-over-holiday-break
+UID:beginning-boston-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T190000Z
+DTEND:20270101T210000Z
+SUMMARY:公园护林员带逛波士顿公园(免费)
+LOCATION:Boston Common Visitor Center\, 139 Tremont St\, Boston\, MA 02111
+DESCRIPTION:🌳 美国最老的公园\,护林员讲历史。\n费用:免
+ 费\nhttps://bostonglobe.com/2026/12/31/arts/things-to-do-boston-this-week
+ end#:~:text=Beginning%20Boston
+URL:https://bostonglobe.com/2026/12/31/arts/things-to-do-boston-this-weeken
+ d#:~:text=Beginning%20Boston
 END:VEVENT
 BEGIN:VEVENT
-UID:puppet-hansel-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20261231
-SUMMARY:提线木偶剧《糖果屋》(Brookline)
-LOCATION:Puppet Showplace Theater\, 32 Station St\, Brookline\, MA 02445
-DESCRIPTION:🎭 小剧场提线木偶版格林童话。\n费用:以官网
- 为准\nhttps://www.bostoncentral.com/events/performances.php#:~:text=Hans
- el
-URL:https://www.bostoncentral.com/events/performances.php#:~:text=Hansel
+UID:blue-hills-hike-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Blue Hills 元旦徒步(免费)
+LOCATION:Blue Hills Reservation\, 1904 Canton Ave\, Milton\, MA 02186
+DESCRIPTION:🥾 州立保护区工作人员带队的元旦徒步。\n费
+ 用:免费\nhttps://www.bostoncentral.com/events/upcoming.php#:~:text=Blue
+ %20Hills
+URL:https://www.bostoncentral.com/events/upcoming.php#:~:text=Blue%20Hills
 END:VEVENT
 BEGIN:VEVENT
-UID:bpl-egleston-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T154500Z
-DTEND:20261231T170000Z
-SUMMARY:波士顿图书馆 Egleston Square 中午跨年(Little Groove)
-LOCATION:Boston Public Library – Egleston Square\, 2044 Columbus Ave\, Ro
- xbury\, MA 02119
-DESCRIPTION:🎶 节日手工、装饰和 Little Groove 音乐表演\,适
- 合 18 个月到 12 岁。\n费用:免费\nhttps://bpl.bibliocommons.com/e
- vents/6aea33149d27a00045556fd7
-URL:https://bpl.bibliocommons.com/events/6aea33149d27a00045556fd7
+UID:la-salette-lights-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:La Salette 圣诞灯光节(免费\,到 1/3)
+LOCATION:National Shrine of Our Lady of La Salette\, 947 Park St\, Attlebor
+ o\, MA 02703
+DESCRIPTION:✨ 免费灯光\,最后一个周末。\n费用:免费\nhttps:/
+ /www.bostoncentral.com/events/holiday.php#:~:text=La%20Salette
+URL:https://www.bostoncentral.com/events/holiday.php#:~:text=La%20Salette
 END:VEVENT
 BEGIN:VEVENT
-UID:hh-trinity-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T180000Z
-DTEND:20261231T200000Z
-SUMMARY:Handel and Haydn 跨年免费音乐会(三一教堂)
-LOCATION:Trinity Church\, 206 Clarendon St\, Boston\, MA 02116
-DESCRIPTION:🎻 老牌古乐团的年末免费演出。\n费用:免费\nht
- tps://www.bostonglobe.com/2026/12/04/arts/free-december-events-santas-heli
- pad-giant-nutcrackers-iceless-curling/#:~:text=Handel
-URL:https://www.bostonglobe.com/2026/12/04/arts/free-december-events-santas
- -helipad-giant-nutcrackers-iceless-curling/#:~:text=Handel
-END:VEVENT
-BEGIN:VEVENT
-UID:first-night-boston-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T190000Z
-DTEND:20261231T051500Z
-SUMMARY:First Night 波士顿跨年(免费)
-LOCATION:Boston Common\, 139 Tremont St\, Boston\, MA 02111
-DESCRIPTION:🎆 下午起免费活动\,傍晚 6 点「人民游行」\,7 
- 点 Boston Common 家庭烟花\,Frog Pond 冰上表演\,零点 Copley 广
- 场烟花。2026 时间以官网为准。\n费用:免费\nhttps://www.theb
- ostoncalendar.com/events/first-night-boston-2025-boston-common-new-year-s-
- eve-fireworks
-URL:https://www.thebostoncalendar.com/events/first-night-boston-2025-boston
- -common-new-year-s-eve-fireworks
-END:VEVENT
-BEGIN:VEVENT
-UID:timeout-market-nye-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T210000Z
-DTEND:20270101T010000Z
-SUMMARY:Time Out Market 亲子跨年
-LOCATION:Time Out Market Boston\, 401 Park Dr\, Boston\, MA 02215
-DESCRIPTION:🎉 美食广场里的儿童活动加早场倒数。\n费用:$
- 23.29 起\nhttps://www.bostoncentral.com/events/upcoming.php#:~:text=Time%
- 20Out%20Market
-URL:https://www.bostoncentral.com/events/upcoming.php#:~:text=Time%20Out%20
- Market
-END:VEVENT
-BEGIN:VEVENT
-UID:patriot-place-first-night-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Patriot Place First Night(免费)
-LOCATION:Patriot Place\, 2 Patriot Pl\, Foxborough\, MA 02035
-DESCRIPTION:⛸️ 滑冰、冰雕、游戏和赠品\,晚上 7 点烟花。
- \n费用:免费\nhttps://mommypoppins.com/boston-kids/20-fun-things-for-bo
- ston-area-kids-to-do-over-holiday-break
-URL:https://mommypoppins.com/boston-kids/20-fun-things-for-boston-area-kids
- -to-do-over-holiday-break
-END:VEVENT
-BEGIN:VEVENT
-UID:bessies-nye-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Bessie's 下午跨年派对(Acton)
-LOCATION:Bessie's Barn\, Acton\, MA 01720
-DESCRIPTION:🎈 下午的儿童跨年派对和落球\,$19\,1 岁以下免
- 费。时间以官网为准。\n费用:$19\nhttps://mommypoppins.com/bosto
- n-kids/20-fun-things-for-boston-area-kids-to-do-over-holiday-break
-URL:https://mommypoppins.com/boston-kids/20-fun-things-for-boston-area-kids
- -to-do-over-holiday-break
+UID:sowa-sunday-0103-2027-01-03@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:SoWa 周日开放工作室(免费)
+LOCATION:SoWa Art + Design District\, 450 Harrison Ave\, Boston\, MA 02118
+DESCRIPTION:🎨 新年第一批新作品。\n费用:免费\nhttps://boston
+ globe.com/2026/12/31/arts/things-to-do-boston-this-weekend#:~:text=SoWa
+URL:https://bostonglobe.com/2026/12/31/arts/things-to-do-boston-this-weeken
+ d#:~:text=SoWa
 END:VEVENT
 END:VCALENDAR

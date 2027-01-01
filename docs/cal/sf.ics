@@ -8,31 +8,19 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:los-altos-mandarin-1229-2026-12-29@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261229T210000Z
-DTEND:20261229T213000Z
-SUMMARY:Los Altos 图书馆中英双语亲子故事时间(免费)
-LOCATION:Los Altos Library\, 13 S San Antonio Rd\, Los Altos\, CA 94022
-DESCRIPTION:📖 中英双语讲故事、唱歌和律动\,注重早期读
- 写。\n费用:免费\nhttps://sccl.bibliocommons.com/events/6a56d18488e9b
- f280030f058
-URL:https://sccl.bibliocommons.com/events/6a56d18488e9bf280030f058
-END:VEVENT
-BEGIN:VEVENT
 UID:guzheng-great-star-0102-2027-01-02@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270102T220000Z
 DTEND:20270103T000000Z
 SUMMARY:「明日之弦」青少年古筝音乐会(华埠大星戏院)
 LOCATION:Great Star Theater\, 636 Jackson St\, San Francisco\, CA 94133
-DESCRIPTION:🎶 华埠老戏院里的青少年古筝专场。\n费用:以
- 官网为准\nhttps://chsa.org/#:~:text=Strings%20of%20Tomorrow
+DESCRIPTION:🎶 华埠老戏院里的青少年古筝专场。\n费用:免
+ 费\nhttps://chsa.org/#:~:text=Strings%20of%20Tomorrow
 URL:https://chsa.org/#:~:text=Strings%20of%20Tomorrow
 END:VEVENT
 BEGIN:VEVENT
 UID:milpitas-teacup-0102-2027-01-02@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270102T230000Z
 DTEND:20270103T003000Z
 SUMMARY:Milpitas 图书馆春节茶杯画(小羊和梅花)
@@ -43,20 +31,19 @@ DESCRIPTION:🐑 学简单的国画技法\,在茶杯上画吉祥小羊和
 URL:https://sccl.bibliocommons.com/events/6b19ac31c3c08a00336ac969
 END:VEVENT
 BEGIN:VEVENT
-UID:aam-bell-ringing-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T210000Z
-DTEND:20261231T220000Z
-SUMMARY:亚洲艺术博物馆第 41 届日本新年敲钟仪式
-LOCATION:Asian Art Museum\, 200 Larkin St\, San Francisco\, CA 94102
-DESCRIPTION:🔔 日本除夕「除夜之钟」传统\,大家轮流敲响
- 大钟送走旧年。费用以官网为准。\n费用:以官网为准\nhtt
- ps://calendar.asianart.org/#:~:text=Bell%2DRinging%20Ceremony
-URL:https://calendar.asianart.org/#:~:text=Bell%2DRinging%20Ceremony
+UID:millbrae-storytime-0110-2027-01-10@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270110T183000Z
+DTEND:20270110T203000Z
+SUMMARY:Millbrae 图书馆国语/粤语故事会
+LOCATION:Millbrae Library\, 1 Library Ave\, Millbrae\, CA 94030
+DESCRIPTION:📚 国语和粤语双语故事会。\n费用:免费\nhttps://
+ smcl.bibliocommons.com/events/6b17d29da2cc91003a54dcef
+URL:https://smcl.bibliocommons.com/events/6b17d29da2cc91003a54dcef
 END:VEVENT
 BEGIN:VEVENT
 UID:aam-free-sunday-0103-2027-01-03@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270103T183000Z
 DTEND:20270103T203000Z
 SUMMARY:亚洲艺术博物馆每月第一个周日免费 + Ruth Asawa 日
@@ -67,8 +54,19 @@ DESCRIPTION:🎨 每月第一个周日免费入馆\,下午 2 点有纪念
 URL:https://calendar.asianart.org/#:~:text=Free%20First%20Sunday
 END:VEVENT
 BEGIN:VEVENT
+UID:woodside-teacup-0110-2027-01-10@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270110T183000Z
+DTEND:20270110T203000Z
+SUMMARY:Woodside 图书馆新年茶杯彩绘:福羊与梅花
+LOCATION:Woodside Library\, 3140 Woodside Rd\, Woodside\, CA 94062
+DESCRIPTION:🐐 给茶杯画上羊年图案。\n费用:免费\nhttps://smc
+ l.bibliocommons.com/events/6b19d3e2821b6e002c114438
+URL:https://smcl.bibliocommons.com/events/6b19d3e2821b6e002c114438
+END:VEVENT
+BEGIN:VEVENT
 UID:chsa-nicaragua-0124-2027-01-24@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270124T190000Z
 DTEND:20270124T210000Z
 SUMMARY:华人历史学会讲座:从旧金山华埠到尼加拉瓜
@@ -79,59 +77,8 @@ DESCRIPTION:📜 讲一段被遗忘的华人移民史。\n费用:以官网
 URL:https://chsa.org/#:~:text=Nicaragua
 END:VEVENT
 BEGIN:VEVENT
-UID:badm-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T170000Z
-DTEND:20261231T220000Z
-SUMMARY:湾区探索博物馆中午跨年
-LOCATION:Bay Area Discovery Museum\, 557 McReynolds Rd\, Sausalito\, CA 949
- 65
-DESCRIPTION:🎉 中午倒数、落球和 DJ 舞会\,门票约 $25–28\,
- 以官网为准。\n费用:以官网为准\nhttps://mommypoppins.com/san-f
- rancisco-bay-area-kids/event/events/noon-years-eve-at-bay-area-discovery-m
- useum
-URL:https://mommypoppins.com/san-francisco-bay-area-kids/event/events/noon-
- years-eve-at-bay-area-discovery-museum
-END:VEVENT
-BEGIN:VEVENT
-UID:thrive-city-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T173000Z
-DTEND:20261231T203000Z
-SUMMARY:Chase Center Thrive City 中午跨年摇滚音乐会(免费)
-LOCATION:Thrive City at Chase Center\, 1 Warriors Way\, San Francisco\, CA 
- 94158
-DESCRIPTION:🎸 Rock & Roll Playhouse 亲子音乐会、手工、零食和
- 中午倒数\,需登记。\n费用:免费\nhttps://sf.funcheap.com/2026/12
- /31/
-URL:https://sf.funcheap.com/2026/12/31/
-END:VEVENT
-BEGIN:VEVENT
-UID:pleasant-hill-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T190000Z
-DTEND:20261231T210000Z
-SUMMARY:Pleasant Hill 市中心中午跨年(免费)
-LOCATION:Downtown Pleasant Hill\, 60 Crescent Dr\, Pleasant Hill\, CA 94523
-DESCRIPTION:🎈 气球雨、面部彩绘、气球造型和手工桌。\n
- 费用:免费\nhttps://sf.funcheap.com/2026/12/31/
-URL:https://sf.funcheap.com/2026/12/31/
-END:VEVENT
-BEGIN:VEVENT
-UID:sf-nye-fireworks-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T073000Z
-DTEND:20261231T082000Z
-SUMMARY:旧金山湾跨年烟花(免费观看)
-LOCATION:Embarcadero\, Embarcadero & Market St\, San Francisco\, CA 94105
-DESCRIPTION:🎆 零点在湾上放烟花\,Embarcadero 沿岸免费观看\;
- 跨年夜 SF Bay Ferry 免费。\n费用:免费\nhttps://sf.funcheap.com/2
- 026/12/31/
-URL:https://sf.funcheap.com/2026/12/31/
-END:VEVENT
-BEGIN:VEVENT
 UID:sfbg-free-0101-2027-01-01@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270101T153000Z
 DTEND:20270101T173000Z
 SUMMARY:旧金山植物园元旦免费
@@ -144,7 +91,7 @@ URL:https://sf.funcheap.com/free-admission-years-day-san-francisco-botanica
 END:VEVENT
 BEGIN:VEVENT
 UID:tea-garden-free-0101-2027-01-01@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270101T170000Z
 DTEND:20270101T180000Z
 SUMMARY:日本茶园元旦免费一小时
@@ -157,7 +104,7 @@ URL:https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-first-day-hike-sf-0101-2027-01-01@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:加州州立公园元旦徒步(湾区\,免费)
@@ -167,5 +114,42 @@ DESCRIPTION:🥾 元旦全州 80 多场免费导览徒步\,在官网按地
  区找湾区的公园\;停车费照常。\n费用:免费\nhttps://www.park
  s.ca.gov/?page_id=30737
 URL:https://www.parks.ca.gov/?page_id=30737
+END:VEVENT
+BEGIN:VEVENT
+UID:deyoung-free-sat-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:de Young 美术馆湾区居民周六免费
+LOCATION:de Young Museum\, 50 Hagiwara Tea Garden Dr\, San Francisco\, CA 9
+ 4118
+DESCRIPTION:🏛️ 常设展免费。\n费用:免费\nhttps://mommypoppins
+ .com/san-francisco-bay-area-kids/free-activities/best-free-things-to-do-in
+ -san-francisco-with-kids#:~:text=de%20Young
+URL:https://mommypoppins.com/san-francisco-bay-area-kids/free-activities/be
+ st-free-things-to-do-in-san-francisco-with-kids#:~:text=de%20Young
+END:VEVENT
+BEGIN:VEVENT
+UID:castro-art-mart-0103-2027-01-03@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270103T190000Z
+DTEND:20270104T010000Z
+SUMMARY:Castro 艺术小市集(每月第一个周日\,免费)
+LOCATION:Noe St & Market St\, Noe St & Market St\, San Francisco\, CA 94114
+DESCRIPTION:🎨 本地艺术家小摊和现场音乐。\n费用:免费\nht
+ tps://sf.funcheap.com/weekend/#:~:text=Castro%20Art%20Mart
+URL:https://sf.funcheap.com/weekend/#:~:text=Castro%20Art%20Mart
+END:VEVENT
+BEGIN:VEVENT
+UID:omca-first-sunday-0103-2027-01-03@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270103T190000Z
+DTEND:20270104T010000Z
+SUMMARY:奥克兰博物馆每月第一个周日
+LOCATION:Oakland Museum of California\, 1000 Oak St\, Oakland\, CA 94607
+DESCRIPTION:🏛️ 加州历史、艺术和自然的综合博物馆。\n
+ 费用:免费\nhttps://www.510families.com/free-activities-oakland/#:~:tex
+ t=OMCA
+URL:https://www.510families.com/free-activities-oakland/#:~:text=OMCA
 END:VEVENT
 END:VCALENDAR

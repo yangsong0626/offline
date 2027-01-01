@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:sdchm-shanghai-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270104
 SUMMARY:圣地亚哥华人历史博物馆:上海犹太难民展(到 1/3)
@@ -21,7 +21,7 @@ URL:https://sdchm.org/current-exhibitions
 END:VEVENT
 BEGIN:VEVENT
 UID:del-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261219T010000Z
 DTEND:20261219T050000Z
 SUMMARY:科罗纳多酒店灯光秀(免费\,到 1/3)
@@ -34,7 +34,7 @@ URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/decembe
 END:VEVENT
 BEGIN:VEVENT
 UID:history-center-light-1225-2026-12-25@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20270104
 SUMMARY:圣地亚哥历史中心「Let There Be Light」(建议捐款)
@@ -47,7 +47,7 @@ URL:https://www.sandiego.org/plan-your-trip/plan-by-season/holidays/free-ho
 END:VEVENT
 BEGIN:VEVENT
 UID:old-town-fiesta-lights-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261228T180000Z
 DTEND:20261229T050000Z
 SUMMARY:Old Town 灯光节 Fiesta of Lights(免费\,到 1/6)
@@ -59,63 +59,20 @@ URL:https://www.sandiego.org/article/top-january-events#:~:text=Fiesta%20of
  %20Lights
 END:VEVENT
 BEGIN:VEVENT
-UID:balboa-resident-free-1229-2026-12-29@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261229
-DTEND;VALUE=DATE:20261230
-SUMMARY:巴尔博亚公园居民免费日
-LOCATION:Balboa Park\, 1549 El Prado\, San Diego\, CA 92101
-DESCRIPTION:🏛️ 参与的博物馆以官网为准。\n费用:免费\nht
- tps://www.sandiegofamily.com/things-to-do/events-calendar/event/48250-resi
- dents-free-days-at-balboa-park
-URL:https://www.sandiegofamily.com/things-to-do/events-calendar/event/48250
- -residents-free-days-at-balboa-park
-END:VEVENT
-BEGIN:VEVENT
-UID:new-childrens-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T173000Z
-DTEND:20261231T213000Z
-SUMMARY:新儿童博物馆中午跨年
-LOCATION:The New Children's Museum\, 200 W Island Ave\, San Diego\, CA 9210
- 1
-DESCRIPTION:🫧 主题手工、面部彩绘和泡泡倒数\,10:30、12:00
- 、1:30 三次\,含在门票内($17)。\n费用:$17\nhttps://www.sandiegof
- amily.com/things-to-do/seasonal-happenings/7-ways-to-ring-in-the-new-year-
- with-your-kids
-URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/7-ways-
- to-ring-in-the-new-year-with-your-kids
-END:VEVENT
-BEGIN:VEVENT
-UID:alesmith-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T180000Z
-DTEND:20261231T210000Z
-SUMMARY:AleSmith「Glow BIG」中午跨年
-LOCATION:AleSmith Brewing\, 9990 AleSmith Ct\, San Diego\, CA 92126
-DESCRIPTION:🎈 气球雨、手工和表演\,费用以官网为准。\n费
- 用:以官网为准\nhttps://www.sandiegofamily.com/things-to-do/seasonal-
- happenings/7-ways-to-ring-in-the-new-year-with-your-kids
-URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/7-ways-
- to-ring-in-the-new-year-with-your-kids
-END:VEVENT
-BEGIN:VEVENT
-UID:plunge-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T183000Z
-DTEND:20261231T210000Z
-SUMMARY:Belmont Park 泳池中午跨年
-LOCATION:The Plunge at Belmont Park\, 3115 Ocean Front Walk\, San Diego\, C
- A 92109
-DESCRIPTION:🏊 水上障碍赛、气球雨和面部彩绘\,$30。\n费用
- :$30\nhttps://www.sandiegofamily.com/things-to-do/seasonal-happenings/7-wa
- ys-to-ring-in-the-new-year-with-your-kids
-URL:https://www.sandiegofamily.com/things-to-do/seasonal-happenings/7-ways-
- to-ring-in-the-new-year-with-your-kids
+UID:rady-rink-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T180000Z
+DTEND:20270102T060000Z
+SUMMARY:Liberty Station 溜冰场(到 1/3)
+LOCATION:Liberty Station\, 2640 Historic Decatur Rd\, San Diego\, CA 92106
+DESCRIPTION:⛸️ 户外溜冰\,最后一个周末。\n费用:$15–$25(
+ 含租鞋和头盔)\nhttps://lajollamom.com/free-things-to-do-in-san-diego
+ /#:~:text=Rady
+URL:https://lajollamom.com/free-things-to-do-in-san-diego/#:~:text=Rady
 END:VEVENT
 BEGIN:VEVENT
 UID:ca-first-day-hike-sd-0101-2027-01-01@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:加州州立公园元旦徒步(圣地亚哥\,免费)
@@ -125,5 +82,17 @@ DESCRIPTION:🥾 元旦全州 80 多场免费导览徒步\,在官网按地
  区找圣地亚哥的公园\;停车费照常。\n费用:免费\nhttps://ww
  w.parks.ca.gov/?page_id=30737
 URL:https://www.parks.ca.gov/?page_id=30737
+END:VEVENT
+BEGIN:VEVENT
+UID:poway-winter-fest-2027-01-08@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270110
+SUMMARY:Poway 冬季节(免费入场\,1/8–9)
+LOCATION:Poway\, Poway\, CA 92064
+DESCRIPTION:⛸️ 免费溜冰租鞋、滑雪橇、充气城堡。地点
+ 以官网为准。\n费用:免费\nhttps://lajollamom.com/san-diego-in-jan
+ uary/#:~:text=Poway
+URL:https://lajollamom.com/san-diego-in-january/#:~:text=Poway
 END:VEVENT
 END:VCALENDAR

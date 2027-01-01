@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:princeton-mandarin-0109-2027-01-09@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270109T163000Z
 DTEND:20270109T170000Z
 SUMMARY:普林斯顿图书馆中文故事时间(免费)
@@ -21,19 +21,8 @@ DESCRIPTION:🀄 用中文讲故事、唱儿歌、念童谣\,2 岁以上、
 URL:https://princetonlibrary.libnet.info/event/17322868
 END:VEVENT
 BEGIN:VEVENT
-UID:turtle-back-lights-1218-2026-12-18@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261218T220000Z
-DTEND:20261219T020000Z
-SUMMARY:Turtle Back 动物园节日灯光(免费\,到 12/31)
-LOCATION:Turtle Back Zoo\, 560 Northfield Ave\, West Orange\, NJ 07052
-DESCRIPTION:🦒 每晚 5–9 点\,免费入园看灯。\n费用:免费\nht
- tps://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
-URL:https://www.njfamily.com/the-best-free-things-to-do-in-new-jersey/
-END:VEVENT
-BEGIN:VEVENT
 UID:fairy-tale-winter-1221-2026-12-21@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270103
 SUMMARY:Fairy Tale Forest 冬季仙境(到 1/2)
@@ -46,7 +35,7 @@ URL:https://mommypoppins.com/new-jersey-kids/holidays/30-things-to-do-in-nj
 END:VEVENT
 BEGIN:VEVENT
 UID:nj-state-museum-break-2026-2026-12-22@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261222T170000Z
 DTEND:20261222T200000Z
 SUMMARY:新泽西州立博物馆寒假手工(免费\,到 1/2)
@@ -60,7 +49,7 @@ URL:https://mommypoppins.com/new-jersey-kids/event/events/winter-break-drop
 END:VEVENT
 BEGIN:VEVENT
 UID:smithville-lights-1224-2026-12-24@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261224T223000Z
 DTEND:20261225T013000Z
 SUMMARY:Smithville 湖上圣诞树灯光秀(周四到周日\,免费\,到 1/
@@ -74,7 +63,7 @@ URL:https://mommypoppins.com/new-jersey-kids/christmashanukkah/30-free-holi
 END:VEVENT
 BEGIN:VEVENT
 UID:lsc-winterfest-1226-2026-12-26@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20261226T140000Z
 DTEND:20261226T220000Z
 SUMMARY:自由科学中心冬季节(12/26–1/1)
@@ -87,7 +76,7 @@ URL:https://www.njfamily.com/things-to-do-this-christmas-weekend-in-nj-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:jurassic-quest-edison-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20270104
 SUMMARY:Jurassic Quest 恐龙展(Edison\,到 1/3)
@@ -97,127 +86,106 @@ DESCRIPTION:🦖 真实大小的会动恐龙、骑恐龙和化石挖掘。\
 URL:https://www.njfamily.com/events/jurassic-quest/
 END:VEVENT
 BEGIN:VEVENT
-UID:morven-trees-2026-12-28@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261228
-DTEND;VALUE=DATE:20270111
-SUMMARY:Morven 博物馆圣诞树节(普林斯顿\,到 1/10)
-LOCATION:Morven Museum & Garden\, 55 Stockton St\, Princeton\, NJ 08540
-DESCRIPTION:🎄 老州长官邸里一屋屋主题圣诞树。\n费用:以
- 官网为准\nhttps://www.njfamily.com/things-to-do-in-nj-this-new-years-w
- eekend/#:~:text=Morven
-URL:https://www.njfamily.com/things-to-do-in-nj-this-new-years-weekend/#:~:
- text=Morven
+UID:njbg-first-day-hike-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T180000Z
+DTEND:20270101T200000Z
+SUMMARY:新泽西植物园元旦徒步(Ringwood)
+LOCATION:New Jersey Botanical Garden\, 2 Morris Rd\, Ringwood\, NJ 07456
+DESCRIPTION:🥾 自助式家庭徒步\,走过庄园和冬天的花园。\n
+ 费用:儿童 $10.50\,成人 $12.50\,会员免费\nhttps://mommypoppins.co
+ m/new-jersey-kids/free-activities/free-events-january-nj-kids#:~:text=Firs
+ t%20Day%20Hike
+URL:https://mommypoppins.com/new-jersey-kids/free-activities/free-events-ja
+ nuary-nj-kids#:~:text=First%20Day%20Hike
 END:VEVENT
 BEGIN:VEVENT
-UID:edison-noon-1229-2026-12-29@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261229T160000Z
-DTEND:20261229T170000Z
-SUMMARY:Edison 图书馆中午跨年派对(免费)
-LOCATION:Edison Public Library\, 340 Plainfield Ave\, Edison\, NJ 08817
-DESCRIPTION:🎉 图书馆提前过中午跨年\,适合小朋友。\n费用
- :免费\nhttps://edisonpubliclibrary.libnet.info/event/17354545
-URL:https://edisonpubliclibrary.libnet.info/event/17354545
+UID:tuckerton-fireworks-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270101T230000Z
+DTEND:20270102T010000Z
+SUMMARY:Tuckerton 海港元旦烟花(免费)
+LOCATION:Tuckerton Seaport\, 120 W Main St\, Tuckerton\, NJ 08087
+DESCRIPTION:🎆 湖面上的元旦烟花\,白天还有找驯鹿寻宝和
+ 「几十年圣诞树」展。\n费用:免费\nhttps://mommypoppins.com/ne
+ w-jersey-kids/things-to-do-in-new-jersey-january-kids-families#:~:text=Tuc
+ kerton
+URL:https://mommypoppins.com/new-jersey-kids/things-to-do-in-new-jersey-jan
+ uary-kids-families#:~:text=Tuckerton
 END:VEVENT
 BEGIN:VEVENT
-UID:hillsborough-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T160000Z
-DTEND:20261231T170000Z
-SUMMARY:Hillsborough 图书馆「Happy Noon Year」(免费)
-LOCATION:Somerset County Library – Hillsborough\, 379 S Branch Rd\, Hills
- borough\, NJ 08844
-DESCRIPTION:🥂 手工、游戏和起泡苹果汁\,倒数到中午\,全年
- 龄。\n费用:免费\nhttps://sclsnj.libnet.info/event/17506189
-URL:https://sclsnj.libnet.info/event/17506189
+UID:lsc-thomas-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+SUMMARY:自由科学中心托马斯小火车展(到 1/3)
+LOCATION:Liberty Science Center\, 222 Jersey City Blvd\, Jersey City\, NJ 0
+ 7305
+DESCRIPTION:🚂 托马斯主题互动展\,最后一个周末。\n费用:
+ 以官网为准\nhttps://mommypoppins.com/new-jersey-kids/things-to-do-in-
+ new-jersey-january-kids-families#:~:text=Thomas
+URL:https://mommypoppins.com/new-jersey-kids/things-to-do-in-new-jersey-jan
+ uary-kids-families#:~:text=Thomas
 END:VEVENT
 BEGIN:VEVENT
-UID:first-night-morris-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T213000Z
-DTEND:20261231T050000Z
-SUMMARY:莫里斯县 First Night 无酒精跨年
-LOCATION:Downtown Morristown\, Morristown Green\, Morristown\, NJ 07960
-DESCRIPTION:🎭 20 多个场地 80 多场演出:恐龙秀、乐高、魔
- 术、喜剧和音乐\,零点倒数\,无酒精。门票(徽章)以官网
- 为准。\n费用:以官网为准\nhttps://mommypoppins.com/new-jersey-kid
- s/holidays/where-to-celebrate-new-years-eve-with-kids-in-new-jersey
-URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
- w-years-eve-with-kids-in-new-jersey
+UID:holland-ridge-winter-0101-2027-01-01@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Holland Ridge 农场冬季灯光郁金香(元旦开放)
+LOCATION:Holland Ridge Farms\, 85 Rues Rd\, Cream Ridge\, NJ 08514
+DESCRIPTION:🌷 8 万多朵发光郁金香、风车灯光音乐秀和雪
+ 球池。\n费用:以官网为准\nhttps://mommypoppins.com/new-jersey-kid
+ s/things-to-do-in-new-jersey-january-kids-families#:~:text=Tulips
+URL:https://mommypoppins.com/new-jersey-kids/things-to-do-in-new-jersey-jan
+ uary-kids-families#:~:text=Tulips
 END:VEVENT
 BEGIN:VEVENT
-UID:battleship-fireworks-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20261231T230000Z
-DTEND:20270101T010000Z
-SUMMARY:新泽西号战舰早场跨年烟花
-LOCATION:Battleship New Jersey\, 100 Clinton St\, Camden\, NJ 08103
-DESCRIPTION:🚢 在历史战舰甲板上看特拉华河上的烟花\,6 点
- 早场适合带孩子。票价以官网为准。\n费用:以官网为准\n
- https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-new-y
- ears-eve-with-kids-in-new-jersey
-URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
- w-years-eve-with-kids-in-new-jersey
+UID:puam-art-families-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T150000Z
+DTEND:20270102T180000Z
+SUMMARY:普林斯顿大学美术馆亲子艺术(免费\,1 月每周六)
+LOCATION:Princeton University Art Museum\, Princeton University Art Museum\
+ , Princeton\, NJ 08544
+DESCRIPTION:🎨 随到随参加:先在展厅看一件作品\,再动手做
+ 相关的小作品。1 月每周六都有。\n费用:免费\nhttps://mommy
+ poppins.com/new-jersey-kids/free-activities/free-events-january-nj-kids#:~
+ :text=Art%20for%20Families
+URL:https://mommypoppins.com/new-jersey-kids/free-activities/free-events-ja
+ nuary-nj-kids#:~:text=Art%20for%20Families
 END:VEVENT
 BEGIN:VEVENT
-UID:hammonton-blueberry-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T033000Z
-DTEND:20261231T051500Z
-SUMMARY:Hammonton 大蓝莓落下跨年(免费)
-LOCATION:Downtown Hammonton\, Bellevue Ave\, Hammonton\, NJ 08037
-DESCRIPTION:🫐 热可可、音乐、跳舞\,零点落下巨型蓝莓再
- 放烟花\,免费。\n费用:免费\nhttps://mommypoppins.com/new-jersey-k
- ids/holidays/where-to-celebrate-new-years-eve-with-kids-in-new-jersey
-URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
- w-years-eve-with-kids-in-new-jersey
+UID:cattus-walk-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:Cattus Island 自然导览(免费)
+LOCATION:Cattus Island County Park\, 1170 Cattus Island Blvd\, Toms River\,
+  NJ 08753
+DESCRIPTION:🌾 公园自然讲解员带着走海湾湿地\,不用报名
+ 。\n费用:免费\nhttps://mommypoppins.com/new-jersey-kids/free-activiti
+ es/free-events-january-nj-kids#:~:text=Cattus%20Island
+URL:https://mommypoppins.com/new-jersey-kids/free-activities/free-events-ja
+ nuary-nj-kids#:~:text=Cattus%20Island
 END:VEVENT
 BEGIN:VEVENT
-UID:edelman-asteroid-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Edelman 化石公园「小行星落下」跨年
-LOCATION:Edelman Fossil Park & Museum\, 200 Mullica Hill Rd\, Mantua\, NJ 0
- 8062
-DESCRIPTION:☄️ 不落球\,中午把一颗「小行星」砸进化石坑
- \,3–10 岁。时间和票价以官网为准。\n费用:以官网为准\n
- https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-new-y
- ears-eve-with-kids-in-new-jersey
-URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
- w-years-eve-with-kids-in-new-jersey
-END:VEVENT
-BEGIN:VEVENT
-UID:sopac-noon-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:SOPAC 摇滚小剧场中午跨年
-LOCATION:SOPAC\, 1 SOPAC Way\, South Orange\, NJ 07079
-DESCRIPTION:🎸 1–7 岁的摇滚跨年派对\;早上 South Orange 公共
- 图书馆还有免费故事时间。时间和票价以官网为准。\n费
- 用:以官网为准\nhttps://www.njfamily.com/heres-where-to-spend-your-ne
- w-years-eve-in-new-jersey/
-URL:https://www.njfamily.com/heres-where-to-spend-your-new-years-eve-in-new
- -jersey/
-END:VEVENT
-BEGIN:VEVENT
-UID:casino-pier-first-night-1231-2026-12-31@noboringweekends
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Seaside Heights 码头 First Night(免费)
-LOCATION:Casino Pier\, 800 Ocean Terrace\, Seaside Heights\, NJ 08751
-DESCRIPTION:🎆 下午 4:30 气球雨\,5 点烟花(视天气)\,免费。\n
- 费用:免费\nhttps://mommypoppins.com/new-jersey-kids/holidays/where-to-
- celebrate-new-years-eve-with-kids-in-new-jersey
-URL:https://mommypoppins.com/new-jersey-kids/holidays/where-to-celebrate-ne
- w-years-eve-with-kids-in-new-jersey
+UID:nj-museum-laser-0102-2027-01-02@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270102T211500Z
+DTEND:20270102T231500Z
+SUMMARY:新泽西州立博物馆天文馆激光秀:猎户座神话
+LOCATION:New Jersey State Museum Planetarium\, 205 W State St\, Trenton\, N
+ J 08608
+DESCRIPTION:🌌 天文馆穹顶上的激光星座故事。\n费用:以官
+ 网为准\nhttps://mommypoppins.com/new-jersey-kids/things-to-do-in-new-je
+ rsey-january-kids-families#:~:text=Orion
+URL:https://mommypoppins.com/new-jersey-kids/things-to-do-in-new-jersey-jan
+ uary-kids-families#:~:text=Orion
 END:VEVENT
 BEGIN:VEVENT
 UID:skylands-manor-0103-2027-01-03@noboringweekends
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART:20270103T180000Z
 DTEND:20270103T200000Z
 SUMMARY:Skylands 庄园导览(Ringwood)
@@ -227,5 +195,33 @@ DESCRIPTION:🏰 志愿讲解员带看都铎风格老庄园。\n费用:以
  eekend/#:~:text=Skylands
 URL:https://www.njfamily.com/things-to-do-in-nj-this-new-years-weekend/#:~:
  text=Skylands
+END:VEVENT
+BEGIN:VEVENT
+UID:jakes-branch-animals-0103-2027-01-03@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270103T183000Z
+DTEND:20270103T193000Z
+SUMMARY:Jakes Branch 公园小动物见面会+自然散步(免费)
+LOCATION:Jakes Branch County Park\, 1100 Double Trouble Rd\, Beachwood\, NJ
+  08722
+DESCRIPTION:🦎 1:30 自然中心里 20 分钟的小动物讲解\,2 点再
+ 跟讲解员去松林散步。\n费用:免费\nhttps://mommypoppins.com/ne
+ w-jersey-kids/free-activities/free-events-january-nj-kids#:~:text=Jakes%20
+ Branch
+URL:https://mommypoppins.com/new-jersey-kids/free-activities/free-events-ja
+ nuary-nj-kids#:~:text=Jakes%20Branch
+END:VEVENT
+BEGIN:VEVENT
+UID:tulpehaking-stem-0103-2027-01-03@noboringweekends
+DTSTAMP:20270101T000000Z
+DTSTART:20270103T183000Z
+DTEND:20270103T193000Z
+SUMMARY:Tulpehaking 自然中心亲子 STEM 游戏
+LOCATION:Tulpehaking Nature Center\, 157 Westcott Ave\, Hamilton\, NJ 08610
+DESCRIPTION:🔬 周日下午的亲子科学小游戏。\n费用:以官网
+ 为准\nhttps://mommypoppins.com/new-jersey-kids/things-to-do-in-new-jerse
+ y-january-kids-families#:~:text=Tulpehaking
+URL:https://mommypoppins.com/new-jersey-kids/things-to-do-in-new-jersey-jan
+ uary-kids-families#:~:text=Tulpehaking
 END:VEVENT
 END:VCALENDAR
